@@ -1,0 +1,6 @@
+{
+  "name": "A Z STUDY",
+  "description": "Offline MP Board Class 10 (2026-27) study app featuring 500 chapter-wise questions with answers across Mathematics Standard, Science, Hindi, English, and Sanskrit, plus an offline Social Science PDF viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

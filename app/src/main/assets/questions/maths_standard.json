@@ -1,0 +1,958 @@
+{
+  "subjectId": "maths_standard",
+  "subjectName": "Mathematics Standard",
+  "chapters": [
+    {
+      "id": "math_ch01",
+      "number": 1,
+      "title": "Real Numbers",
+      "questions": [
+        {
+          "id": "math_001",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the HCF of 65 and 117 is expressible in the form 65m - 117, then the value of m is:",
+          "options": ["4", "2", "1", "3"],
+          "correctOptionIndex": 1,
+          "answer": "2",
+          "solution": "Prime factorisation: 65 = 5 x 13 and 117 = 3^2 x 13. So HCF(65, 117) = 13. Given 65m - 117 = 13 => 65m = 130 => m = 2."
+        },
+        {
+          "id": "math_002",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The product of a non-zero rational number and an irrational number is always:",
+          "options": ["Always irrational", "Always rational", "Rational or irrational", "One"],
+          "correctOptionIndex": 0,
+          "answer": "Always irrational",
+          "solution": "Let r (non-zero rational) and x (irrational) give a rational product p. Then x = p/r, which is rational (contradiction). Thus the product is always irrational."
+        },
+        {
+          "id": "math_003",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "For any two positive integers a and b, HCF(a, b) x LCM(a, b) = _____.",
+          "answer": "a x b",
+          "solution": "By the Fundamental Theorem of Arithmetic property for two positive integers, the product of their HCF and LCM equals the product of the two numbers (a x b)."
+        },
+        {
+          "id": "math_004",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Every composite number can be expressed as a product of primes in a unique way, apart from the order of its prime factors.",
+          "answer": "True",
+          "solution": "This is the exact statement of the Fundamental Theorem of Arithmetic."
+        },
+        {
+          "id": "math_005",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the LCM and HCF of 12, 15 and 21 by applying the prime factorisation method.",
+          "answer": "HCF = 3, LCM = 420",
+          "solution": "12 = 2^2 x 3; 15 = 3 x 5; 21 = 3 x 7. Common prime factor with smallest power = 3^1 => HCF = 3. Product of greatest powers of each prime = 2^2 x 3 x 5 x 7 = 420 => LCM = 420."
+        },
+        {
+          "id": "math_006",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
+          "answer": "No, 6^n cannot end with the digit 0 for any natural number n.",
+          "solution": "If 6^n ends with the digit 0, it must be divisible by 10, so its prime factorisation must contain both 2 and 5. Now 6^n = (2 x 3)^n = 2^n x 3^n. By uniqueness of the Fundamental Theorem of Arithmetic, 5 is not a prime factor of 6^n. Hence 6^n never ends with 0."
+        },
+        {
+          "id": "math_007",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Prove that 3 + 2sqrt(5) is irrational, given that sqrt(5) is irrational.",
+          "answer": "Proof by contradiction showing 3 + 2sqrt(5) is irrational.",
+          "solution": "Assume 3 + 2sqrt(5) is rational. Then 3 + 2sqrt(5) = a/b where a, b are integers and b != 0. Rearranging: 2sqrt(5) = (a/b) - 3 = (a - 3b)/b => sqrt(5) = (a - 3b)/(2b). Since a and b are integers, (a - 3b)/(2b) is rational, implying sqrt(5) is rational. This contradicts the fact that sqrt(5) is irrational. Therefore, 3 + 2sqrt(5) is irrational."
+        }
+      ]
+    },
+    {
+      "id": "math_ch02",
+      "number": 2,
+      "title": "Polynomials",
+      "questions": [
+        {
+          "id": "math_008",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If alpha and beta are the zeroes of the quadratic polynomial x^2 - 5x + 6, then alpha + beta equals:",
+          "options": ["-5", "5", "6", "-6"],
+          "correctOptionIndex": 1,
+          "answer": "5",
+          "solution": "Comparing x^2 - 5x + 6 with ax^2 + bx + c: a = 1, b = -5, c = 6. Sum of zeroes alpha + beta = -b/a = -(-5)/1 = 5."
+        },
+        {
+          "id": "math_009",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The number of zeroes of a quadratic polynomial whose graph touches the x-axis at exactly one point is:",
+          "options": ["0", "1", "2", "3"],
+          "correctOptionIndex": 1,
+          "answer": "1",
+          "solution": "Geometrically, the zeroes of a polynomial p(x) are the x-coordinates of the points where y = p(x) intersects the x-axis. Touching at one point gives 1 distinct real zero (two equal zeroes)."
+        },
+        {
+          "id": "math_010",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "A polynomial of degree 3 is called a _____ polynomial.",
+          "answer": "cubic",
+          "solution": "Degree 1 is linear, degree 2 is quadratic, and degree 3 is cubic."
+        },
+        {
+          "id": "math_011",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The product of the zeroes of ax^2 + bx + c (a != 0) is c/a.",
+          "answer": "True",
+          "solution": "For quadratic polynomial ax^2 + bx + c, alpha + beta = -b/a and alpha * beta = c/a."
+        },
+        {
+          "id": "math_012",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find a quadratic polynomial whose sum and product of zeroes are -3 and 2 respectively.",
+          "answer": "x^2 + 3x + 2",
+          "solution": "Required polynomial = k[x^2 - (sum of zeroes)x + (product of zeroes)] = k[x^2 - (-3)x + 2]. Taking k = 1 gives x^2 + 3x + 2."
+        },
+        {
+          "id": "math_013",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the zeroes of the quadratic polynomial x^2 + 7x + 10 and verify the relationship between the zeroes and the coefficients.",
+          "answer": "Zeroes are -2 and -5; relationship verified.",
+          "solution": "x^2 + 7x + 10 = (x + 2)(x + 5) = 0 => x = -2, -5. Sum = -2 + (-5) = -7 = -7/1 = -b/a. Product = (-2)(-5) = 10 = 10/1 = c/a."
+        },
+        {
+          "id": "math_014",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the zeroes of 4u^2 + 8u and verify the relationship between the zeroes and coefficients.",
+          "answer": "Zeroes are 0 and -2; relationship verified.",
+          "solution": "4u^2 + 8u = 4u(u + 2) = 0 => 4u = 0 or u + 2 = 0 => u = 0, u = -2. Here a = 4, b = 8, c = 0. Sum of zeroes = 0 + (-2) = -2 = -8/4 = -b/a. Product of zeroes = 0 x (-2) = 0 = 0/4 = c/a."
+        }
+      ]
+    },
+    {
+      "id": "math_ch03",
+      "number": 3,
+      "title": "Pair of Linear Equations in Two Variables",
+      "questions": [
+        {
+          "id": "math_015",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the lines given by 3x + 2ky = 2 and 2x + 5y + 1 = 0 are parallel, then the value of k is:",
+          "options": ["-5/4", "2/5", "15/4", "3/2"],
+          "correctOptionIndex": 2,
+          "answer": "15/4",
+          "solution": "For parallel lines, a1/a2 = b1/b2 != c1/c2. Here 3/2 = (2k)/5 => 4k = 15 => k = 15/4. Also c1/c2 = -2/1 != 3/2, so k = 15/4."
+        },
+        {
+          "id": "math_016",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "A pair of linear equations which has a unique solution is said to be:",
+          "options": ["Inconsistent", "Consistent", "Dependent", "Parallel"],
+          "correctOptionIndex": 1,
+          "answer": "Consistent",
+          "solution": "A system with at least one solution (unique or infinitely many) is called consistent."
+        },
+        {
+          "id": "math_017",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "If a1/a2 = b1/b2 = c1/c2, the graphs of the two linear equations represent _____ lines.",
+          "answer": "coincident",
+          "solution": "When all three coefficient ratios are equal, both equations represent the same line, i.e., coincident lines with infinitely many solutions."
+        },
+        {
+          "id": "math_018",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The pair of equations x + 2y - 4 = 0 and 2x + 4y - 12 = 0 has infinitely many solutions.",
+          "answer": "False",
+          "solution": "a1/a2 = 1/2, b1/b2 = 2/4 = 1/2, c1/c2 = -4/-12 = 1/3. Since a1/a2 = b1/b2 != c1/c2, the lines are parallel and have no solution."
+        },
+        {
+          "id": "math_019",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Solve the pair of linear equations by substitution: x + y = 14 and x - y = 4.",
+          "answer": "x = 9, y = 5",
+          "solution": "From x - y = 4, x = y + 4. Substitute in x + y = 14: (y + 4) + y = 14 => 2y = 10 => y = 5. Then x = 5 + 4 = 9."
+        },
+        {
+          "id": "math_020",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Solve 2x + 3y = 11 and 2x - 4y = -24 and hence find the value of m for which y = mx + 3.",
+          "answer": "x = -2, y = 5, m = -1",
+          "solution": "Subtracting second equation from first: (2x + 3y) - (2x - 4y) = 11 - (-24) => 7y = 35 => y = 5. Substitute y = 5 in 2x + 3(5) = 11 => 2x = -4 => x = -2. Now 5 = m(-2) + 3 => 2 = -2m => m = -1."
+        },
+        {
+          "id": "math_021",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "The difference between two numbers is 26 and one number is three times the other. Find them.",
+          "answer": "39 and 13",
+          "solution": "Let the numbers be x and y (x > y). Given x - y = 26 and x = 3y. Substituting: 3y - y = 26 => 2y = 26 => y = 13. Thus x = 3(13) = 39."
+        },
+        {
+          "id": "math_022",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu. How old are Nuri and Sonu?",
+          "answer": "Nuri is 50 years old and Sonu is 20 years old.",
+          "solution": "Let Nuri's present age be x and Sonu's present age be y. Five years ago: x - 5 = 3(y - 5) => x - 3y = -10 ...(1). Ten years later: x + 10 = 2(y + 10) => x - 2y = 10 ...(2). Subtracting (1) from (2): (x - 2y) - (x - 3y) = 10 - (-10) => y = 20. From (2): x - 40 = 10 => x = 50."
+        }
+      ]
+    },
+    {
+      "id": "math_ch04",
+      "number": 4,
+      "title": "Quadratic Equations",
+      "questions": [
+        {
+          "id": "math_023",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The discriminant of the quadratic equation 2x^2 - 4x + 3 = 0 is:",
+          "options": ["8", "-8", "40", "0"],
+          "correctOptionIndex": 1,
+          "answer": "-8",
+          "solution": "D = b^2 - 4ac = (-4)^2 - 4(2)(3) = 16 - 24 = -8."
+        },
+        {
+          "id": "math_024",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the quadratic equation x^2 + kx + 4 = 0 has two equal real roots, then the values of k are:",
+          "options": ["+4 only", "-4 only", "+4 or -4", "0"],
+          "correctOptionIndex": 2,
+          "answer": "+4 or -4",
+          "solution": "For equal real roots, D = 0 => k^2 - 4(1)(4) = 0 => k^2 = 16 => k = +4 or -4."
+        },
+        {
+          "id": "math_025",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "If D = b^2 - 4ac > 0, then the quadratic equation ax^2 + bx + c = 0 has two _____ real roots.",
+          "answer": "distinct",
+          "solution": "When D > 0, the quadratic formula gives two distinct real roots: (-b + sqrt(D))/2a and (-b - sqrt(D))/2a."
+        },
+        {
+          "id": "math_026",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The equation (x - 1)^2 = x^2 + 3x + 2 is a quadratic equation.",
+          "answer": "False",
+          "solution": "Expanding LHS: x^2 - 2x + 1 = x^2 + 3x + 2 => -5x - 1 = 0, which is linear (degree 1), not quadratic."
+        },
+        {
+          "id": "math_027",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the roots of the quadratic equation 2x^2 - x + 1/8 = 0 by factorisation.",
+          "answer": "1/4, 1/4",
+          "solution": "Multiply by 8: 16x^2 - 8x + 1 = 0 => (4x - 1)^2 = 0 => 4x - 1 = 0 => x = 1/4, 1/4."
+        },
+        {
+          "id": "math_028",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find two consecutive positive integers, sum of whose squares is 365.",
+          "answer": "13 and 14",
+          "solution": "Let the consecutive positive integers be x and x + 1. Then x^2 + (x + 1)^2 = 365 => 2x^2 + 2x + 1 - 365 = 0 => 2x^2 + 2x - 364 = 0 => x^2 + x - 182 = 0 => (x + 14)(x - 13) = 0. Since x is positive, x = 13 and x + 1 = 14."
+        },
+        {
+          "id": "math_029",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the nature of roots of 3x^2 - 4sqrt(3)x + 4 = 0 and find them if real.",
+          "answer": "Two equal real roots: 2/sqrt(3) and 2/sqrt(3)",
+          "solution": "a = 3, b = -4sqrt(3), c = 4. D = (-4sqrt(3))^2 - 4(3)(4) = 48 - 48 = 0. So roots are real and equal: x = -b/(2a) = 4sqrt(3)/6 = 2sqrt(3)/3 = 2/sqrt(3)."
+        },
+        {
+          "id": "math_030",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
+          "answer": "40 km/h",
+          "solution": "Let uniform speed = x km/h. Time = 360/x h. At speed (x + 5) km/h, time = 360/(x + 5) h. Given 360/x - 360/(x + 5) = 1 => 360(x + 5 - x) / [x(x + 5)] = 1 => 1800 = x^2 + 5x => x^2 + 5x - 1800 = 0 => (x + 45)(x - 40) = 0. Since speed > 0, x = 40 km/h."
+        }
+      ]
+    },
+    {
+      "id": "math_ch05",
+      "number": 5,
+      "title": "Arithmetic Progressions",
+      "questions": [
+        {
+          "id": "math_031",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The 10th term of the AP: 2, 7, 12, ... is:",
+          "options": ["45", "47", "52", "42"],
+          "correctOptionIndex": 1,
+          "answer": "47",
+          "solution": "a = 2, d = 7 - 2 = 5. a10 = a + 9d = 2 + 9(5) = 2 + 45 = 47."
+        },
+        {
+          "id": "math_032",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the common difference of an AP is 5, then what is a18 - a13?",
+          "options": ["5", "20", "25", "30"],
+          "correctOptionIndex": 2,
+          "answer": "25",
+          "solution": "a18 - a13 = (a + 17d) - (a + 12d) = 5d = 5 x 5 = 25."
+        },
+        {
+          "id": "math_033",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The sum of the first n positive integers is given by Sn = _____.",
+          "answer": "n(n + 1)/2",
+          "solution": "For AP 1, 2, 3, ..., n: a = 1, l = n, Sn = (n/2)(a + l) = n(n + 1)/2."
+        },
+        {
+          "id": "math_034",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The sequence -10, -6, -2, 2, ... is an Arithmetic Progression with common difference 4.",
+          "answer": "True",
+          "solution": "(-6) - (-10) = 4; (-2) - (-6) = 4; 2 - (-2) = 4. The difference between consecutive terms is constant (d = 4)."
+        },
+        {
+          "id": "math_035",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Which term of the AP: 21, 18, 15, ... is -81?",
+          "answer": "35th term",
+          "solution": "a = 21, d = 18 - 21 = -3, an = -81. Using an = a + (n - 1)d: -81 = 21 + (n - 1)(-3) => -102 = -3(n - 1) => n - 1 = 34 => n = 35."
+        },
+        {
+          "id": "math_036",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How many two-digit numbers are divisible by 3?",
+          "answer": "30",
+          "solution": "Two-digit numbers divisible by 3 form the AP: 12, 15, 18, ..., 99. Here a = 12, d = 3, an = 99. 99 = 12 + (n - 1)3 => 87 = 3(n - 1) => n - 1 = 29 => n = 30."
+        },
+        {
+          "id": "math_037",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the sum of the first 22 terms of an AP in which d = 7 and 22nd term is 149.",
+          "answer": "1661",
+          "solution": "Given d = 7, a22 = 149, n = 22. Since a22 = a + 21d => 149 = a + 21(7) => 149 = a + 147 => a = 2. Now S22 = (22/2)(a + a22) = 11(2 + 149) = 11 x 151 = 1661."
+        }
+      ]
+    },
+    {
+      "id": "math_ch06",
+      "number": 6,
+      "title": "Triangles",
+      "questions": [
+        {
+          "id": "math_038",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "All circles are:",
+          "options": ["Congruent", "Similar", "Equal", "Disjoint"],
+          "correctOptionIndex": 1,
+          "answer": "Similar",
+          "solution": "All circles have the same shape regardless of radius, so they are always similar (congruent only if radii are equal)."
+        },
+        {
+          "id": "math_039",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "In triangle ABC, DE || BC. If AD = 1.5 cm, DB = 3 cm and AE = 1 cm, then EC is:",
+          "options": ["1.5 cm", "2 cm", "3 cm", "4.5 cm"],
+          "correctOptionIndex": 1,
+          "answer": "2 cm",
+          "solution": "By Basic Proportionality Theorem (Thales Theorem), AD/DB = AE/EC => 1.5/3 = 1/EC => 1/2 = 1/EC => EC = 2 cm."
+        },
+        {
+          "id": "math_040",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Two polygons of the same number of sides are similar if their corresponding angles are equal and their corresponding sides are in the same _____.",
+          "answer": "ratio (or proportion)",
+          "solution": "By definition of similarity of polygons, corresponding angles must be equal and corresponding sides must be proportional."
+        },
+        {
+          "id": "math_041",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "If two triangles have their corresponding angles equal, then the two triangles are similar by AAA similarity criterion.",
+          "answer": "True",
+          "solution": "By AAA (and AA) similarity criterion, equiangular triangles have proportional corresponding sides and are similar."
+        },
+        {
+          "id": "math_042",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "A vertical pole of length 6 m casts a shadow 4 m long on the ground and at the same time a tower casts a shadow 28 m long. Find the height of the tower.",
+          "answer": "42 m",
+          "solution": "At the same time, sun's elevation is equal, forming similar right triangles. Ratio of heights = ratio of shadows => h/6 = 28/4 => h = 6 x 7 = 42 m."
+        },
+        {
+          "id": "math_043",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "State the Basic Proportionality Theorem (Thales Theorem).",
+          "answer": "If a line is drawn parallel to one side of a triangle intersecting the other two sides in distinct points, the other two sides are divided in the same ratio.",
+          "solution": "In triangle ABC, if a line DE || BC intersects AB at D and AC at E, then AD/DB = AE/EC."
+        },
+        {
+          "id": "math_044",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Diagonals AC and BD of a trapezium ABCD with AB || DC intersect each other at O. Using similarity of triangles, show that OA/OC = OB/OD.",
+          "answer": "Proof using AA similarity of triangles AOB and COD.",
+          "solution": "In triangles AOB and COD, since AB || DC: angle OAB = angle OCD (alternate interior angles) and angle OBA = angle ODC (alternate interior angles). Also angle AOB = angle COD (vertically opposite). By AA similarity, triangle AOB ~ triangle COD. Therefore corresponding sides are proportional: OA/OC = OB/OD."
+        }
+      ]
+    },
+    {
+      "id": "math_ch07",
+      "number": 7,
+      "title": "Coordinate Geometry",
+      "questions": [
+        {
+          "id": "math_045",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The distance of the point P(3, 4) from the origin O(0, 0) is:",
+          "options": ["3", "4", "5", "7"],
+          "correctOptionIndex": 2,
+          "answer": "5",
+          "solution": "Distance from origin = sqrt(x^2 + y^2) = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5."
+        },
+        {
+          "id": "math_046",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The midpoint of the line segment joining A(-2, 8) and B(-6, -4) is:",
+          "options": ["(-4, 2)", "(4, 2)", "(-4, -2)", "(-8, 4)"],
+          "correctOptionIndex": 0,
+          "answer": "(-4, 2)",
+          "solution": "Midpoint = ((-2 + (-6))/2, (8 + (-4))/2) = (-8/2, 4/2) = (-4, 2)."
+        },
+        {
+          "id": "math_047",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The y-coordinate of any point lying on the x-axis is _____.",
+          "answer": "0",
+          "solution": "Every point on the x-axis is of the form (x, 0), so its ordinate (y-coordinate) is 0."
+        },
+        {
+          "id": "math_048",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The distance between the points (0, 5) and (-5, 0) is 5sqrt(2).",
+          "answer": "True",
+          "solution": "d = sqrt((-5 - 0)^2 + (0 - 5)^2) = sqrt(25 + 25) = sqrt(50) = 5sqrt(2)."
+        },
+        {
+          "id": "math_049",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the values of y for which the distance between the points P(2, -3) and Q(10, y) is 10 units.",
+          "answer": "y = 3 or y = -9",
+          "solution": "PQ^2 = (10 - 2)^2 + (y + 3)^2 = 10^2 => 64 + (y + 3)^2 = 100 => (y + 3)^2 = 36 => y + 3 = +6 or -6 => y = 3 or y = -9."
+        },
+        {
+          "id": "math_050",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find a point on the y-axis which is equidistant from the points A(6, 5) and B(-4, 3).",
+          "answer": "(0, 9)",
+          "solution": "Let the point on y-axis be P(0, y). Given PA = PB => PA^2 = PB^2 => (6 - 0)^2 + (5 - y)^2 = (-4 - 0)^2 + (3 - y)^2 => 36 + 25 - 10y + y^2 = 16 + 9 - 6y + y^2 => 61 - 10y = 25 - 6y => 36 = 4y => y = 9. Point is (0, 9)."
+        },
+        {
+          "id": "math_051",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the ratio in which the line segment joining A(1, -5) and B(-4, 5) is divided by the x-axis. Also find the coordinates of the point of division.",
+          "answer": "Ratio is 1:1 and point of division is (-3/2, 0).",
+          "solution": "Let x-axis cut AB at P(x, 0) in ratio k:1. Using section formula for y-coordinate: 0 = (5k + (-5)(1)) / (k + 1) => 5k - 5 = 0 => k = 1. So ratio = 1:1. For x-coordinate: x = (-4(1) + 1(1)) / (1 + 1) = -3/2. Point is (-3/2, 0)."
+        }
+      ]
+    },
+    {
+      "id": "math_ch08",
+      "number": 8,
+      "title": "Introduction to Trigonometry",
+      "questions": [
+        {
+          "id": "math_052",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The value of 9 sec^2 A - 9 tan^2 A is:",
+          "options": ["1", "9", "8", "0"],
+          "correctOptionIndex": 1,
+          "answer": "9",
+          "solution": "9(sec^2 A - tan^2 A) = 9(1) = 9, using identity 1 + tan^2 A = sec^2 A."
+        },
+        {
+          "id": "math_053",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If sin A = 3/4, then cos A equals:",
+          "options": ["sqrt(7)/4", "4/3", "sqrt(7)/3", "1/4"],
+          "correctOptionIndex": 0,
+          "answer": "sqrt(7)/4",
+          "solution": "cos A = sqrt(1 - sin^2 A) = sqrt(1 - 9/16) = sqrt(7/16) = sqrt(7)/4."
+        },
+        {
+          "id": "math_054",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "sin^2 theta + cos^2 theta = _____.",
+          "answer": "1",
+          "solution": "Fundamental Pythagorean trigonometric identity: sin^2 theta + cos^2 theta = 1 for all theta."
+        },
+        {
+          "id": "math_055",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The value of sin theta increases as theta increases from 0 degrees to 90 degrees.",
+          "answer": "True",
+          "solution": "sin 0 = 0, sin 30 = 0.5, sin 45 = 0.707, sin 60 = 0.866, sin 90 = 1. Thus sin theta increases from 0 to 1."
+        },
+        {
+          "id": "math_056",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Evaluate: 2 tan^2 45 deg + cos^2 30 deg - sin^2 60 deg.",
+          "answer": "2",
+          "solution": "tan 45 = 1, cos 30 = sqrt(3)/2, sin 60 = sqrt(3)/2. Expression = 2(1)^2 + (sqrt(3)/2)^2 - (sqrt(3)/2)^2 = 2 + 3/4 - 3/4 = 2."
+        },
+        {
+          "id": "math_057",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "If tan(A + B) = sqrt(3) and tan(A - B) = 1/sqrt(3), 0 < A + B <= 90 deg, A > B, find A and B.",
+          "answer": "A = 45 degrees, B = 15 degrees",
+          "solution": "tan(A + B) = sqrt(3) = tan 60 => A + B = 60 ...(1). tan(A - B) = 1/sqrt(3) = tan 30 => A - B = 30 ...(2). Adding (1) and (2): 2A = 90 => A = 45 deg. Then B = 60 - 45 = 15 deg."
+        },
+        {
+          "id": "math_058",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Given 15 cot A = 8, find sin A and sec A.",
+          "answer": "sin A = 15/17, sec A = 17/8",
+          "solution": "cot A = 8/15 = Adjacent/Opposite. Let Adjacent = 8k, Opposite = 15k. Hypotenuse = sqrt((8k)^2 + (15k)^2) = sqrt(64k^2 + 225k^2) = sqrt(289k^2) = 17k. Therefore sin A = 15k/17k = 15/17 and sec A = 17k/8k = 17/8."
+        },
+        {
+          "id": "math_059",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Prove that: (cosec theta - cot theta)^2 = (1 - cos theta)/(1 + cos theta).",
+          "answer": "Identity proved by converting into sin theta and cos theta.",
+          "solution": "LHS = (1/sin theta - cos theta/sin theta)^2 = ((1 - cos theta)/sin theta)^2 = (1 - cos theta)^2 / sin^2 theta. Since sin^2 theta = 1 - cos^2 theta = (1 - cos theta)(1 + cos theta), LHS = (1 - cos theta)^2 / [(1 - cos theta)(1 + cos theta)] = (1 - cos theta)/(1 + cos theta) = RHS."
+        }
+      ]
+    },
+    {
+      "id": "math_ch09",
+      "number": 9,
+      "title": "Some Applications of Trigonometry",
+      "questions": [
+        {
+          "id": "math_060",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The angle of elevation of the top of a tower from a point 30 m away from its foot is 30 degrees. The height of the tower is:",
+          "options": ["10sqrt(3) m", "30sqrt(3) m", "15 m", "10 m"],
+          "correctOptionIndex": 0,
+          "answer": "10sqrt(3) m",
+          "solution": "tan 30 = h/30 => 1/sqrt(3) = h/30 => h = 30/sqrt(3) = 10sqrt(3) m."
+        },
+        {
+          "id": "math_061",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The line drawn from the eye of an observer to the point in the object viewed by the observer is called the _____.",
+          "answer": "line of sight",
+          "solution": "By definition in heights and distances, this ray is termed the line of sight."
+        },
+        {
+          "id": "math_062",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "If the height of a vertical pole equals the length of its shadow on the ground, then the angle of elevation of the sun is 45 degrees.",
+          "answer": "True",
+          "solution": "tan theta = height/shadow = 1 => theta = 45 degrees."
+        },
+        {
+          "id": "math_063",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "A kite is flying at a height of 60 m above the ground. The string attached to the kite makes an angle of 60 degrees with the ground. Find the length of the string, assuming no slack.",
+          "answer": "40sqrt(3) m",
+          "solution": "sin 60 = 60 / L => sqrt(3)/2 = 60 / L => L = 120 / sqrt(3) = 40sqrt(3) m."
+        },
+        {
+          "id": "math_064",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A tree breaks due to storm and the broken part bends so that the top of the tree touches the ground making an angle 30 degrees with it. The distance between the foot of the tree to the point where the top touches the ground is 8 m. Find the height of the tree.",
+          "answer": "8sqrt(3) m",
+          "solution": "Let standing part = x and bent part = y. tan 30 = x/8 => x = 8/sqrt(3) m. cos 30 = 8/y => sqrt(3)/2 = 8/y => y = 16/sqrt(3) m. Total height = x + y = 24/sqrt(3) = 8sqrt(3) m."
+        },
+        {
+          "id": "math_065",
+          "type": "LONG",
+          "marks": 4,
+          "question": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60 degrees and the angle of depression of its foot is 45 degrees. Determine the height of the tower.",
+          "answer": "7(sqrt(3) + 1) m",
+          "solution": "Let building AB = 7 m and tower CD. Draw AE perpendicular to CD, so ED = 7 m. In right triangle AED, angle EAD = 45 deg => tan 45 = ED/AE => 1 = 7/AE => AE = 7 m. In right triangle CEA, tan 60 = CE/AE => sqrt(3) = CE/7 => CE = 7sqrt(3) m. Total height CD = CE + ED = 7sqrt(3) + 7 = 7(sqrt(3) + 1) m."
+        }
+      ]
+    },
+    {
+      "id": "math_ch10",
+      "number": 10,
+      "title": "Circles",
+      "questions": [
+        {
+          "id": "math_066",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "How many tangents can a circle have?",
+          "options": ["1", "2", "4", "Infinitely many"],
+          "correctOptionIndex": 3,
+          "answer": "Infinitely many",
+          "solution": "A circle consists of infinitely many points, and one tangent can be drawn at each point on the circle."
+        },
+        {
+          "id": "math_067",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. The radius of the circle is:",
+          "options": ["7 cm", "12 cm", "15 cm", "24.5 cm"],
+          "correctOptionIndex": 0,
+          "answer": "7 cm",
+          "solution": "Radius OP is perpendicular to tangent PQ. By Pythagoras theorem: r = sqrt(25^2 - 24^2) = sqrt(625 - 576) = sqrt(49) = 7 cm."
+        },
+        {
+          "id": "math_068",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "A line intersecting a circle in two distinct points is called a _____.",
+          "answer": "secant",
+          "solution": "A secant intersects a circle at two points, whereas a tangent touches it at exactly one point."
+        },
+        {
+          "id": "math_069",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The tangent at any point of a circle is perpendicular to the radius through the point of contact.",
+          "answer": "True",
+          "solution": "This is Theorem 10.1 of Class 10 Geometry."
+        },
+        {
+          "id": "math_070",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "If tangents PA and PB from a point P to a circle with centre O are inclined to each other at angle of 80 degrees, then find angle POA.",
+          "answer": "50 degrees",
+          "solution": "In quadrilateral OAPB, angle A = angle B = 90 deg. So angle AOB = 180 - 80 = 100 deg. Triangles OAP and OBP are congruent, so angle POA = 100/2 = 50 degrees."
+        },
+        {
+          "id": "math_071",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+          "answer": "8 cm",
+          "solution": "Let AB be the chord of the larger circle (R = 5 cm) touching the smaller circle (r = 3 cm) at P. OP is perpendicular to AB, so P is the midpoint of AB. AP = sqrt(5^2 - 3^2) = sqrt(25 - 9) = sqrt(16) = 4 cm. Hence AB = 2 x 4 = 8 cm."
+        },
+        {
+          "id": "math_072",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+          "answer": "Proof using RHS congruence of two right triangles.",
+          "solution": "Let PQ and PR be tangents from external point P to a circle with centre O. Join OQ, OR and OP. Since radius is perpendicular to tangent, angle OQP = angle ORP = 90 deg. In right triangles OQP and ORP: OQ = OR (radii), OP = OP (common hypotenuse). By RHS congruence, triangle OQP is congruent to triangle ORP. Hence PQ = PR (CPCT)."
+        }
+      ]
+    },
+    {
+      "id": "math_ch11",
+      "number": 11,
+      "title": "Areas Related to Circles",
+      "questions": [
+        {
+          "id": "math_073",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Area of a sector of angle p (in degrees) of a circle with radius R is:",
+          "options": ["(p/180) x 2piR", "(p/180) x piR^2", "(p/360) x 2piR", "(p/720) x 2piR^2"],
+          "correctOptionIndex": 3,
+          "answer": "(p/720) x 2piR^2",
+          "solution": "(p/720) x 2piR^2 simplifies to (p/360) x piR^2, which is the standard formula for sector area."
+        },
+        {
+          "id": "math_074",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Find the area of a sector of a circle with radius 6 cm if angle of the sector is 60 degrees (use pi = 22/7).",
+          "options": ["132/7 sq cm", "66/7 sq cm", "122/7 sq cm", "44/7 sq cm"],
+          "correctOptionIndex": 0,
+          "answer": "132/7 sq cm",
+          "solution": "Area = (60/360) x (22/7) x 6 x 6 = (1/6) x (22/7) x 36 = 132/7 sq cm."
+        },
+        {
+          "id": "math_075",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The length of an arc of a sector of angle theta (in degrees) and radius r is _____.",
+          "answer": "(theta/360) x 2*pi*r",
+          "solution": "Arc length is the fraction theta/360 of the total circumference 2*pi*r."
+        },
+        {
+          "id": "math_076",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The angle described by the minute hand of a clock in 5 minutes is 30 degrees.",
+          "answer": "True",
+          "solution": "In 60 minutes, the minute hand sweeps 360 degrees. In 1 minute = 6 degrees. In 5 minutes = 5 x 6 = 30 degrees."
+        },
+        {
+          "id": "math_077",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the area of a quadrant of a circle whose circumference is 22 cm (use pi = 22/7).",
+          "answer": "77/8 sq cm (9.625 sq cm)",
+          "solution": "2 x (22/7) x r = 22 => r = 7/2 cm. Area of quadrant = (1/4) x (22/7) x (7/2) x (7/2) = 77/8 sq cm = 9.625 sq cm."
+        },
+        {
+          "id": "math_078",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "In a circle of radius 21 cm, an arc subtends an angle of 60 degrees at the centre. Find the length of the arc and area of the sector formed by the arc.",
+          "answer": "Arc length = 22 cm, Area of sector = 231 sq cm",
+          "solution": "Arc length = (60/360) x 2 x (22/7) x 21 = (1/6) x 132 = 22 cm. Area of sector = (60/360) x (22/7) x 21 x 21 = (1/6) x 1386 = 231 sq cm."
+        },
+        {
+          "id": "math_079",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the corresponding minor segment (use pi = 3.14).",
+          "answer": "28.5 sq cm",
+          "solution": "Area of sector = (90/360) x 3.14 x 10 x 10 = (1/4) x 314 = 78.5 sq cm. Area of right triangle = (1/2) x 10 x 10 = 50 sq cm. Area of minor segment = 78.5 - 50 = 28.5 sq cm."
+        }
+      ]
+    },
+    {
+      "id": "math_ch12",
+      "number": 12,
+      "title": "Surface Areas and Volumes",
+      "questions": [
+        {
+          "id": "math_080",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Two cubes each of volume 64 cm^3 are joined end to end. The surface area of the resulting cuboid is:",
+          "options": ["128 cm^2", "160 cm^2", "192 cm^2", "144 cm^2"],
+          "correctOptionIndex": 1,
+          "answer": "160 cm^2",
+          "solution": "Side of each cube a = cube_root(64) = 4 cm. Resulting cuboid has l = 8 cm, b = 4 cm, h = 4 cm. TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 2(80) = 160 cm^2."
+        },
+        {
+          "id": "math_081",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The volume of a hemisphere of radius r is:",
+          "options": ["(4/3)pi r^3", "(2/3)pi r^3", "2 pi r^2", "3 pi r^2"],
+          "correctOptionIndex": 1,
+          "answer": "(2/3)pi r^3",
+          "solution": "Volume of a hemisphere is half the volume of a sphere: (1/2) x (4/3)pi r^3 = (2/3)pi r^3."
+        },
+        {
+          "id": "math_082",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The curved surface area of a right circular cone of radius r and slant height l is _____.",
+          "answer": "pi * r * l",
+          "solution": "CSA of a cone = pi * r * l, where l = sqrt(r^2 + h^2)."
+        },
+        {
+          "id": "math_083",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "If a solid cylinder and a solid cone have the same base radius and same height, the volume of the cone is one-third the volume of the cylinder.",
+          "answer": "True",
+          "solution": "V_cone = (1/3) pi r^2 h and V_cylinder = pi r^2 h, so V_cone = (1/3) V_cylinder."
+        },
+        {
+          "id": "math_084",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "A solid is in the shape of a cone standing on a hemisphere with both their radii being equal to 1 cm and the height of the cone is equal to its radius. Find the volume of the solid in terms of pi.",
+          "answer": "pi cm^3",
+          "solution": "r = 1 cm, h = 1 cm. Volume = V_cone + V_hemisphere = (1/3)pi(1)^2(1) + (2/3)pi(1)^3 = (1/3 + 2/3)pi = pi cm^3."
+        },
+        {
+          "id": "math_085",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel (use pi = 22/7).",
+          "answer": "572 cm^2",
+          "solution": "r = 14/2 = 7 cm. Height of cylinder h = 13 - 7 = 6 cm. Inner surface area = CSA of cylinder + CSA of hemisphere = 2*pi*r*h + 2*pi*r^2 = 2*pi*r(h + r) = 2 x (22/7) x 7 x (6 + 7) = 44 x 13 = 572 cm^2."
+        },
+        {
+          "id": "math_086",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A medicine capsule is in the shape of a cylinder with two hemispheres stuck to each of its ends. The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area (use pi = 22/7).",
+          "answer": "220 mm^2",
+          "solution": "Radius r = 5/2 = 2.5 mm. Length of cylindrical part h = 14 - (2.5 + 2.5) = 9 mm. Total surface area = CSA of cylinder + 2 x CSA of hemisphere = 2*pi*r*h + 4*pi*r^2 = 2*pi*r(h + 2r) = 2 x (22/7) x 2.5 x (9 + 5) = (110/7) x 14 = 220 mm^2."
+        }
+      ]
+    },
+    {
+      "id": "math_ch13",
+      "number": 13,
+      "title": "Statistics",
+      "questions": [
+        {
+          "id": "math_087",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The empirical relationship between Mean, Median and Mode is:",
+          "options": ["Mode = 3 Median - 2 Mean", "Mode = 2 Median - 3 Mean", "Median = 3 Mode - 2 Mean", "Mean = 3 Median - 2 Mode"],
+          "correctOptionIndex": 0,
+          "answer": "Mode = 3 Median - 2 Mean",
+          "solution": "The standard empirical relation for moderately skewed distributions is 3 Median = Mode + 2 Mean, i.e., Mode = 3 Median - 2 Mean."
+        },
+        {
+          "id": "math_088",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The class mark of the class interval 25 - 35 is:",
+          "options": ["25", "30", "35", "10"],
+          "correctOptionIndex": 1,
+          "answer": "30",
+          "solution": "Class mark = (Upper limit + Lower limit)/2 = (35 + 25)/2 = 30."
+        },
+        {
+          "id": "math_089",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The class having the maximum frequency in a grouped frequency distribution is called the _____ class.",
+          "answer": "modal",
+          "solution": "The modal class contains the mode of the grouped data and has the highest frequency."
+        },
+        {
+          "id": "math_090",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "To find the median of grouped data, the cumulative frequencies are used to locate the median class.",
+          "answer": "True",
+          "solution": "The median class is the class whose cumulative frequency is greater than (and nearest to) N/2."
+        },
+        {
+          "id": "math_091",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "If the mean of a distribution is 24 and the median is 26, find its mode using the empirical formula.",
+          "answer": "30",
+          "solution": "Mode = 3(Median) - 2(Mean) = 3(26) - 2(24) = 78 - 48 = 30."
+        },
+        {
+          "id": "math_092",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the mean of the following grouped data: Class 0-10 (f=3), 10-20 (f=5), 20-30 (f=7), 30-40 (f=5).",
+          "answer": "22",
+          "solution": "Class marks xi: 5, 15, 25, 35. fixi: 3x5=15, 5x15=75, 7x25=175, 5x35=175. Sum fi = 20, Sum fixi = 440. Mean = 440/20 = 22."
+        },
+        {
+          "id": "math_093",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the mode of the following frequency distribution: Class 10-25 (f=2), 25-40 (f=3), 40-55 (f=7), 55-70 (f=6), 70-85 (f=6), 85-100 (f=6).",
+          "answer": "52",
+          "solution": "Maximum frequency is 7, so modal class is 40-55. Here l = 40, h = 15, f1 = 7, f0 = 3, f2 = 6. Mode = l + [(f1 - f0)/(2f1 - f0 - f2)] x h = 40 + [(7 - 3)/(14 - 3 - 6)] x 15 = 40 + (4/5) x 15 = 40 + 12 = 52."
+        }
+      ]
+    },
+    {
+      "id": "math_ch14",
+      "number": 14,
+      "title": "Probability",
+      "questions": [
+        {
+          "id": "math_094",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which of the following cannot be the probability of an event?",
+          "options": ["2/3", "-1.5", "15%", "0.7"],
+          "correctOptionIndex": 1,
+          "answer": "-1.5",
+          "solution": "Probability of any event E always satisfies 0 <= P(E) <= 1. A negative number (-1.5) cannot be a probability."
+        },
+        {
+          "id": "math_095",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If P(E) = 0.05, what is the probability of 'not E'?",
+          "options": ["0.95", "0.05", "0.5", "1.05"],
+          "correctOptionIndex": 0,
+          "answer": "0.95",
+          "solution": "P(not E) = 1 - P(E) = 1 - 0.05 = 0.95."
+        },
+        {
+          "id": "math_096",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The probability of an impossible event is _____.",
+          "answer": "0",
+          "solution": "An impossible event has 0 favourable outcomes, so its probability is 0."
+        },
+        {
+          "id": "math_097",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The sum of the probabilities of all the elementary events of an experiment is 1.",
+          "answer": "True",
+          "solution": "All elementary events are mutually exclusive and exhaustive, so their probabilities sum to 1."
+        },
+        {
+          "id": "math_098",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "A die is thrown once. Find the probability of getting a prime number.",
+          "answer": "1/2",
+          "solution": "Total outcomes = {1, 2, 3, 4, 5, 6} (n = 6). Prime numbers = {2, 3, 5} (n = 3). P(prime) = 3/6 = 1/2."
+        },
+        {
+          "id": "math_099",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A bag contains 3 red balls and 5 black balls. A ball is drawn at random from the bag. What is the probability that the ball drawn is (i) red? (ii) not red?",
+          "answer": "(i) 3/8, (ii) 5/8",
+          "solution": "Total balls = 3 + 5 = 8. (i) P(red) = 3/8. (ii) P(not red) = 1 - P(red) = 1 - 3/8 = 5/8."
+        },
+        {
+          "id": "math_100",
+          "type": "LONG",
+          "marks": 4,
+          "question": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of red colour, (ii) a face card, (iii) a spade, (iv) the queen of diamonds.",
+          "answer": "(i) 1/26, (ii) 3/13, (iii) 1/4, (iv) 1/52",
+          "solution": "Total cards = 52. (i) Red kings = 2 (hearts, diamonds) => P = 2/52 = 1/26. (ii) Face cards (J, Q, K in 4 suits) = 12 => P = 12/52 = 3/13. (iii) Spades = 13 => P = 13/52 = 1/4. (iv) Queen of diamonds = 1 => P = 1/52."
+        }
+      ]
+    }
+  ]
+}
