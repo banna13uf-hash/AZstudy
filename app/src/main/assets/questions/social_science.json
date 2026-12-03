@@ -1,0 +1,2323 @@
+{
+  "subjectId": "social_science",
+  "subjectName": "Social Science",
+  "chapters": [
+    {
+      "id": "soc_ch01",
+      "number": 1,
+      "title": "History Ch. 1: The Rise of Nationalism in Europe",
+      "questions": [
+        {
+          "id": "soc_001",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who painted the famous four-print series 'Democratic and Social Republics' in 1848?",
+          "options": [
+            "Giuseppe Mazzini",
+            "Frederic Sorrieu",
+            "Napoleon Bonaparte",
+            "Otto von Bismarck"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Frederic Sorrieu",
+          "solution": "French artist Frederic Sorrieu visualised a world made up of democratic and social republics in 1848."
+        },
+        {
+          "id": "soc_002",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The Civil Code of 1804 is usually known as the _____ Code.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Napoleonic",
+          "solution": "It abolished privileges based on birth, established equality before law and secured the right to property."
+        },
+        {
+          "id": "soc_003",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The Treaty of Vienna (1815) restored the Bourbon dynasty to power in France.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — Conservative powers (Britain, Russia, Prussia, Austria) hosted by Duke Metternich restored the Bourbon monarchy.",
+          "solution": "Main objective was to undo most changes brought about during Napoleonic wars."
+        },
+        {
+          "id": "soc_004",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the customs union formed in 1834 at the initiative of Prussia that abolished tariff barriers.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Zollverein",
+          "solution": "Zollverein reduced the number of currencies from over thirty to two and united German states economically."
+        },
+        {
+          "id": "soc_005",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who famously remarked, 'When France sneezes, the rest of Europe catches cold'?",
+          "options": [
+            "Count Cavour",
+            "Duke Metternich",
+            "Garibaldi",
+            "Louis Philippe"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Duke Metternich",
+          "solution": "Austrian Chancellor Metternich remarked this after the July Revolution of 1830 in France."
+        },
+        {
+          "id": "soc_006",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What was the main aim of the Treaty of Constantinople of 1832? Mention two points.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Recognition of Greece as an Independent Nation: Signed after the Greek War of Independence (started 1821), the Treaty of Constantinople (1832) formally recognised Greece as an independent sovereign state.\n2. Mobilisation of Nationalist Sentiment: European poets (like Lord Byron) and artists supported Greece as the cradle of European civilisation, inspiring wider nationalist movements.",
+          "solution": "Treaty of Constantinople (1832) is a high-frequency 1–2 mark MP Board question."
+        },
+        {
+          "id": "soc_007",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Who were 'Marianne' and 'Germania'? State their significance.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Marianne (France): A popular Christian female allegory representing the French nation, depicted with symbols of liberty and the republic (red cap, tricolour, cockade).\n2. Germania (Germany): The female allegory of the German nation, wearing a crown of oak leaves because the German oak stands for heroism.",
+          "solution": "Female allegories gave a concrete human face to the abstract idea of the nation."
+        },
+        {
+          "id": "soc_008",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain three main provisions of the Napoleonic Code (Civil Code of 1804).",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Abolition of Birth Privileges & Equality Before Law: All privileges based on birth were abolished and legal equality along with right to property was established across French-controlled regions.\n2. Administrative & Feudal Reforms: Administrative divisions were simplified, the feudal system was abolished, and peasants were freed from serfdom and manorial dues.\n3. Economic & Transport Modernisation: Guild restrictions in towns were removed, transport and communication systems were improved, and uniform weights, measures and a common national currency were introduced.",
+          "solution": "Three distinct points cover legal, social and economic dimensions clearly."
+        },
+        {
+          "id": "soc_009",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why did nationalist tensions emerge in the Balkans after 1871?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Ethnic Diversity & Ottoman Decline: The Balkans (modern Romania, Bulgaria, Albania, Greece, Serbia, Croatia, etc.) were inhabited by Slavs and ruled largely by the weakening Ottoman Empire.\n2. Romantic Nationalism & Mutual Rivalry: Inspired by romantic nationalism, Balkan nationalities broke away one by one and claimed independence, yet were fiercely jealous of one another and tried to expand at each other's expense.\n3. Big Power Interference: Major powers (Russia, Germany, England, Austro-Hungary) competed for trade, colonies and military influence in the Balkans, ultimately triggering the First World War in 1914.",
+          "solution": "Include Ottoman decline, internal Slav rivalries and European big-power competition."
+        },
+        {
+          "id": "soc_010",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the process of the Unification of Germany (1866–1871).",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Failure of Liberal Initiative (1848): In May 1848, middle-class professionals assembled at St. Paul's Church in Frankfurt Parliament to draft a German constitution, but the Prussian king rejected the crown and the military crushed the movement.\n2. Leadership of Prussia & Otto von Bismarck: Thereafter, Prussia took charge of German unification. Its Chief Minister Otto von Bismarck became the architect of the process, using the Prussian army and bureaucracy ('Blood and Iron').\n3. Three Wars in Seven Years: Bismarck fought three decisive wars against Denmark (1864), Austria (1866) and France (1870–71), all ending in Prussian victory and completing unification.\n4. Proclamation of German Empire (1871): On 18 January 1871, in the bitterly cold Hall of Mirrors at the Palace of Versailles, Prussian King William I was proclaimed German Emperor (Kaiser).",
+          "solution": "Dates (1848, 1864–1871, 18 Jan 1871) and Versailles Palace hall earn full 4 marks."
+        },
+        {
+          "id": "soc_011",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the stages of the Unification of Italy and the roles of Mazzini, Cavour and Garibaldi.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Fragmented Italy: During the mid-19th century, Italy was divided into seven states; only Sardinia-Piedmont was ruled by an Italian princely house.\n2. Giuseppe Mazzini's Vision: In the 1830s, Mazzini formed secret societies like 'Young Italy' (Marseilles) and 'Young Europe' (Berne) to spread republican ideals, though the 1831 and 1848 uprisings failed.\n3. Chief Minister Count Cavour's Diplomacy: Cavour (under King Victor Emmanuel II) forged a tactical diplomatic alliance with France and defeated Austrian forces in 1859, uniting northern Italy.\n4. Garibaldi & Red Shirts (1860): Giuseppe Garibaldi led armed volunteers ('Red Shirts') into South Italy and the Kingdom of the Two Sicilies in 1860, winning local peasant support to drive out Spanish rulers. In 1861, Victor Emmanuel II was proclaimed King of united Italy.",
+          "solution": "Highlight all four contributions: Victor Emmanuel II, Mazzini, Cavour and Garibaldi."
+        },
+        {
+          "id": "soc_012",
+          "type": "LONG",
+          "marks": 5,
+          "question": "How did culture (Romanticism, folk songs, language and music) play an important role in creating the idea of the nation in Europe?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Introduction: Nationalism in Europe did not develop solely through wars and territorial expansion; culture played an equally vital role in shaping collective national identity.\n1. Romanticism's Critique of Pure Reason: Romantic artists and poets criticised the glorification of reason and science, focusing instead on emotions, intuition and mystical feelings to build a shared cultural heritage.\n2. Folk Culture & 'Das Volk' (Johann Gottfried Herder): German philosopher Herder claimed that true German culture lay among the common people ('das volk'). Collecting folk songs, folk poetry and folk dances ('volksgeist') popularised the true spirit of the nation.\n3. Vernacular Language & Polish Resistance: Even under Russian occupation when Polish was banned from schools and Russian was imposed, the Polish clergy used the Polish language in church gatherings and religious instruction as a weapon of national resistance.\n4. Music & Operas (Karol Kurpinski): Polish nationalist Karol Kurpinski celebrated the national struggle through operas and music, turning folk dances like the 'polonaise' and 'mazurka' into nationalist symbols.\nConclusion: Thus, language, folklore and romantic art united ordinary masses emotionally behind the modern nation-state.",
+          "solution": "5-mark layout: Intro + 4 detailed examples (Herder, Brothers Grimm/folklore, Polish language, Kurpinski) + Conclusion."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch02",
+      "number": 2,
+      "title": "History Ch. 2: Nationalism in India",
+      "questions": [
+        {
+          "id": "soc_013",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "In which year did Mahatma Gandhi return to India from South Africa?",
+          "options": [
+            "January 1914",
+            "January 1915",
+            "March 1917",
+            "April 1919"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "January 1915",
+          "solution": "After successfully leading Satyagraha in South Africa, Gandhiji returned to India in January 1915."
+        },
+        {
+          "id": "soc_014",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The Jallianwala Bagh massacre took place on 13 April 1919 in the city of _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Amritsar",
+          "solution": "General Dyer blocked the exits and opened fire on peaceful Baisakhi pilgrims and Rowlatt Satyagrahis."
+        },
+        {
+          "id": "soc_015",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The Non-Cooperation Movement was withdrawn by Gandhiji in February 1922 after the Chauri Chaura incident.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — At Chauri Chaura (Gorakhpur, U.P.), a peaceful demonstration turned violent and protesters set a police station ablaze.",
+          "solution": "Gandhiji felt Satyagrahis needed proper training before mass struggles."
+        },
+        {
+          "id": "soc_016",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Who wrote the famous book 'Hind Swaraj' in 1909?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Mahatma Gandhi",
+          "solution": "In 'Hind Swaraj', Gandhiji declared that British rule survived in India only because of Indian cooperation."
+        },
+        {
+          "id": "soc_017",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "At which Congress Session was the demand for 'Purna Swaraj' (Complete Independence) formalised in December 1929?",
+          "options": [
+            "Calcutta Session",
+            "Nagpur Session",
+            "Lahore Session",
+            "Madras Session"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Lahore Session",
+          "solution": "Under the presidency of Jawaharlal Nehru, Lahore Congress declared 26 January 1930 as Independence Day."
+        },
+        {
+          "id": "soc_018",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who founded the 'Depressed Classes Association' in 1930?",
+          "options": [
+            "Mahatma Gandhi",
+            "Jyotiba Phule",
+            "Dr. B.R. Ambedkar",
+            "Periyar"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Dr. B.R. Ambedkar",
+          "solution": "Dr. B.R. Ambedkar organised Dalits into the Depressed Classes Association in 1930 and signed the Poona Pact in 1932."
+        },
+        {
+          "id": "soc_019",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What did Mahatma Gandhi mean by the idea of 'Satyagraha'?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Power of Truth & Non-Violence: Satyagraha emphasised the power of truth ('Satya') and the relentless search for truth through non-violent moral force ('Ahimsa').\n2. Appealing to the Conscience: Without seeking vengeance or using physical aggression, a Satyagrahi wins over the oppressor by appealing to their conscience rather than forcing them through violence.",
+          "solution": "Gandhiji successfully led early Satyagrahas at Champaran (1917), Kheda (1917) and Ahmedabad (1918)."
+        },
+        {
+          "id": "soc_020",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why was the Simon Commission (1928) boycotted in India?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. All-White Composition: Constituted in 1927 under Sir John Simon to look into India's constitutional system, the commission did not have a single Indian member — all members were British.\n2. Nationwide Protest: When it arrived in India in 1928, it was greeted with the slogan 'Go back Simon' by both Congress and the Muslim League.",
+          "solution": "Lala Lajpat Rai suffered fatal lathi blows during the anti-Simon protest in Lahore."
+        },
+        {
+          "id": "soc_021",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain the three early local Satyagraha movements led by Gandhiji in India (1917–1918).",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Champaran Satyagraha, Bihar (1917): Gandhiji travelled to Champaran to inspire indigo peasants to struggle against the oppressive European plantation ('tinkathia') system.\n2. Kheda Satyagraha, Gujarat (1917): Supporting peasants hit by crop failure and a plague epidemic, Gandhiji demanded relaxation in land revenue collection.\n3. Ahmedabad Mill Strike, Gujarat (1918): He organised a Satyagraha and hunger strike in support of cotton mill workers demanding better wages and plague bonus.",
+          "solution": "Always mention exact places and years: Champaran (1917), Kheda (1917), Ahmedabad (1918)."
+        },
+        {
+          "id": "soc_022",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why did Indians oppose the Rowlatt Act (1919)?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Passed Hurriedly Despite Indian Opposition: The Imperial Legislative Council passed the Act in March 1919 despite the united opposition of all Indian members.\n2. Enormous Police Powers: It gave the government sweeping powers to repress political activities and censor newspapers.\n3. Detention Without Trial: It allowed detention of political prisoners without trial for up to two years, sparking nationwide hartals on 6 April 1919.",
+          "solution": "Remember 'two years detention without trial' as the core oppressive clause."
+        },
+        {
+          "id": "soc_023",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What was the Poona Pact of September 1932? State its main terms.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Context: Dr. B.R. Ambedkar demanded separate electorates for Dalits at the Second Round Table Conference, which the British conceded; Gandhiji began a fast unto death fearing social division.\n2. Compromise & Reservation: Dr. Ambedkar eventually accepted Gandhiji's position, resulting in the Poona Pact of September 1932.\n3. Key Provision: It gave the Depressed Classes (later Scheduled Castes) reserved seats in provincial and central legislative councils, but they were to be voted in by the general electorate.",
+          "solution": "Poona Pact (1932) between Gandhiji and Dr. Ambedkar replaced separate electorates with reserved seats."
+        },
+        {
+          "id": "soc_024",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the Salt March (Dandi March) and why Salt became an effective symbol of resistance against British rule.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Gandhiji's Eleven Demands (31 January 1930): Gandhiji sent a letter to Viceroy Irwin stating eleven demands; the most stirring was the abolition of the salt tax.\n2. Why Salt as a Symbol: Salt was consumed alike by the rich and the poor and was one of the most essential items of food. The British tax on salt and government monopoly over its production revealed the most oppressive face of colonial rule.\n3. The Historic March (12 March – 6 April 1930): When Irwin refused to negotiate, Gandhiji started the 240-mile march on 12 March 1930 from Sabarmati Ashram to the coastal town of Dandi accompanied by 78 trusted volunteers.\n4. Beginning of Civil Disobedience: Walking about 10 miles a day for 24 days, he reached Dandi on 6 April 1930 and ceremonially violated the salt law by manufacturing salt from boiling sea water, launching the Civil Disobedience Movement nationwide.",
+          "solution": "Key figures: 31 Jan 1930 letter, 78 volunteers, 240 miles, 24 days, 12 March to 6 April 1930."
+        },
+        {
+          "id": "soc_025",
+          "type": "LONG",
+          "marks": 4,
+          "question": "How did the Non-Cooperation Movement unfold in towns, the countryside (Awadh) and among tribal peasants (Gudem Hills)?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. In Towns & Cities: Middle-class participation saw thousands of students leave government schools, headmasters/teachers resign, lawyers give up legal practices, foreign goods boycotted and liquor shops picketed; foreign cloth imports halved between 1921 and 1922.\n2. Countryside (Awadh Peasants): Led by Baba Ramchandra (an indentured labourer), Awadh peasants protested against exorbitant rents, forced labour ('begar') and lack of tenure by organising 'nai-dhobi bandhs' and forming the Oudh Kisan Sabha (Oct 1920).\n3. Tribal Movement (Gudem Hills, Andhra Pradesh): Under Alluri Sitaram Raju, tribals launched a militant guerrilla struggle in the early 1920s against colonial forest laws that denied them grazing rights and forced 'begar' for road building.\n4. Diverse Interpretations of Swaraj: While Gandhiji preached non-violence, tribal and peasant groups often interpreted 'Swaraj' through their own immediate grievances and militant methods.",
+          "solution": "Cover all three social arenas: Towns, Awadh Peasants (Baba Ramchandra) and Gudem Tribals (Alluri Sitaram Raju)."
+        },
+        {
+          "id": "soc_026",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Explain how a sense of collective belonging and nationalism developed among Indians through symbols, folklore and reinterpretation of history.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Introduction: Nationalism spreads when people begin to believe they are all part of the same nation and discover shared cultural bonds that bind them together.\n1. Image of Bharat Mata: First created by Bankim Chandra Chattopadhyay (who wrote 'Vande Mataram' in the 1870s, later included in 'Anandamath'), Bharat Mata was painted by Abanindranath Tagore in 1905 as an ascetic, calm, divine and spiritual figure.\n2. Revival of Indian Folklore: Nationalists like Rabindranath Tagore in Bengal and Natesa Sastri in Madras ('The Folklore of Southern India', 4 volumes) collected folk tales, ballads and nursery rhymes to preserve authentic traditional culture.\n3. Icons and Symbols — Tricolour Flags: During the Swadeshi Movement in Bengal, a tricolour flag (red, green, yellow) with eight lotuses and a crescent moon was designed. In 1921, Gandhiji designed the Swaraj flag (red, green, white) with a spinning wheel representing self-help.\n4. Reinterpretation of History: By the late 19th century, Indian writers countered British claims of Indian backwardness by writing proudly of ancient India's achievements in art, architecture, science, mathematics, religion and law.\nConclusion: Together, these cultural creations inspired pride, unity and sacrifice among diverse communities across India.",
+          "solution": "5-mark answer structure: Intro + 4 named cultural pillars + Conclusion."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch03",
+      "number": 3,
+      "title": "History Ch. 3: The Making of a Global World",
+      "questions": [
+        {
+          "id": "soc_027",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which deadly cattle disease killed nearly 90% of Africa's cattle in the 1890s and enabled European colonisation?",
+          "options": [
+            "Smallpox",
+            "Rinderpest",
+            "Cholera",
+            "Anthrax"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Rinderpest",
+          "solution": "Rinderpest (cattle plague) arrived in Africa in the late 1880s via infected British cattle imported into Eritrea."
+        },
+        {
+          "id": "soc_028",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Before its discovery by Christopher Columbus, the Americas had been cut off from regular contact with the rest of the world for millions of years; crops like _____ and maize came from American Indians.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Potatoes",
+          "solution": "Potatoes, soya, groundnuts, maize, tomatoes, chillies and sweet potatoes spread globally only after Columbus."
+        },
+        {
+          "id": "soc_029",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The 'Silk Routes' connected Asia only by land and never existed over sea.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "False — Historians have identified several Silk Routes over land and by sea, linking vast regions of Asia with Europe and northern Africa.",
+          "solution": "Chinese silk, pottery, Indian textiles and spices flowed west while gold and silver flowed east."
+        },
+        {
+          "id": "soc_030",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which two international financial institutions are famously known as the 'Bretton Woods Twins'?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "IMF and World Bank (IBRD)",
+          "solution": "Set up at the 1944 Bretton Woods Conference in New Hampshire, USA to preserve post-war economic stability."
+        },
+        {
+          "id": "soc_031",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What were 'Corn Laws' in Britain, and why were they abolished?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Meaning: Corn Laws were laws passed by the British government under pressure from landed groups restricting the import of cheap foreign corn (grain).\n2. Reason for Abolition: High food prices hurt industrialists and urban dwellers, who forced the government to abolish the Corn Laws in the mid-19th century so cheaper food could be imported.",
+          "solution": "After abolition, British agriculture could not compete with imports, triggering migration and global food trade."
+        },
+        {
+          "id": "soc_032",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did the global transfer of diseases (like smallpox) help European conquest of America in the 16th century?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Biological Vulnerability: Because America had been isolated for millions of years, its original inhabitants lacked immunity against diseases carried by Europeans.\n2. Smallpox as a Silent Weapon: Smallpox in particular proved a deadly killer; once introduced, it spread deep into the continent even ahead of European soldiers.\n3. Decimation of Communities: It wiped out whole communities, paving the way for Portuguese and Spanish conquest far more decisively than conventional firearms.",
+          "solution": "Guns could be bought or captured, but Native Americans had no biological immunity against smallpox."
+        },
+        {
+          "id": "soc_033",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the three types of flows (movements) within international economic exchanges identified by economists in the 19th century.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Economists identify three distinct types of global flows during the 19th century:\n1. Flow of Trade: Mainly trade in goods such as cloth, wheat and raw materials (e.g., India exporting raw cotton and opium while importing British textiles).\n2. Flow of Labour: Migration of people in search of employment — nearly 50 million Europeans emigrated to America and Australia, alongside Indian and Chinese indentured labourers sent to Caribbean islands, Mauritius and Fiji.\n3. Movement of Capital: Short-term or long-term investments over long distances (such as British capital invested in Indian railways, mines and plantations).\n4. Interconnection: All three flows were closely interwoven and reshaped everyday diets, jobs and colonial economies worldwide.",
+          "solution": "Listing Trade, Labour and Capital with concrete examples secures full marks."
+        },
+        {
+          "id": "soc_034",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the main causes and impact of the Great Depression (1929–mid 1930s) on the world and India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Causes: Agricultural overproduction kept prices depressed, and in the mid-1920s US overseas loans suddenly stopped (Stock Market Crash, October 1929), causing bank failures and collapse of currencies.\n2. Global Impact: Production, employment, incomes and trade declined catastrophically across Europe and North America.\n3. Impact on Indian Peasants: Between 1928 and 1934, India's exports and imports nearly halved and wheat prices fell by 50%. Colonial rulers refused to reduce land revenue, driving peasants into deep debt and distress sales of gold/silver.\n4. Urban Contrast: Urban salaried classes and landlords actually benefited from falling prices, while widespread rural misery fuelled support for Gandhiji's Civil Disobedience Movement.",
+          "solution": "Include 1929 crash, 50% fall in wheat prices, revenue refusal and India's gold exports."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch04",
+      "number": 4,
+      "title": "History Ch. 4: The Age of Industrialisation",
+      "questions": [
+        {
+          "id": "soc_035",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who improved the steam engine produced by Newcomen and patented the new engine in 1781?",
+          "options": [
+            "Richard Arkwright",
+            "James Hargreaves",
+            "James Watt",
+            "Gutenberg"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "James Watt",
+          "solution": "Mathew Boulton manufactured the new model patented by James Watt."
+        },
+        {
+          "id": "soc_036",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Before factories dotted Europe's landscape, large-scale industrial production for an international market took place in the countryside; historians call this phase _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Proto-industrialisation",
+          "solution": "Merchants moved to the countryside to supply money to peasants because urban trade guilds restricted production."
+        },
+        {
+          "id": "soc_037",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The 'Spinning Jenny' was devised by James Hargreaves in 1764 to speed up the spinning process.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — One worker turning a single wheel could set in motion a number of spindles and spin several threads simultaneously.",
+          "solution": "Many women workers attacked Spinning Jenny fearing unemployment."
+        },
+        {
+          "id": "soc_038",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What were the paid servants appointed by the East India Company to supervise weavers, collect supplies and examine cloth quality called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Gomasthas",
+          "solution": "Gomasthas replaced local merchants and often punished weavers for delays."
+        },
+        {
+          "id": "soc_039",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Who was a 'Jobber'? State two functions performed by a Jobber in Indian factories.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Role: An old, trusted worker employed by Indian industrialists to recruit new workers for mills.\n2. Functions: He brought workers from his village, ensured them jobs, helped them settle in the city and lent them money in times of crisis (often demanding gifts or money in return).",
+          "solution": "Jobbers became powerful figures exercising authority over workers' lives."
+        },
+        {
+          "id": "soc_040",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why did some industrialists in 19th-century Europe prefer hand labour over machines?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Plenty of Cheap Labour: Britain had no shortage of human labour; peasants moved to cities looking for work at very low wages.\n2. Seasonal Demand: Many industries (gas works, breweries, bookbinding, ship repair) needed extra hands only in peak seasons rather than year-round expensive machines.\n3. Intricate & Variety Goods: Machines produced uniform standardised goods, whereas upper-class aristocrats preferred intricate handmade designs (like 500 varieties of hammers and 45 kinds of axes in mid-19th century Britain).",
+          "solution": "Include wage cost, seasonal demand and preference for handmade luxury designs."
+        },
+        {
+          "id": "soc_041",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did the East India Company ensure regular supplies of cotton and silk goods from Indian weavers?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Eliminating Existing Traders: After gaining political power (post-1760s), the Company eliminated competing Indian traders and brokers to establish monopoly control over trade.\n2. Appointing Paid Gomasthas: It appointed paid servants called 'Gomasthas' to supervise weavers, collect cloth and inspect quality.\n3. System of Advances: Through advances (loans) to weavers, the Company bound them not to sell to any other buyer and forced them to accept low fixed prices.",
+          "solution": "This led to frequent clashes between weavers and arrogant gomasthas."
+        },
+        {
+          "id": "soc_042",
+          "type": "LONG",
+          "marks": 4,
+          "question": "How did Indian manufacturers use advertisements and labels to create a market for Swadeshi goods?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Visual Labels ('Made in India'): Manufacturers printed labels on cloth bundles clearly displaying the name of the mill and place of manufacture as a mark of quality and trust.\n2. Images of Indian Gods & Goddesses: Pictures of Krishna, Saraswati or Lakshmi were printed on labels so foreign-made items looked familiar and divinely approved to buyers.\n3. Calendars for Homes & Shops: By the late 19th century, manufacturers printed illustrated calendars hung in tea shops, offices and poor homes, repeatedly displaying brand messages throughout the year.\n4. Nationalist Message: Images of historical emperors, nawabs and explicit Swadeshi slogans declared: 'If you care for the nation, then buy products that Indians produce.'",
+          "solution": "Covers labels, deities, calendars and nationalist persuasion clearly."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch05",
+      "number": 5,
+      "title": "History Ch. 5: Print Culture and the Modern World",
+      "questions": [
+        {
+          "id": "soc_043",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Where was the earliest kind of print technology (hand printing) developed?",
+          "options": [
+            "Germany and France",
+            "China, Japan and Korea",
+            "England and Italy",
+            "India and Persia"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "China, Japan and Korea",
+          "solution": "From AD 594 onwards, books in China were printed by rubbing paper against the inked surface of woodblocks."
+        },
+        {
+          "id": "soc_044",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Johann Gutenberg developed the first-known printing press in Strasbourg, Germany in the 1430s, and the first book he printed was the _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Bible",
+          "solution": "About 180 copies of the Gutenberg Bible were printed, taking three years — remarkably fast for the time."
+        },
+        {
+          "id": "soc_045",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "'Print is the ultimate gift of God and the greatest one' was said by Martin Luther.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — In 1517, Martin Luther wrote his Ninety-Five Theses criticising practices of the Roman Catholic Church, triggering the Protestant Reformation.",
+          "solution": "Luther's New Testament translation sold 5,000 copies within weeks."
+        },
+        {
+          "id": "soc_046",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the first weekly newspaper in India brought out by James Augustus Hickey in 1780.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Bengal Gazette",
+          "solution": "Hickey described it as 'a commercial paper open to all, but influenced by none'."
+        },
+        {
+          "id": "soc_047",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who wrote 'Gulamgiri' (1871) exposing the injustices of the caste system in India?",
+          "options": [
+            "B.R. Ambedkar",
+            "Rammohun Roy",
+            "Jyotiba Phule",
+            "E.V. Ramaswamy Naicker"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Jyotiba Phule",
+          "solution": "Maratha pioneer of low-caste protest movements, Jyotiba Phule dedicated Gulamgiri to Americans who fought to free slaves."
+        },
+        {
+          "id": "soc_048",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What were 'Chapbooks' and 'Bibliotheque Bleue' in Europe?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Chapbooks (England): Cheap, pocket-sized books sold for a penny by travelling pedlars known as 'chapmen', enabling even poor people to read.\n2. Bibliotheque Bleue (France): Low-priced small books printed on poor-quality paper and bound in cheap blue covers in France.",
+          "solution": "Both expanded literacy among ordinary rural and working-class Europeans."
+        },
+        {
+          "id": "soc_049",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did the printing press create a new culture of reading and spread Enlightenment ideas in 18th-century Europe?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Lower Cost & Wider Access: Printing reduced the cost and time of producing books, flooding markets with affordable reading material for all sections of society.\n2. Hearing & Oral Reading Merged: Because literacy rates were still low, printers published illustrated ballads and folk tales that were read aloud in taverns and village gatherings.\n3. Challenge to Despotism & Church Authority: Thinkers like Voltaire and Rousseau used print to spread ideas of reason, equality and liberty, encouraging people to question traditional monarchy and superstition.",
+          "solution": "Include economic access, oral public reading and ideological impact."
+        },
+        {
+          "id": "soc_050",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What was the Vernacular Press Act of 1878, and why was it passed?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Origin (Modelled on Irish Press Laws): Passed in 1878 by Lord Lytton's colonial government to curb increasingly nationalist and critical vernacular Indian newspapers after the 1857 revolt.\n2. Extensive Censorship Powers: It gave the government sweeping rights to censor reports and editorials in the vernacular press.\n3. Seizure of Presses: If a newspaper published any report judged 'seditious', it was warned; ignoring the warning led to confiscation of the printing machinery and closure of the press.",
+          "solution": "Compare how newspapers like Kesari (Tilak) still persisted bravely."
+        },
+        {
+          "id": "soc_051",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the impact of print culture on women in India during the 19th century.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Growth of Women's Education: Liberal fathers and husbands began educating women at home and later sent them to schools established in cities after the mid-19th century.\n2. Autobiographies & Bold Voices: Women themselves began writing; Rashsundari Debi (East Bengal) learned secretly in her kitchen and wrote 'Amar Jiban' (1876), the first full-length autobiography in Bengali.\n3. Critique of Women's Plight: Writers like Kailashbashini Debi (1860s) and Tarabai Shinde & Pandita Ramabai (1880s Maharashtra) wrote passionately about the miserable treatment of women and upper-caste widows.\n4. Conservative Resistance & Print Resilience: While orthodox Hindus feared literate girls would be widowed and conservative Muslims feared Urdu romances would corrupt women, dedicated women journals discussed education, widow remarriage and national movements.",
+          "solution": "Mention Rashsundari Debi ('Amar Jiban', 1876), Kailashbashini Debi, Tarabai Shinde and Pandita Ramabai."
+        },
+        {
+          "id": "soc_052",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain why some people in 18th-century Europe feared the easy availability of printed books.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Fear of Rebellious & Irreligious Thoughts: Religious authorities and monarchs worried that without control over what was printed and read, rebellious and irreligious ideas would spread rapidly.\n2. Erosion of Traditional Authority: If common people began reading freely, the prestige of established sacred texts and the authority of the Church and state would be undermined.\n3. Example of Menocchio & Index of Prohibited Books: Italian miller Menocchio reinterpreted the Bible in ways that enraged the Catholic Church (eventually executed), prompting the Roman Church to maintain an 'Index of Prohibited Books' from 1558.\n4. Criticism by Scholars: Even humanist Erasmus expressed anxiety that a swarm of meaningless, subversive books might drown out genuine scholarly work.",
+          "solution": "Highlight Menocchio, Index of Prohibited Books (1558), monarchs and Erasmus."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch06",
+      "number": 6,
+      "title": "Geography Ch. 1: Resources and Development",
+      "questions": [
+        {
+          "id": "soc_053",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which soil is also known as 'Regur soil' and is ideal for growing cotton?",
+          "options": [
+            "Alluvial soil",
+            "Black soil",
+            "Laterite soil",
+            "Arid soil"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Black soil",
+          "solution": "Black soil covers Deccan trap plateaus (Maharashtra, Saurashtra, Malwa, MP) and has high moisture retention."
+        },
+        {
+          "id": "soc_054",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The first International Earth Summit was held in June 1992 in _____ (Brazil), adopting Agenda 21.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Rio de Janeiro",
+          "solution": "Over 100 heads of states met to address urgent problems of environmental protection and socio-economic development."
+        },
+        {
+          "id": "soc_055",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Khadar is the older alluvial soil containing higher concentration of kanker nodules than Bangar.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "False — Bangar is old alluvial soil with more kanker nodules; Khadar is new alluvial soil, finer and more fertile.",
+          "solution": "Reverse definition is a classic 1-mark trap in MP Board exams."
+        },
+        {
+          "id": "soc_056",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the total geographical area of India?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "3.28 million sq km",
+          "solution": "About 43% is plain, 30% mountains and 27% plateau."
+        },
+        {
+          "id": "soc_057",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What is meant by 'Sustainable Development'?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Present Needs Without Future Compromise: Sustainable economic development means development should take place without damaging the environment.\n2. Inter-Generational Equity: Development in the present should not compromise with the needs of the future generations.",
+          "solution": "This definition comes directly from the Brundtland Commission Report (1987) and NCERT Ch. 1."
+        },
+        {
+          "id": "soc_058",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain the three steps involved in Resource Planning in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Identification & Inventory of Resources: Surveying, mapping, and qualitative and quantitative estimation and measurement of resources across various regions of the country.\n2. Evolving a Planning Structure: Developing appropriate technology, skilled personnel and institutional frameworks to implement resource development plans.\n3. Matching with National Development Plans: Aligning local and regional resource development plans with overall national development goals (begun in India since the First Five-Year Plan).",
+          "solution": "Three sequential steps: Identification -> Planning Structure -> Matching with National Goals."
+        },
+        {
+          "id": "soc_059",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "State three human causes of land degradation in different states of India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Mining & Quarrying: Abandoned mining sites leave deep scars and overburden, causing severe land degradation in Jharkhand, Chhattisgarh, Madhya Pradesh and Odisha.\n2. Overgrazing: Excess grazing by livestock has degraded vast areas in Gujarat, Rajasthan, Madhya Pradesh and Maharashtra.\n3. Over-Irrigation: Excessive irrigation causes waterlogging, increasing salinity and alkalinity in the soils of Punjab, Haryana and western Uttar Pradesh.",
+          "solution": "Map each cause to specific Indian states as given in NCERT."
+        },
+        {
+          "id": "soc_060",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Distinguish between Alluvial Soil and Black Soil on four bases.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Formation: Alluvial soil is formed by deposition of silt brought by three great Himalayan river systems (Indus, Ganga, Brahmaputra); Black soil is formed by weathering of volcanic basalt lava rocks (Deccan Trap).\n2. Distribution: Alluvial soil covers the entire northern plains and eastern coastal deltas; Black soil is found in Maharashtra, Malwa (Madhya Pradesh), Chhattisgarh and Gujarat.\n3. Composition & Texture: Alluvial contains sand, silt and clay rich in potash, phosphoric acid and lime; Black soil is made of extremely fine clayey material rich in calcium carbonate, magnesium, potash and lime (poor in phosphoric content).\n4. Crops & Moisture Behaviour: Alluvial soil is ideal for paddy, wheat and sugarcane; Black soil retains moisture well, develops deep cracks in dry summers aiding aeration, and is ideal for cotton.",
+          "solution": "Four clear comparative criteria give full credit."
+        },
+        {
+          "id": "soc_061",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain any four effective methods of Soil Conservation against soil erosion.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Contour Ploughing: Ploughing along the contour lines of hills slows down the flow of water down the slopes and prevents sheet and gully erosion.\n2. Terrace Cultivation: Cutting flat steps on steep hill slopes (common in Western and Central Himalayas) restricts surface runoff and retains soil.\n3. Strip Cropping: Dividing large fields into strips and growing strips of grass between crops breaks the force of the wind.\n4. Shelter Belts: Planting rows of trees around fields acts as windbreaks, successfully stabilising sand dunes and checking wind erosion in western India.",
+          "solution": "Briefly explain what soil erosion is before listing the 4 methods."
+        },
+        {
+          "id": "soc_062",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "In which type of soil does intense leaching occur due to heavy tropical rainfall, making it suitable for tea, coffee and cashew nut with proper manuring?",
+          "options": [
+            "Red and Yellow soil",
+            "Laterite soil",
+            "Forest soil",
+            "Alluvial soil"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Laterite soil",
+          "solution": "Laterite comes from Latin 'later' meaning brick; found in Kerala, Karnataka, Tamil Nadu, MP and hilly Odisha."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch07",
+      "number": 7,
+      "title": "Geography Ch. 2: Forest and Wildlife Resources",
+      "questions": [
+        {
+          "id": "soc_063",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "In which year was the Indian Wildlife (Protection) Act implemented?",
+          "options": [
+            "1952",
+            "1972",
+            "1980",
+            "1992"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "1972",
+          "solution": "The Act banned hunting, protected habitats and restricted wildlife trade, creating protected schedules of species."
+        },
+        {
+          "id": "soc_064",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "'Project Tiger', one of the well-publicised wildlife conservation campaigns in the world, was launched in the year _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1973",
+          "solution": "Madhya Pradesh (Kanha, Bandhavgarh, Pench, Satpura) has a major concentration of tiger reserves."
+        },
+        {
+          "id": "soc_065",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Madhya Pradesh has the largest area under permanent forests in India, constituting about 75% of its total forest area.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — Reserved and protected forests together are referred to as permanent forest estates.",
+          "solution": "Key Madhya Pradesh state fact frequently tested in MP Board."
+        },
+        {
+          "id": "soc_066",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What was the famous community movement in the Himalayas to resist deforestation and encourage afforestation?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Chipko Movement",
+          "solution": "Villagers hugged trees in the Uttarakhand Himalayas to stop commercial felling."
+        },
+        {
+          "id": "soc_067",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What are 'Sacred Groves'? Give one example from India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Definition: Patches of virgin forests preserved by local communities out of traditional religious reverence ('nature worship'), where human interference and tree felling are strictly prohibited.\n2. Examples: Mundas and Santhals of Chota Nagpur worship Mahua and Kadamba trees; Bishnois of Rajasthan protect blackbuck, nilgai and peacocks around villages.",
+          "solution": "Sacred groves represent ancient Indian biodiversity conservation."
+        },
+        {
+          "id": "soc_068",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Classify forests in India into three administrative categories as managed by the Forest Department.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Reserved Forests: More than half of India's total forest land falls here; considered the most valuable for conservation of forest and wildlife resources (strictest protection).\n2. Protected Forests: Almost one-third of the total forest area is protected forest, safeguarded from any further depletion (found in Bihar, Haryana, Punjab, HP, Odisha, Rajasthan).\n3. Unclassed Forests: Other forests and wastelands belonging to both government and private individuals or communities (high share in North-Eastern states and parts of Gujarat).",
+          "solution": "Know the exact shares (>50%, ~33%, remainder) and protection levels."
+        },
+        {
+          "id": "soc_069",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Describe any three steps taken by local communities in India to conserve forests and wildlife.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Sariska Tiger Reserve (Rajasthan): Villagers fought against mining in the reserve area by citing the Wildlife Protection Act.\n2. Bhairodev Dakav 'Sonchuri' (Alwar): Residents of five villages declared 1,200 hectares of forest as Bhairodev Dakav Sonchuri with their own strict rules banning hunting and outside encroachments.\n3. Joint Forest Management (JFM) & Beej Bachao Andolan: Since 1988 (formally started in Odisha), JFM involves local village institutions in protecting degraded forests in return for non-timber forest produce, while farmers in Tehri led the Beej Bachao Andolan for chemical-free traditional crops.",
+          "solution": "Real community case studies from NCERT make answers authoritative."
+        },
+        {
+          "id": "soc_070",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain why conservation of forests and wildlife is essential in India and how human activities have threatened biodiversity.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Ecological Life Support: Forests and wildlife preserve ecological diversity and vital life-support systems — water, air and soil — while maintaining genetic diversity of plants and animals.\n2. Expansion of Railways, Agriculture & Mining: During colonial rule and after independence, agricultural expansion, commercial monoculture ('enrichment plantation' like teak/chir pine), railway expansion and mining destroyed natural mixed habitats.\n3. Poaching & Habitat Fragmentation: Illegal poaching for tiger skin, bones, elephant ivory and rhino horns alongside major river-valley dams and urbanisation sharply reduced wildlife populations.\n4. Measures Required: Strict enforcement of the Wildlife Protection Act (1972), Project Tiger (1973), expansion of biosphere reserves and active participation of forest-dwelling communities under JFM.",
+          "solution": "Cover ecological importance, threats and concrete conservation actions."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch08",
+      "number": 8,
+      "title": "Geography Ch. 3: Water Resources",
+      "questions": [
+        {
+          "id": "soc_071",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who proudly proclaimed dams as the 'temples of modern India'?",
+          "options": [
+            "Mahatma Gandhi",
+            "Jawaharlal Nehru",
+            "Sardar Vallabhbhai Patel",
+            "Dr. Rajendra Prasad"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Jawaharlal Nehru",
+          "solution": "He believed dams would integrate development of agriculture and village economy with rapid industrialisation."
+        },
+        {
+          "id": "soc_072",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In arid and semi-arid regions of Rajasthan (Bikaner, Phalodi, Barmer), almost all houses traditionally had underground tanks called _____ for storing drinking water.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Tankas",
+          "solution": "Rainwater stored in tankas is known locally as 'Palar Pani' and considered the purest form of natural water."
+        },
+        {
+          "id": "soc_073",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Tamil Nadu is the first state in India to have made rooftop rainwater harvesting structures compulsory to all houses across the state.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — There are legal provisions to punish defaulters under the Tamil Nadu Municipal Act.",
+          "solution": "A standard 1-mark MP Board board question."
+        },
+        {
+          "id": "soc_074",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the 200-year-old traditional irrigation system in Meghalaya that taps stream and spring water using bamboo pipes.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Bamboo Drip Irrigation System",
+          "solution": "18–20 litres of water enters the bamboo pipe system and reduces to 20–80 drops per minute at the plant site."
+        },
+        {
+          "id": "soc_075",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What are the two main qualitative and quantitative causes of water scarcity?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Quantitative Causes: Rapidly growing population, over-exploitation for expanding irrigated agriculture (to produce more food) and water-intensive industries/urbanisation lowering groundwater tables.\n2. Qualitative Causes: Even where water is ample, domestic sewage, industrial toxic effluents, chemical pesticides and fertilisers pollute water, making it hazardous for human use.",
+          "solution": "Always distinguish between quantity shortage and quality pollution."
+        },
+        {
+          "id": "soc_076",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "State three advantages of Multi-Purpose River Projects.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Irrigation & Drinking Water: Stored water in reservoirs supports year-round irrigation for agriculture and supplies clean drinking water to towns.\n2. Hydroelectric Power Generation: Falling water drives turbines to generate clean, renewable electricity (accounting for ~22% of total electricity in the past).\n3. Flood Control & Inland Navigation: Dams regulate seasonal river flows to check devastating floods and also support fish breeding, recreation and inland water transport.",
+          "solution": "Examples: Bhakra-Nangal (Sutlej-Beas), Hirakud (Mahanadi), Sardar Sarovar (Narmada)."
+        },
+        {
+          "id": "soc_077",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why have multi-purpose river projects and large dams come under severe opposition and scrutiny in recent years?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Ecological & Aquatic Harm: Regulating and damming rivers alters their natural flow, causing excessive sedimentation at reservoir bottoms, poorer natural silt fertilisation on floodplains and barriers to aquatic migration/spawning.\n2. Large-Scale Displacement: Mega reservoirs submerge vast forests and agricultural lands, displacing thousands of local tribal and farming families (leading to movements like Narmada Bachao Andolan and Tehri Dam Andolan).\n3. Crop Pattern Shift & Inter-State Disputes: Assured canal water encourages farmers to shift to water-intensive commercial crops causing soil salinisation, while triggering inter-state disputes like the Krishna-Godavari or Kaveri disputes.",
+          "solution": "Contrast advantages clearly with ecological and social costs."
+        },
+        {
+          "id": "soc_078",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe traditional rainwater harvesting systems practised across different regions of India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Hills & Mountains (Western Himalayas): People built diversion channels like 'guls' or 'kuls' for irrigation in Himachal Pradesh and Uttarakhand.\n2. Arid & Semi-Arid Rajasthan: Rooftop rainwater harvesting stored water in underground 'tankas'; agricultural fields were converted into rain-fed storage structures called 'khadins' (Jaisalmer) and 'johads' (other parts of Rajasthan).\n3. Flood Plains of Bengal: Farmers developed inundation channels to irrigate agricultural fields during seasonal floods.\n4. Meghalaya & Shillong: Rooftop harvesting is nearly universal in Shillong despite nearby Cherrapunji/Mawsynram rainfall, alongside Meghalaya's 200-year-old Bamboo Drip Irrigation for black pepper and betel leaf plantations.",
+          "solution": "Regional matching (guls/kuls, tankas/khadins/johads, inundation channels, bamboo drip) guarantees full marks."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch09",
+      "number": 9,
+      "title": "Geography Ch. 4: Agriculture",
+      "questions": [
+        {
+          "id": "soc_079",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which crop is known as the 'Golden Fibre' of India?",
+          "options": [
+            "Cotton",
+            "Jute",
+            "Silk",
+            "Hemp"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Jute",
+          "solution": "West Bengal, Bihar, Assam, Odisha and Meghalaya are major jute producers used for gunny bags, mats and ropes."
+        },
+        {
+          "id": "soc_080",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "'Slash and burn' agriculture is locally known as 'Bewar' or 'Dahiya' in _____ Pradesh and 'Jhumming' in North-Eastern India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Madhya",
+          "solution": "Madhya Pradesh local name ('Bewar' or 'Dahiya') is especially important for MP Board exams."
+        },
+        {
+          "id": "soc_081",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Rabi crops are sown in winter from October to December and harvested in summer from April to June.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — Major Rabi crops include wheat, barley, peas, gram and mustard.",
+          "solution": "Winter precipitation from western temperate cyclones helps Rabi crops."
+        },
+        {
+          "id": "soc_082",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which country is the largest producer as well as consumer of pulses in the world?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "India",
+          "solution": "Pulses (tur, urad, moong, masur, gram) are leguminous crops that restore soil fertility by fixing atmospheric nitrogen (except arhar)."
+        },
+        {
+          "id": "soc_083",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who initiated the 'Bhoodan-Gramdan' movement (Bloodless Revolution) in India?",
+          "options": [
+            "Mahatma Gandhi",
+            "Vinoba Bhave",
+            "Jawaharlal Nehru",
+            "M.S. Swaminathan"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Vinoba Bhave",
+          "solution": "Started at Pochampalli (Andhra Pradesh), where Shri Ram Chandra Reddy offered 80 acres of land to 80 landless villagers."
+        },
+        {
+          "id": "soc_084",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Distinguish between Rabi and Kharif cropping seasons with two examples each.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Rabi Season: Sown in winter (October–December) and harvested in summer (April–June). Main crops: Wheat, gram, mustard and barley.\n2. Kharif Season: Sown with the onset of monsoon (June–July) and harvested in September–October. Main crops: Paddy (rice), maize, jowar, bajra, cotton and soyabean.",
+          "solution": "Zaid is the short summer season between Rabi and Kharif (watermelon, cucumber, muskmelon)."
+        },
+        {
+          "id": "soc_085",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "State three features of Commercial Farming / Plantation Agriculture in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Use of Modern Inputs: Uses higher doses of HYV (High Yielding Variety) seeds, chemical fertilisers, insecticides and pesticides to maximise productivity.\n2. Market Orientation: Crops are grown primarily for sale in domestic and international markets (e.g., rice is a commercial crop in Punjab-Haryana though subsistence in Odisha).\n3. Single-Crop Plantations: In plantation farming, a single crop (tea in Assam/Darjeeling, coffee in Karnataka, rubber in Kerala, sugarcane, banana) is grown over a vast estate using migrant labour and good transport links to processing factories.",
+          "solution": "Include Assam tea / Karnataka coffee / Kerala rubber examples."
+        },
+        {
+          "id": "soc_086",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Mention the geographical conditions required for the growth of Rice (Paddy).",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Climate & Temperature: Rice is a Kharif crop requiring high temperature (above 25°C) and high humidity.\n2. Rainfall: It requires heavy annual rainfall above 100 cm; in low-rainfall areas like Punjab, Haryana and western UP, it is grown with dense canal and tubewell irrigation.\n3. Major Producing Regions: Plains of north and north-eastern India, coastal regions and deltaic areas (West Bengal, UP, Punjab, Andhra Pradesh, Tamil Nadu).",
+          "solution": "Temperature (>25°C), Rainfall (>100 cm) and regions make a complete 3-mark Geography answer."
+        },
+        {
+          "id": "soc_087",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the geographical conditions required for Wheat and Sugarcane cultivation in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "A. Wheat (India's second most important cereal):\n1. Temperature & Rainfall: It is a Rabi crop needing a cool growing season and bright sunshine at ripening, with 50 to 75 cm of evenly distributed annual rainfall.\n2. Major Zones: The Ganga-Satluj plains in the north-west and black soil region of the Deccan (Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar, Rajasthan).\nB. Sugarcane (Tropical & Subtropical crop):\n3. Climate & Water: Grows well in hot and humid climate with 21°C to 27°C temperature and annual rainfall between 75 cm and 100 cm (requiring irrigation in drier belts).\n4. Regions: Can grow on a variety of soils needing manual labour; major states are Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh, Bihar, Punjab and Haryana.",
+          "solution": "Present Wheat (2 points) and Sugarcane (2 points) neatly under clear headings."
+        },
+        {
+          "id": "soc_088",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the technological and institutional reforms introduced in Indian agriculture after Independence.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Institutional Land Reforms (Post-1950s): Collectivisation, consolidation of land holdings ('Chakbandi'), cooperation and abolition of the Zamindari system were given priority in the First Five-Year Plan.\n2. Green & White Revolutions (1960s–70s): Introduction of HYV seeds, chemical fertilisers, irrigation and farm machinery boosted foodgrain production; Operation Flood boosted dairy.\n3. Comprehensive Reforms (1980s–90s): Provision for crop insurance against drought, flood, cyclone, fire and disease; establishment of Grameen banks, cooperative societies and banks for low-interest loans.\n4. Farmer Support Schemes: Introduction of Kisan Credit Card (KCC), Personal Accident Insurance Scheme (PAIS), Minimum Support Price (MSP) and special weather/agriculture bulletins on radio and TV.",
+          "solution": "Mention Zamindari abolition, Green/White Revolution, Crop Insurance, KCC/PAIS and MSP."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch10",
+      "number": 10,
+      "title": "Geography Ch. 5: Minerals and Energy Resources",
+      "questions": [
+        {
+          "id": "soc_089",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which is the finest iron ore with a very high iron content up to 70% and excellent magnetic qualities?",
+          "options": [
+            "Hematite",
+            "Magnetite",
+            "Limonite",
+            "Siderite"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Magnetite",
+          "solution": "Hematite (50–60% iron) is the most important industrial iron ore in terms of quantity used, while Magnetite has up to 70% iron."
+        },
+        {
+          "id": "soc_090",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The Bailadila hills of Bastar district in Chhattisgarh look like the hump of an ox and yield very high-grade _____ ore.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Hematite (Iron)",
+          "solution": "Iron ore from Bailadila is exported to Japan and South Korea via Visakhapatnam port."
+        },
+        {
+          "id": "soc_091",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The Balaghat mines in Madhya Pradesh are famous for producing copper.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — Balaghat (Malanjkhand) in MP, Khetri in Rajasthan and Singhbhum in Jharkhand are leading copper producers.",
+          "solution": "Critical Madhya Pradesh mineral fact."
+        },
+        {
+          "id": "soc_092",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which mineral is obtained from Bauxite ore and combines strength with extreme lightness and good conductivity?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Aluminium",
+          "solution": "Panchpatmali deposits in Koraput (Odisha) and Amarkantak plateau (MP) are major bauxite regions."
+        },
+        {
+          "id": "soc_093",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Distinguish between Ferrous and Non-Ferrous minerals with two examples each.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Ferrous Minerals: Minerals that contain iron and provide a strong base for metallurgical industries. Examples: Iron ore, Manganese, Chromite.\n2. Non-Ferrous Minerals: Minerals that do not contain iron, yet play a vital role in electrical, engineering and metallurgical industries. Examples: Copper, Bauxite, Lead, Zinc, Gold.",
+          "solution": "Ferrous minerals account for about three-fourths of total value of metallic mineral production in India."
+        },
+        {
+          "id": "soc_094",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Distinguish between Conventional and Non-Conventional sources of energy.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Exhaustibility & Renewal: Conventional sources (coal, petroleum, natural gas, firewood) are mostly exhaustible and finite (except hydro), whereas non-conventional sources (solar, wind, tidal, biogas, geothermal) are renewable and inexhaustible.\n2. Environmental Impact: Conventional fossil fuels emit smoke and greenhouse gases causing pollution, whereas non-conventional energy is clean and eco-friendly.\n3. Cost & Availability: Conventional fuels rely on long-established grids but incur recurring fuel costs; non-conventional plants have high initial setup costs but low running costs.",
+          "solution": "Contrast clearly across 3 points with examples."
+        },
+        {
+          "id": "soc_095",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why is it necessary to conserve mineral resources? State three measures to conserve them.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Why Needed: Minerals are finite, non-renewable geological endowments formed over millions of years; rapid extraction raises costs as mining goes deeper and reduces ore quality.\nMeasures:\n1. Recycling of Metals: Using scrap metals (iron, aluminium, copper) instead of fresh ore mining.\n2. Planned & Sustainable Mining: Upgrading mining and extraction technologies to allow profitable use of low-grade ores.\n3. Use of Substitutes: Developing non-mineral alternatives (e.g., fibre optics, plastics/ceramics where suitable) and improving energy efficiency.",
+          "solution": "Cover both 'why' and 'how' (3 measures) cleanly."
+        },
+        {
+          "id": "soc_096",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the four varieties of Coal found in India and major Indian coalfields.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Coal occurs in four main grades based on carbon content and compression depth:\n1. Peat: Formed by decaying plants in swamps; has low carbon (<40%), high moisture and low heating capacity.\n2. Lignite: A low-grade brown coal which is soft with high moisture content; principal reserves are in Neyveli (Tamil Nadu) used for electricity generation.\n3. Bituminous: Buried deep and subjected to high temperatures, it is the most popular coal for commercial use (metallurgical/coking coal in smelting iron).\n4. Anthracite: The highest quality hard coal with >80% carbon content (found in limited quantities in J&K).\nMajor Indian Coalfields: Gondwana coal (>200 million years old) lies in Damodar valley (Jharia, Raniganj, Bokaro) and Godavari, Mahanadi, Son and Wardha valleys; Tertiary coal (55 million years old) occurs in Meghalaya, Assam, Arunachal Pradesh and Nagaland.",
+          "solution": "Mention all 4 coal grades + Gondwana & Tertiary regions."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch11",
+      "number": 11,
+      "title": "Geography Ch. 6: Manufacturing Industries",
+      "questions": [
+        {
+          "id": "soc_097",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which city is known as the 'Electronic Capital of India'?",
+          "options": [
+            "Mumbai",
+            "Bengaluru",
+            "Hyderabad",
+            "Pune"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Bengaluru",
+          "solution": "Bengaluru leads India's IT and electronics industry alongside Noida, Mumbai, Chennai, Hyderabad and Pune."
+        },
+        {
+          "id": "soc_098",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Chhotanagpur plateau region has the maximum concentration of _____ and steel industries in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Iron",
+          "solution": "Low cost of iron ore, high-grade raw materials in proximity, cheap labour and vast home market explain this concentration."
+        },
+        {
+          "id": "soc_099",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The textile industry is the only industry in India which is self-reliant and complete in the value chain — from raw material to the highest value-added products.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — It contributes significantly to industrial production, employment generation and foreign exchange earnings.",
+          "solution": "Standard 1-mark MP Board board question."
+        },
+        {
+          "id": "soc_100",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the agency through which public sector steel plants market their steel in India?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "SAIL (Steel Authority of India Limited)",
+          "solution": "Major public sector plants include Bhilai, Durgapur, Rourkela, Bokaro and Salem."
+        },
+        {
+          "id": "soc_101",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What are 'Basic (Key) Industries' and 'Consumer Industries'? Give one example of each.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Basic or Key Industries: Industries that supply their products as raw materials to manufacture other goods. Examples: Iron and steel, copper smelting, aluminium smelting.\n2. Consumer Industries: Industries that produce goods directly for use by consumers. Examples: Sugar, toothpaste, paper, sewing machines, fans.",
+          "solution": "Classification based on main role of the product."
+        },
+        {
+          "id": "soc_102",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why is the manufacturing sector considered the backbone of economic development in India?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Modernises Agriculture & Creates Non-Farm Jobs: Manufacturing supplies tools, fertilisers, pumps and tractors while reducing heavy dependence of people on agricultural income by providing jobs in secondary and tertiary sectors.\n2. Eradicates Unemployment & Poverty: Industrial expansion creates large-scale employment and reduces regional economic disparities when industries are set up in backward areas.\n3. Earns Foreign Exchange & Prosperity: Export of manufactured goods expands trade and commerce, bringing vital foreign exchange; nations transforming raw materials into high-value goods become prosperous.",
+          "solution": "Three textbook points covering agriculture, jobs and trade."
+        },
+        {
+          "id": "soc_103",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why were cotton textile industries concentrated in the Maharashtra and Gujarat cotton-growing belt in early years?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Raw Material & Climate: Abundant availability of raw cotton and a moist coastal climate (preventing yarn from breaking easily during spinning) suited early mills.\n2. Transport & Port Facilities: Good railway connectivity and accessible seaports (Mumbai, Kandla) enabled easy import of machinery and export of finished textiles.\n3. Market, Capital & Cheap Labour: A vast domestic market, available banking/capital in Mumbai-Ahmedabad and cheap skilled/unskilled labour supported rapid growth.",
+          "solution": "Notice the role of moist climate + Mumbai port + raw cotton."
+        },
+        {
+          "id": "soc_104",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the four types of environmental pollution caused by industries and suggest four control measures.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Four Industrial Pollutions:\n1. Air Pollution: Emission of sulphur dioxide, carbon monoxide and particulate smoke from chemical factories, brick kilns and refineries.\n2. Water Pollution: Discharge of toxic dyes, acids, heavy metals (lead, mercury) and synthetic chemicals by paper, textile, chemical and tannery mills.\n3. Thermal Pollution: Release of hot cooling water from factories and thermal plants into rivers without cooling harms aquatic life.\n4. Noise Pollution: High-intensity sound from industrial machinery, generators and pneumatic drills causes stress and hearing impairment.\nControl Measures: (i) Treating hot water and effluents in three stages (primary, secondary, tertiary) before river release; (ii) Fitting electrostatic precipitators, scrubbers and fabric filters in smokestacks; (iii) Using oil/gas instead of coal to reduce smoke; (iv) Installing silencers on noisy machines and harvesting rainwater.",
+          "solution": "Cover all 4 pollutions + NTPC-style pollution control measures."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch12",
+      "number": 12,
+      "title": "Geography Ch. 7: Lifelines of National Economy",
+      "questions": [
+        {
+          "id": "soc_105",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which two extreme cities are connected by the East-West Corridor of India's Golden Quadrilateral Super Highways?",
+          "options": [
+            "Mumbai and Kolkata",
+            "Silchar and Porbandar",
+            "Srinagar and Kanniyakumari",
+            "Delhi and Chennai"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Silchar (Assam) and Porbandar (Gujarat)",
+          "solution": "The North-South Corridor links Srinagar (J&K) to Kanniyakumari (Tamil Nadu)."
+        },
+        {
+          "id": "soc_106",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "_____ is the deepest, landlocked and well-protected seaport on the eastern coast of India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Vishakhapatnam",
+          "solution": "Originally conceived as an outlet for iron ore exports from Bailadila."
+        },
+        {
+          "id": "soc_107",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Roadways hold an edge over railways in undulating, steep mountain terrain and in providing door-to-door service.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — Construction cost of roads is also much lower than that of railway lines.",
+          "solution": "Also acts as feeder transport to railway stations, air and sea ports."
+        },
+        {
+          "id": "soc_108",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which organisation constructs and maintains roads in the bordering areas of India (established in 1960)?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Border Roads Organisation (BRO)",
+          "solution": "BRO built strategic high-altitude roads in the Himalayas including the Atal Tunnel."
+        },
+        {
+          "id": "soc_109",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What is 'Balance of Trade'? When is it said to be favourable?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Meaning: The balance of trade of a country is the difference between the total value of its exports and the total value of its imports.\n2. Favourable vs Unfavourable: When the value of exports exceeds the value of imports, it is called a 'Favourable Balance of Trade'; conversely, if imports exceed exports, it is an 'Unfavourable Balance of Trade'.",
+          "solution": "Export - Import = Balance of Trade."
+        },
+        {
+          "id": "soc_110",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Mention three advantages of Pipeline Transport in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Transport of Fluids & Slurry: Pipelines transport crude oil, petroleum products, natural gas and even solids converted into slurry (like iron ore) directly from fields to refineries and fertiliser plants.\n2. Low Running Cost & Minimal Losses: Initial laying cost is high, but subsequent running costs are minimal and trans-shipment losses or weather delays are virtually eliminated.\n3. Strategic Networks: Key networks include Upper Assam to Kanpur, Salaya (Gujarat) to Jalandhar, and the famous HVJ (Hazira-Vijaipur-Jagdishpur) gas pipeline passing through Madhya Pradesh.",
+          "solution": "Include HVJ pipeline (passes through Vijaipur, MP!) as a concrete example."
+        },
+        {
+          "id": "soc_111",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why are means of transport and communication called the 'lifelines' of a nation and its economy?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Linking Production & Consumption: Goods and services do not move from supply locations to demand locations on their own; efficient transport connects factories, farms and consumers across India.\n2. Global Integration & National Unity: Railways, airways, ports, internet and telecom convert a vast, diverse country into an integrated market and unite people across distances.\n3. Economic & Emergency Support: Modern trade, tourism, disaster relief and national defence all depend directly on dense and reliable transport-communication networks.",
+          "solution": "Shows why trade, transport and communication are complementary."
+        },
+        {
+          "id": "soc_112",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain why Roadways have an edge over Railways in India, and list any four major problems faced by Indian Railways.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "A. Advantages of Roadways over Railways:\n1. Lower cost and ability to traverse dissected, undulating and steep mountain slopes (like the Himalayas).\n2. Economical for short distances, fewer persons and small amounts of perishable goods, providing true door-to-door service.\nB. Problems Faced by Indian Railways:\n3. Ticketless Travel & Vandalism: Many passengers travel without tickets, and theft/damage of railway property causes heavy financial losses.\n4. Unnecessary Chain Pulling & Delays: Frequent pulling of alarm chains without valid emergency slows trains and disrupts schedules alongside flood/landslide disruptions.",
+          "solution": "Give 2 clear points on Roadways edge and 2–4 distinct points on Railway challenges."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch13",
+      "number": 13,
+      "title": "Civics Ch. 1: Power-sharing",
+      "questions": [
+        {
+          "id": "soc_113",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "In Sri Lanka, which act of 1956 recognised Sinhala as the only official language, disregarding Tamil?",
+          "options": [
+            "Act of 1948",
+            "Official Language Act of 1956",
+            "Colombo Accord 1972",
+            "Panchayat Act"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Official Language Act of 1956",
+          "solution": "Preferential policies for Sinhala applicants in universities and government jobs alienated Sri Lankan Tamils."
+        },
+        {
+          "id": "soc_114",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In Belgium's capital city _____, 80% of the people speak French while 20% are Dutch-speaking.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Brussels",
+          "solution": "Nationally 59% in Flemish speak Dutch, 40% in Wallonia speak French, and 1% speak German."
+        },
+        {
+          "id": "soc_115",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "'Community Government' in Belgium is elected by people belonging to one language community — Dutch, French or German-speaking.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — It has power regarding cultural, educational and language-related issues.",
+          "solution": "Belgium's third tier of government helped avert civil conflict."
+        },
+        {
+          "id": "soc_116",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the belief that the majority community should rule a country in whichever way it wants, disregarding minority wishes, called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Majoritarianism",
+          "solution": "Practised in Sri Lanka after 1948, resulting in a prolonged civil war until 2009."
+        },
+        {
+          "id": "soc_117",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why was the tension between Dutch-speaking and French-speaking communities acute in Belgium during the 1950s–60s?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Economic & Educational Disparity: The minority French-speaking community was relatively rich and powerful, which was resented by the Dutch-speaking majority who got economic and educational benefits much later.\n2. Special Status of Brussels: Dutch-speakers were a majority in the country (59%) but a minority in the capital Brussels (20%).",
+          "solution": "Both imbalance factors are central to Belgium's story."
+        },
+        {
+          "id": "soc_118",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Distinguish between 'Prudential' and 'Moral' reasons for power-sharing with one example each.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Prudential Reason (Based on Careful Calculation of Gains & Losses): Power-sharing helps reduce the possibility of social conflict, violence and political instability, preserving national unity. Example: Reserving seats for minorities or Belgium's equal cabinet representation.\n2. Moral Reason (Based on Intrinsic Value): Power-sharing is the very spirit of democracy; citizens have a right to be consulted on how they are governed, making the government legitimate. Example: Grassroots Panchayati Raj and free citizen participation.\n3. Key Difference: Prudential reasons stress better practical outcomes, whereas moral reasons emphasise the inherent ethical value of democracy.",
+          "solution": "Must define both terms and give one clear example of each."
+        },
+        {
+          "id": "soc_119",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "State three majoritarian measures adopted by the Sri Lankan government after 1948.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Sinhala Supremacy (1956 Act): An Act passed in 1956 recognised Sinhala as the sole official language, ignoring Tamil.\n2. Preferential Government Policies: Universities and government jobs gave preference to Sinhala applicants.\n3. State Protection of Buddhism: A new constitution stipulated that the state shall protect and foster Buddhism, deepening Tamil alienation and leading to demands for 'Tamil Eelam' and civil war.",
+          "solution": "Remember the 3 pillars: Language (1956), Jobs/Universities, and Buddhism."
+        },
+        {
+          "id": "soc_120",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the four key elements of the Belgian Model of power-sharing accommodation (1970–1993).",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Between 1970 and 1993, Belgian leaders amended their constitution four times to work out an innovative inclusive arrangement:\n1. Equal Ministers in Central Government: The number of Dutch and French-speaking ministers in the central government must be equal, and special laws require majority support from both linguistic groups.\n2. Autonomous State Governments: Many powers of the central government were given to the state governments of Flanders and Wallonia; state governments are not subordinate to the centre.\n3. Separate Brussels Government with Equal Representation: Brussels has a separate government in which both French and Dutch communities have equal representation (French speakers accepted parity in Brussels because Dutch speakers accepted parity at the Centre).\n4. Community Government: A third kind of government elected by each language community (Dutch, French, German) handles cultural, educational and language matters, making Brussels the headquarters of the European Union.",
+          "solution": "All 4 constitutional pillars are essential for a 4-mark Politics answer."
+        },
+        {
+          "id": "soc_121",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Describe the four major forms of power-sharing in modern democracies.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Introduction: Unlike old beliefs that power must reside in one person or place, modern democracies share power widely to prevent tyranny and reflect citizens' voices.\n1. Horizontal Distribution (Organs of Government): Power is shared among the Legislature, Executive and Judiciary placed at the same level, creating a system of 'checks and balances' (e.g., judges appointed by executive can review laws made by legislature).\n2. Vertical Division (Federal Government): Power is shared among governments at different levels — a Union/Central government for the entire country, State/Provincial governments, and Local self-governments (Panchayats and Municipalities in India).\n3. Sharing Among Social Groups: Power may be shared among religious and linguistic groups, such as 'Community Government' in Belgium or reserved constituencies in Indian assemblies and parliament for weaker sections and women.\n4. Sharing Among Political Parties, Pressure Groups & Movements: Through multiparty competition and coalition governments, as well as traders', farmers' and workers' associations influencing policy decisions.\nConclusion: Thus, power-sharing strengthens democracy both prudentially and morally.",
+          "solution": "5-mark rubric: Intro + Horizontal (checks & balances) + Vertical (federal) + Social groups + Parties/Coalitions + Conclusion."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch14",
+      "number": 14,
+      "title": "Civics Ch. 2: Federalism",
+      "questions": [
+        {
+          "id": "soc_122",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which subject falls under the 'Concurrent List' of the Indian Constitution?",
+          "options": [
+            "Defence",
+            "Police",
+            "Education and Forests",
+            "Banking"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Education and Forests",
+          "solution": "Both Union and State governments can make laws on Concurrent List subjects; in case of conflict, Union law prevails."
+        },
+        {
+          "id": "soc_123",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "By the 73rd and 74th Constitutional Amendments of 1992, at least _____ of all positions in local bodies are reserved for women.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "One-third",
+          "solution": "Additionally, an independent State Election Commission was created in each state to conduct panchayat and municipal elections."
+        },
+        {
+          "id": "soc_124",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "India is a 'Holding Together' federation where the Central Government tends to be more powerful vis-a-vis the States.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — India, Spain and Belgium are Holding Together federations, whereas USA, Switzerland and Australia are Coming Together federations.",
+          "solution": "Distinguish both types carefully for exams."
+        },
+        {
+          "id": "soc_125",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the political head of a Municipal Corporation called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Mayor",
+          "solution": "For a Gram Panchayat, the head is Sarpanch; for a Zilla Parishad, Zilla Parishad Chairperson."
+        },
+        {
+          "id": "soc_126",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What are 'Residuary Subjects'? Who has the power to legislate on them in India?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Meaning: Subjects that do not fall into any of the three lists — Union, State or Concurrent — or emerged after the Constitution was made (such as Computer Software, Cyber Law and E-commerce).\n2. Authority: Under Article 248 of the Indian Constitution, only the Union (Central) Government has the power to make laws on residuary subjects.",
+          "solution": "Computer software is the textbook example of a residuary subject."
+        },
+        {
+          "id": "soc_127",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain the three-fold distribution of legislative powers between the Union and State Governments in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Union List (National Importance): Includes defence, foreign affairs, banking, communications and currency. Only the Union Government makes uniform national laws.\n2. State List (State & Local Importance): Includes police, trade, commerce, agriculture and irrigation. State Governments alone normally make laws on these.\n3. Concurrent List (Common Interest): Includes education, forests, trade unions, marriage, adoption and succession. Both Union and States can legislate, with Union law prevailing if a conflict arises.",
+          "solution": "Mention 3 examples per list + rule for conflict resolution."
+        },
+        {
+          "id": "soc_128",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did the creation of Linguistic States and Language Policy strengthen Indian federalism?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Linguistic States (since 1956): Despite initial fears of disintegration, reorganising states largely along linguistic lines (and later cultural/geographical identity like Nagaland, Uttarakhand, Jharkhand) made administration easier and kept the nation united.\n2. Flexible Language Policy: The Constitution did not grant the status of 'national language' to any single language; Hindi was identified as the official language alongside 22 Scheduled Languages (8th Schedule).\n3. Continuation of English & States' Choice: Responding to non-Hindi states' concerns, the Centre allowed English to continue alongside Hindi for official purposes and permitted states to use their own official languages.",
+          "solution": "Contrast India's flexibility with Sri Lanka's rigid Sinhala-only imposition."
+        },
+        {
+          "id": "soc_129",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain any four major features of Federalism.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Two or More Tiers of Government: A federal system has at least two levels of government (Central and State/Regional), each governing the same citizens but with distinct jurisdictions.\n2. Constitutional Guarantee of Jurisdiction: The powers and jurisdictions of each tier in legislation, taxation and administration are clearly specified in the written Constitution.\n3. Rigid Amendment & Independent Judiciary: Fundamental provisions of the Constitution cannot be changed unilaterally by one level alone (requiring mutual consent), and independent courts (Supreme Court) act as an umpire in disputes between levels.\n4. Financial Autonomy & Dual Objectives: Sources of revenue for each tier are clearly specified to ensure financial autonomy, helping safeguard national unity while accommodating regional diversity.",
+          "solution": "Any 4 of the 7 standard NCERT features are required for 4 marks."
+        },
+        {
+          "id": "soc_130",
+          "type": "LONG",
+          "marks": 4,
+          "question": "State four major steps taken towards Decentralisation in India through the 1992 Constitutional Amendments.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Regular Mandatory Elections: It became constitutionally mandatory to hold regular elections to local government bodies (Panchayats and Municipalities) every five years.\n2. Reservations for SCs, STs, OBCs & Women: Seats are reserved in elected bodies and executive heads for Scheduled Castes, Scheduled Tribes and Other Backward Classes, and at least one-third of all seats are reserved for women.\n3. Independent State Election Commission: An independent State Election Commission was created in every state specifically to conduct free and fair panchayat and municipal elections.\n4. Sharing of Power & Revenue: State governments are required to share certain powers and financial revenues with local government bodies (varies across states).",
+          "solution": "These reforms created the largest democratic grassroots experiment (~36 lakh elected representatives)."
+        },
+        {
+          "id": "soc_131",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "How many languages (including Hindi) are recognised as Scheduled Languages in the Eighth Schedule of the Indian Constitution?",
+          "options": [
+            "14",
+            "18",
+            "22",
+            "25"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "22 languages",
+          "solution": "States have their own official languages too, and central government exams can be taken in any Scheduled Language."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch15",
+      "number": 15,
+      "title": "Civics Ch. 3: Gender, Religion and Caste",
+      "questions": [
+        {
+          "id": "soc_132",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "What does the 'Equal Remuneration Act, 1976' provide?",
+          "options": [
+            "Free education for girls",
+            "Equal wages should be paid to equal work",
+            "33% reservation in Parliament",
+            "Abolition of dowry"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Equal wages should be paid to equal work",
+          "solution": "Despite this law, women are often paid less than men in sports, cinema, factories and fields."
+        },
+        {
+          "id": "soc_133",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "When beliefs of one religion are presented as superior to those of other religions and state power is used to dominate others, it is known as _____ politics.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Communal",
+          "solution": "Communalism can take forms of everyday prejudices, majoritarianism, political mobilisation and communal violence."
+        },
+        {
+          "id": "soc_134",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "India is a secular state because the Constitution does not declare any official religion and grants freedom to profess, practise and propagate any religion.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — However, the Constitution allows the state to intervene in religious matters to ensure equality (e.g., banning untouchability).",
+          "solution": "Know all 4 constitutional safeguards of Indian secularism."
+        },
+        {
+          "id": "soc_135",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is a person who believes in equal rights and opportunities for women and men called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Feminist",
+          "solution": "Feminist movements demanded equal political, legal, educational and career rights for women."
+        },
+        {
+          "id": "soc_136",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What is meant by 'Sexual Division of Labour'? Give an example.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Definition: A system in which all work inside the home is either done by the women of the family or organised by them through domestic helpers, while men perform outside paid work.\n2. Example: Even though men can cook or tailor professionally in hotels and shops, inside families cooking, cleaning and childcare are wrongly treated as exclusively 'women's responsibility'.",
+          "solution": "As a result, women's unpaid household work is rarely valued or counted economically."
+        },
+        {
+          "id": "soc_137",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Mention three ways in which women still face discrimination and disadvantage in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Literacy & Dropout Gap: According to Census 2011, female literacy is much lower (~65%) than male literacy (~82%), and a smaller proportion of girls pursue higher studies due to preference for sons' education.\n2. Low Share in High-Paid Jobs & Wage Gap: Women work longer hours on average than men, yet most household work is unpaid, and even in paid sectors women frequently receive lower wages despite the Equal Remuneration Act, 1976.\n3. Declining Child Sex Ratio & Violence: Preference for sons led to sex-selective abortions, reducing the child sex ratio (919 girls per 1,000 boys in Census 2011), alongside harassment and domestic violence.",
+          "solution": "Use exact Census data / Equal Remuneration Act (1976) for strong board answers."
+        },
+        {
+          "id": "soc_138",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "State three constitutional provisions that make India a Secular State.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. No Official State Religion: Unlike Sri Lanka (Buddhism) or Pakistan (Islam), the Indian Constitution does not accord special status to any religion.\n2. Freedom of Religion (Art. 25–28): Every citizen has the freedom to profess, practise and propagate any religion, or not to follow any religion.\n3. Prohibition of Discrimination & Equality Reform: The Constitution prohibits discrimination on grounds of religion and empowers the state to intervene in religious practices to ensure intra-religious equality (such as abolishing untouchability).",
+          "solution": "Three clear constitutional features complete the 3-mark answer."
+        },
+        {
+          "id": "soc_139",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain how caste affects politics and how politics in turn influences the caste system in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "A. Caste in Politics:\n1. Ticket & Cabinet Selection: Parties keep caste composition of constituencies in mind when nominating candidates and forming ministries to muster necessary support.\n2. Appeals & Universal Suffrage: Candidates appeal to caste sentiments during campaigns, while 'one person, one vote' has forced leaders to mobilise castes that were previously treated as inferior.\nB. Politics in Caste (How Politics Shapes Caste):\n3. Broadening Caste Coalitions: Each caste group tries to become bigger by incorporating neighbouring sub-castes and forming wider coalitions with other castes through negotiation.\n4. Empowering Backward Groups: New caste identities like 'backward' and 'forward' groups have allowed Dalits and OBCs to demand better access to decision-making, land and dignity, though over-focus on caste can divert attention from poverty and corruption.",
+          "solution": "Always cover BOTH sides: Caste -> Politics AND Politics -> Caste."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch16",
+      "number": 16,
+      "title": "Civics Ch. 4: Political Parties",
+      "questions": [
+        {
+          "id": "soc_140",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "What are the three components of a political party?",
+          "options": [
+            "Voters, police and judges",
+            "The leaders, the active members and the followers",
+            "Ministers, governors and speakers",
+            "Rich, middle and poor"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "The leaders, the active members and the followers",
+          "solution": "A political party is a group of people who come together to contest elections and hold power in government."
+        },
+        {
+          "id": "soc_141",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Changing party allegiance from the party on which a person got elected (to a legislative body) to a different party is called _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Defection",
+          "solution": "The Constitution was amended (52nd Amendment, 1985 — Anti-Defection Law) so MPs/MLAs lose their seat if they defect."
+        },
+        {
+          "id": "soc_142",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "To be recognised as a National Party by the Election Commission of India, a party must win at least 6% of total votes in Lok Sabha or four-state Assembly elections and win at least 4 seats in the Lok Sabha.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — As per Election Commission criteria for National Parties (State Party requires 6% votes + 2 Assembly seats).",
+          "solution": "Exact 6% + 4 Lok Sabha seats criterion is often asked in 1M & 2M questions."
+        },
+        {
+          "id": "soc_143",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Who founded the Bahujan Samaj Party (BSP) in 1984?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Kanshi Ram",
+          "solution": "BSP draws inspiration from Sahu Maharaj, Mahatma Phule, Periyar and Babasaheb Ambedkar."
+        },
+        {
+          "id": "soc_144",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Differentiate between a One-Party System and a Multi-Party System with examples.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. One-Party System: Only one party is allowed to control and run the government (e.g., Communist Party in China). It is not considered democratic as voters have no real choice.\n2. Multi-Party System: Several parties compete for power, and more than two parties have a reasonable chance of forming government alone or in alliance/coalition (e.g., India, NDA/INDIA alliances).",
+          "solution": "USA and UK follow a Two-Party System."
+        },
+        {
+          "id": "soc_145",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why are political parties essential in a modern democracy? Give three reasons.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Coherent Policies Instead of Fractured Promises: Without parties, every candidate would be independent and no one could make major policy promises for the whole nation or ensure a stable government.\n2. Collective Responsibility & Legislature Support: Parties group diverse opinions into a few basic positions so governments can secure majority support in legislatures and be held accountable.\n3. Link Between Citizens & Government: Representative democracies rely on parties to gather public views, form strong opposition and keep governments connected to ordinary people.",
+          "solution": "Think: What would happen if all candidates were independent? That answers this cleanly."
+        },
+        {
+          "id": "soc_146",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain any three challenges faced by political parties in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Lack of Internal Democracy: Concentration of power in one or a few top leaders; parties rarely keep membership registers, hold organisational meetings or conduct internal elections.\n2. Dynastic Succession: Because procedures are opaque, top positions in many parties are often controlled by members of one family, sidelining ordinary dedicated workers.\n3. Growing Role of Money and Muscle Power & Lack of Meaningful Choice: Rich candidates and those with criminal backgrounds often get tickets to win elections, while ideological differences between major parties have narrowed.",
+          "solution": "Four classic challenges: Internal democracy, Dynastic succession, Money/Muscle, Lack of choice."
+        },
+        {
+          "id": "soc_147",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Suggest four effective measures and recent steps to reform political parties in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Recent Legal Reforms:\n1. Anti-Defection Law: Under the Constitutional amendment, if any elected MLA or MP changes parties, they immediately lose their seat in the legislature, reducing opportunistic defections.\n2. Mandatory Affidavits (Supreme Court Order): Every election candidate must file an affidavit declaring full details of their property and pending criminal cases.\n3. Income Tax & Organisational Elections (ECI Order): The Election Commission mandated political parties to hold organisational elections and file income tax returns.\nFurther Suggested Reforms:\n4. Regulation of Internal Affairs, Women's Quota & State Funding: A law should require parties to keep transparent membership registers and internal elections, allocate at least one-third of party tickets to women candidates, and introduce state funding of elections (e.g., petrol, paper, telephone support) alongside public pressure.",
+          "solution": "Combine the 3 existing reforms (Anti-defection, Affidavit, ECI IT return) + suggested reforms (1/3rd women tickets, internal law, state funding)."
+        },
+        {
+          "id": "soc_148",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Describe five major functions performed by Political Parties in a democracy.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Introduction: Political parties are the most visible institutions of democracy, bringing together people with shared political visions to compete for power.\n1. Contesting Elections: Parties select and put up candidates in elections (chosen by top leaders in India or by members/supporters in countries like the USA).\n2. Putting Forward Policies and Programmes: Parties bundle vast public opinions into clear policy packages from which voters choose.\n3. Making Laws & Running Government: Since most legislators belong to a party, parties decisively shape lawmaking and recruit/train leaders to run ministries.\n4. Role of Opposition: Parties that lose elections play the crucial role of opposition by voicing alternate views, exposing failures and checking government excesses.\n5. Shaping Public Opinion & Access to Welfare Schemes: Parties raise public issues through movements and pressure groups, and party workers help ordinary citizens access government offices and welfare schemes.\nConclusion: Thus, healthy, accountable political parties are indispensable for representative democracy.",
+          "solution": "5 distinct NCERT functions wrapped with Introduction & Conclusion."
+        },
+        {
+          "id": "soc_149",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "When several parties in a multi-party system join hands for the purpose of contesting elections and winning power, what is it called?",
+          "options": [
+            "A coalition",
+            "An alliance or a front",
+            "Defection",
+            "Secularism"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "An alliance or a front",
+          "solution": "For example, NDA, UPA/INDIA and Left Front in India."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch17",
+      "number": 17,
+      "title": "Civics Ch. 5: Outcomes of Democracy",
+      "questions": [
+        {
+          "id": "soc_150",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Why is democracy considered better than dictatorship or any other alternative form of government?",
+          "options": [
+            "It guarantees fastest economic growth",
+            "It has zero corruption",
+            "It promotes equality, dignity and provides a method to resolve conflicts",
+            "It eliminates all poverty immediately"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "It promotes equality, dignity and provides a method to resolve conflicts",
+          "solution": "Democracy is slow in decision-making, yet it is a legitimate people's own government."
+        },
+        {
+          "id": "soc_151",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "A democratic government ensures that decision-making is based on norms and procedures, giving citizens the right to examine the process — this feature is called _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Transparency",
+          "solution": "Laws like the Right to Information (RTI, 2005) empower Indian citizens to verify how decisions were taken."
+        },
+        {
+          "id": "soc_152",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Democracies always achieve a drastically higher economic growth rate than dictatorships.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "False — Historically (1950–2000), dictatorships had a slightly higher average growth rate, though among poor countries the difference is negligible.",
+          "solution": "Economic growth depends on population size, global situation, cooperation and priorities — not government type alone."
+        },
+        {
+          "id": "soc_153",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "In democratic politics, which feature makes a democratic government definitely better than non-democratic regimes despite slow procedures?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Legitimacy (People's Own Government)",
+          "solution": "An overwhelming majority worldwide supports rule by elected representatives."
+        },
+        {
+          "id": "soc_154",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why are democratic decisions often slower than non-democratic decisions, yet more acceptable and effective?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Deliberation & Negotiation: Democracy relies on wide debate, consultation and adherence to rules and procedures, which naturally takes more time than an autocrat issuing orders.\n2. Higher Acceptability: Because procedures are followed transparently, decisions taken by a democratic government are far more acceptable to citizens and less likely to spark sudden resistance.",
+          "solution": "The extra time spent in deliberation pays off in long-term stability."
+        },
+        {
+          "id": "soc_155",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain how democracy produces an 'Accountable, Responsive and Legitimate' government.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Accountable: Citizens have the right to choose their rulers and control them through regular free and fair elections, open public debate and laws like RTI (transparency).\n2. Responsive: A democratic government is expected to be attentive to the needs and demands of ordinary citizens and largely free of corruption, even if real democracies fall short at times.\n3. Legitimate: Above all, a democratic government is the people's own chosen government, giving it unmatched moral and political legitimacy worldwide.",
+          "solution": "Dedicate 1 clear paragraph each to Accountable, Responsive and Legitimate."
+        },
+        {
+          "id": "soc_156",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How does democracy accommodate social diversity peacefully? Mention two conditions necessary for achieving it.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Democracy prevents deep social divisions from turning explosive by offering dialogue and peaceful power-sharing, provided two conditions are met:\n1. Not Simply Majority Rule: The majority community/group must always work with the minority so the government represents the general view rather than permanent domination.\n2. No Permanent Birth-Based Majority: Rule by majority must remain a political majority on each election/issue, not a permanent religious, racial or linguistic group shutting out minorities.",
+          "solution": "Sri Lanka is an example of failing these conditions; Belgium succeeded."
+        },
+        {
+          "id": "soc_157",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain how democracy promotes 'Dignity and Freedom of Citizens' — with special reference to women and disadvantaged castes.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Core Moral Principle: Respect for and equal treatment of every individual are the core passions of democracy, transforming people from 'subjects' into rights-bearing 'citizens'.\n2. Dignity of Women: Most societies were historically male-dominated; long democratic struggles forced legal and moral recognition of women's equality (equal pay, property rights, political quotas), making unacceptable sexism easier to challenge legally.\n3. Dignity of Disadvantaged Castes: In India, democracy has strengthened the claims of disadvantaged and discriminated castes for equal status and equal opportunity, giving caste injustices no legal or moral sanction.\n4. Continuous Test & Citizen Expectations: In a democracy, the very fact that citizens complain and demand higher rights shows their awareness and active expectation that democracy will keep improving.",
+          "solution": "Cover citizens vs subjects, women's dignity, Dalit/caste equality and expectations as proof of success."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch18",
+      "number": 18,
+      "title": "Economics Ch. 1: Development",
+      "questions": [
+        {
+          "id": "soc_158",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which organisation publishes the Human Development Report comparing countries on education, health and per capita income?",
+          "options": [
+            "World Bank",
+            "UNDP (United Nations Development Programme)",
+            "IMF",
+            "WTO"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "UNDP (United Nations Development Programme)",
+          "solution": "World Bank classifies countries primarily using Per Capita Income alone."
+        },
+        {
+          "id": "soc_159",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Per Capita Income of a country is calculated by dividing its total national income by its total _____.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Population",
+          "solution": "Also known as Average Income; useful for comparison, though it hides inequalities of distribution."
+        },
+        {
+          "id": "soc_160",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Different persons can have different as well as conflicting developmental goals.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — For example, industrialists want more dams for electricity, while displaced tribals oppose large dams that submerge their lands.",
+          "solution": "Core concept of Economics Ch. 1."
+        },
+        {
+          "id": "soc_161",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the number of children who die before the age of one year per 1,000 live children born in that particular year called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Infant Mortality Rate (IMR)",
+          "solution": "Lower IMR indicates better maternal and child healthcare facilities (e.g., Kerala has much lower IMR than Bihar)."
+        },
+        {
+          "id": "soc_162",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Mention any two non-material things (other than income) that people value in development.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Equal Treatment, Freedom & Dignity: People desire respect from others, absence of discrimination, and freedom in personal and social life.\n2. Security & Quality Environment: Safe working/living conditions, clean air, pollution-free surroundings, quality healthcare and strong family/social bonds.",
+          "solution": "Money cannot buy a pollution-free environment or unadulterated medicines unless a community provides them."
+        },
+        {
+          "id": "soc_163",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why is Per Capita Income (World Bank criterion) not an adequate indicator of overall development? Give three reasons.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Hides Income Inequalities: Average income does not show how wealth is actually distributed — a country can have high average income while a few billionaires hold most wealth and the majority remains poor.\n2. Ignores Health & Education: Higher income alone does not guarantee low Infant Mortality Rate, high Literacy Rate or high Life Expectancy (e.g., Kerala outperforms richer states in health and schooling).\n3. Ignores Public Facilities & Sustainability: Average income overlooks clean drinking water, pollution-free air, security and sustainable resource use.",
+          "solution": "Use the classic 'five chairs / equal vs unequal country' insight + Kerala vs Haryana comparison."
+        },
+        {
+          "id": "soc_164",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Define: (a) Literacy Rate, (b) Net Attendance Ratio, and (c) Body Mass Index (BMI).",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Literacy Rate: Measures the proportion of literate population in the 7-and-above age group.\n2. Net Attendance Ratio: The total number of children of age group 14 and 15 years attending school as a percentage of total number of children in the same age group.\n3. Body Mass Index (BMI): Weight in kilograms divided by the square of height in metres (kg/m²); a BMI below 18.5 indicates undernourishment and above 25 indicates overweight.",
+          "solution": "Memorise exact definitions (7+ age group, 14–15 age group, kg/m², <18.5 / >25)."
+        },
+        {
+          "id": "soc_165",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why is the issue of 'Sustainability' crucial for future development? Give an example of groundwater.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Exhaustion of Non-Renewable Stocks: Rapid extraction of crude oil and minerals risks leaving future generations without vital energy and industrial resources.\n2. Overuse of Renewable Resources: Even renewable resources like groundwater get depleted if extraction exceeds natural rainwater recharge.\n3. India's Groundwater Crisis: Recent evidence shows ~300 districts in India experienced over 4-metre groundwater drops in 20 years, especially in agriculturally prosperous Punjab, western UP and rocky Deccan plateaus.",
+          "solution": "'We have not inherited the world from our forefathers — we have borrowed it from our children.'"
+        },
+        {
+          "id": "soc_166",
+          "type": "LONG",
+          "marks": 4,
+          "question": "What are Public Facilities? Explain why they are often cheaper and more effective than private provision with examples.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Meaning: Essential services provided collectively by the government for all citizens, such as clean drinking water, government schools, primary health centres, public sanitation and the Public Distribution System (PDS).\n2. Cheaper Through Collective Provision: Providing common security for a whole locality or running a school for all children costs far less per person than every family hiring private guards or private tutors individually.\n3. Income Cannot Buy Everything Alone: An individual's higher money income cannot by itself buy a pollution-free environment or protect against infectious diseases unless the entire community takes collective preventive steps.\n4. State Examples: Kerala has a very low Infant Mortality Rate despite moderate per capita income precisely because of strong basic public health and educational facilities, and states with well-functioning PDS ration shops maintain much better nutrition levels.",
+          "solution": "Public facilities highlight why UNDP considers health & education alongside income."
+        },
+        {
+          "id": "soc_167",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "According to World Bank criteria, countries with per capita income of US$ 63,400 per annum and above (or 2017 benchmark ~$49,300+ / updated World Bank threshold) are called High-Income countries, while India falls into which category?",
+          "options": [
+            "High Income Country",
+            "Lower Middle Income Country",
+            "Zero Income Country",
+            "Developed OECD Country"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Lower Middle Income Country",
+          "solution": "India lies in the lower middle income group because its per capita income is lower than high-income benchmarks."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch19",
+      "number": 19,
+      "title": "Economics Ch. 2: Sectors of the Indian Economy",
+      "questions": [
+        {
+          "id": "soc_168",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which sector has emerged as the largest producing sector in India in terms of share in GDP (GVA)?",
+          "options": [
+            "Primary Sector",
+            "Secondary Sector",
+            "Tertiary Sector (Service Sector)",
+            "Quaternary Sector"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Tertiary Sector (Service Sector)",
+          "solution": "While Primary employs the highest share of workers (~44%+), Tertiary contributes over half of GDP."
+        },
+        {
+          "id": "soc_169",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Under Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) 2005, all those able and in need of work in rural areas are guaranteed _____ days of employment in a year.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "100",
+          "solution": "If the government fails to provide employment within 15 days, it gives unemployment allowances; one-third of jobs are reserved for women."
+        },
+        {
+          "id": "soc_170",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "GDP (Gross Domestic Product) includes the value of all intermediate goods separately in addition to final goods.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "False — Only the value of FINAL goods and services produced within a country during a particular year is counted to avoid double-counting.",
+          "solution": "For example, the price of wheat and flour is already embedded in the final price of biscuits."
+        },
+        {
+          "id": "soc_171",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is unemployment where more people are visibly employed on a task (like agriculture) than are actually needed, so removing a few does not reduce total output, called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Disguised Unemployment (Underemployment)",
+          "solution": "Also called hidden unemployment, widespread on small family farms in India."
+        },
+        {
+          "id": "soc_172",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "TISCO (Tata Iron and Steel Company) and Reliance Industries belong to which sector based on ownership?",
+          "options": [
+            "Public Sector",
+            "Private Sector",
+            "Primary Sector",
+            "Unorganised Sector"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Private Sector",
+          "solution": "Public Sector examples include Indian Railways, Post Office and SAIL."
+        },
+        {
+          "id": "soc_173",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Classify economic activities into Primary, Secondary and Tertiary sectors with two examples each.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Primary Sector (Natural Exploitation): Producing goods directly by exploiting natural resources — e.g., Agriculture, Dairy, Fishing, Forestry, Mining.\n2. Secondary Sector (Industrial/Manufacturing): Transforming natural products into other forms through manufacturing — e.g., Making sugar from sugarcane, spinning yarn from cotton, brick-making.\n3. Tertiary Sector (Services): Activities that aid production and transport rather than producing physical goods — e.g., Banking, Transport, Teaching, Healthcare, IT.",
+          "solution": "Tertiary sector is also known as the Service Sector."
+        },
+        {
+          "id": "soc_174",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why is the Tertiary (Service) sector becoming so important in India? Explain three reasons.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Rising Need for Basic Services: In any developing country, government responsibility for hospitals, schools, post/telegraph, police, courts, banks, transport and defence steadily expands.\n2. Demand Generated by Agriculture & Industry: Growth in farming and manufacturing increases demand for transport, storage, wholesale/retail trade and credit.\n3. Higher Incomes & New IT Services: Rising personal incomes spur demand for tourism, private hospitals, restaurants and coaching, while Information & Communication Technology (ICT) services have grown rapidly worldwide.",
+          "solution": "Include basic public services + agro/industrial support + IT & high-income services."
+        },
+        {
+          "id": "soc_175",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain three ways to create more employment opportunities in rural and semi-rural areas of India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Investing in Irrigation & Agricultural Infrastructure: Constructing small dams, wells and canals enables farmers to grow two crops a year (e.g., wheat after paddy), doubling farm work.\n2. Cheap Credit, Cold Storage & Agro-Processing: Providing affordable bank credit, rural roads, cold storages and dal/honey processing mills in semi-rural areas creates local non-farm jobs.\n3. Social Infrastructure & Rural Tourism: Opening more rural schools, clinics and promoting regional crafts and rural tourism generates lakhs of jobs for teachers, doctors and artisans.",
+          "solution": "Covers farm diversification, agro-processing/storage and health-education jobs."
+        },
+        {
+          "id": "soc_176",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Distinguish between the Organised Sector and Unorganised Sector on four points.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Registration & Rules: Organised sector enterprises are registered by the government and must follow laws like the Factories Act, Minimum Wages Act and Payment of Gratuity Act; Unorganised sector consists of small, scattered units largely outside government control.\n2. Job Security: Workers in the organised sector enjoy security of employment and cannot be dismissed arbitrarily; unorganised workers have no job security and can be asked to leave during lean seasons.\n3. Fixed Working Hours & Overtime: Organised employees have fixed working hours and receive overtime pay for extra hours; unorganised workers often work excessively long hours with no overtime.\n4. Paid Leave & Benefits: Organised workers get paid leave, holidays, medical benefits, provident fund and pensions; unorganised workers (construction workers, street vendors, farm labourers) typically get none of these.",
+          "solution": "Four crisp contrasts guarantee full 4 marks."
+        },
+        {
+          "id": "soc_177",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Why is the Public Sector necessary in a country like India? Explain four reasons.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Huge Investment Beyond Private Capacity: Infrastructure like railways, highways, ports, harbours, dams and electricity networks require massive capital and long payback periods that private firms cannot afford without charging exorbitant fees.\n2. Essential Goods at Affordable Prices: Some services require government support to stay affordable, such as selling electricity at concessional rates to small industries or buying foodgrains at fair price (MSP) and selling via ration shops (PDS).\n3. Health, Education & Human Development: Providing safe drinking water, housing for the poor, primary education and rural healthcare is the primary duty of the government rather than profit-driven private companies.\n4. Balanced Regional Growth: The public sector invests in backward and remote areas where private companies hesitate to enter.",
+          "solution": "Combine infrastructure + subsidies/PDS + healthcare/education + regional balance."
+        },
+        {
+          "id": "soc_178",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "How can workers in the Unorganised Sector be protected? Give two measures.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Support to Rural Landless & Small Farmers: Timely delivery of seeds, agricultural inputs, cheap credit, storage and fair marketing facilities protects small and marginal farmers (~80% of rural households).\n2. Legal Protection & Social Security in Urban Areas: Strict enforcement of Minimum Wages, safe working conditions and government support for small-scale artisans, casual construction and head-load workers.",
+          "solution": "Also mention protecting SC/ST/OBC workers who form a major share of the unorganised workforce."
+        },
+        {
+          "id": "soc_179",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which of the following is an example of an Intermediate Good when baking bread in a bakery?",
+          "options": [
+            "Bread bought by a household",
+            "Wheat flour bought by the bakery",
+            "A refrigerator used at home",
+            "Haircut by a barber"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Wheat flour bought by the bakery",
+          "solution": "The final bread sold to the consumer is a Final Good."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch20",
+      "number": 20,
+      "title": "Economics Ch. 3: Money and Credit",
+      "questions": [
+        {
+          "id": "soc_180",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who issues currency notes on behalf of the Central Government in India?",
+          "options": [
+            "State Bank of India",
+            "Reserve Bank of India (RBI)",
+            "Ministry of Finance alone",
+            "SEBI"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Reserve Bank of India (RBI)",
+          "solution": "No other individual or organisation in India is legally allowed to issue currency."
+        },
+        {
+          "id": "soc_181",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "An essential feature of the barter system, where both parties must agree to sell and buy each other's commodities, is known as _____ of wants.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Double coincidence",
+          "solution": "Money eliminates the need for double coincidence of wants by acting as a universal medium of exchange."
+        },
+        {
+          "id": "soc_182",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Deposits in bank accounts that can be withdrawn on demand are called Demand Deposits, and cheques allow payment without cash.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — Demand deposits share the essential features of money alongside currency notes and coins.",
+          "solution": "Remember both 'Demand Deposits' and 'Cheque' facility."
+        },
+        {
+          "id": "soc_183",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is an asset that a borrower owns (such as land, building, vehicle, livestock or bank deposits) and uses as a guarantee to a lender until the loan is repaid called?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Collateral",
+          "solution": "If the borrower fails to repay, the lender has the right to sell the asset or collateral to recover payment."
+        },
+        {
+          "id": "soc_184",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What are 'Terms of Credit'? Name its four elements.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Meaning: The conditions fixed between a lender and a borrower under which a loan is granted and repaid.\n2. Four Elements: Interest rate, collateral (security), required documentation, and mode of repayment.",
+          "solution": "Terms of credit vary widely depending on the nature of the lender and borrower."
+        },
+        {
+          "id": "soc_185",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How do commercial banks act as an intermediary between people with surplus money and those who need money?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Accepting Surplus Deposits: People with extra cash deposit it in bank accounts for safety and earn interest; banks keep only a small fraction (around 5%–15% in India) as cash reserve to pay daily depositors.\n2. Extending Loans to Borrowers: Banks use the major portion of deposits to extend loans for farming, business, housing and industry.\n3. Earning Through Interest Spread: Banks charge a higher interest rate on loans than what they offer on deposits; the difference between these two rates is the main source of bank income.",
+          "solution": "Simple 3-step mechanism: Deposits -> Reserves & Loans -> Interest Rate Differential."
+        },
+        {
+          "id": "soc_186",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Distinguish between Formal and Informal sources of credit in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Sources & Supervision: Formal credit comes from commercial banks and cooperatives supervised by the RBI; informal credit comes from moneylenders, traders, employers, relatives and friends with no supervising authority.\n2. Interest Rate & Transparency: Formal sector charges lower, regulated interest rates with transparent contracts; informal lenders charge exorbitantly high interest rates and can use unfair recovery methods.\n3. Collateral Requirement: Formal lenders strictly require collateral and documentation (keeping many poor borrowers out), whereas informal lenders know borrowers personally and often lend without collateral.",
+          "solution": "Always mention RBI supervision of formal sector and absence of supervision in informal sector."
+        },
+        {
+          "id": "soc_187",
+          "type": "LONG",
+          "marks": 4,
+          "question": "What are Self-Help Groups (SHGs)? Explain how SHGs help poor rural women overcome the problem of lack of collateral.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Structure & Regular Savings: A typical SHG has 15–20 members (usually poor rural women from the same neighbourhood) who meet and pool small regular savings (e.g., Rs 25 to Rs 100 or more).\n2. Small Internal Loans at Reasonable Interest: Members can take small urgent loans from the group itself at a low interest rate fixed by the group, freeing them from exploitative moneylenders.\n3. Bank Linkage Without Individual Collateral: After one or two years of regular savings, the SHG becomes eligible for formal bank loans sanctioned in the group's name to create self-employment (sewing machines, cattle, seeds, raw materials).\n4. Social Empowerment: Peer accountability ensures timely repayment, so banks willingly lend without individual collateral, while group meetings also empower women to discuss health, nutrition and domestic violence.",
+          "solution": "Inspired by Bangladesh's Grameen Bank (Prof. Muhammad Yunus), SHGs are a flagship 4-mark Economics question."
+        },
+        {
+          "id": "soc_188",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Why is there a strong need to expand Formal Sources of Credit in India? Explain four reasons.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Reducing Dependence on Exploitative Moneylenders: Poor households in rural areas still depend heavily on informal lenders who charge huge interest rates, pushing borrowers into 'debt traps'.\n2. Lower Cost of Borrowing Leaves Higher Income: Cheap and affordable formal credit allows farmers and small entrepreneurs to retain a larger share of their earnings rather than handing it over as interest.\n3. Boosting Agricultural & Industrial Growth: Easy access to cheap credit encourages farmers to adopt better seeds/equipment and small businesses to set up manufacturing units.\n4. Ensuring Balanced Access Across Rich & Poor: Currently, richer urban households receive nearly 85% of loans from formal banks while poorer households get far less; expanding formal rural banking reduces this inequality.",
+          "solution": "Include debt trap prevention, higher retained income, rural enterprise growth and reducing rich-poor credit gap."
+        },
+        {
+          "id": "soc_189",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "When a borrower is unable to repay a loan due to crop failure and takes another fresh loan to pay off the old one, pushing them into a worse financial situation, it is called a:",
+          "options": [
+            "Credit boom",
+            "Debt-trap",
+            "Collateral gain",
+            "Barter loss"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Debt-trap",
+          "solution": "Swapna's groundnut farming story in NCERT illustrates how high-interest informal loans create a debt trap."
+        }
+      ]
+    },
+    {
+      "id": "soc_ch21",
+      "number": 21,
+      "title": "Economics Ch. 4 & 5: Globalisation & Consumer Rights",
+      "questions": [
+        {
+          "id": "soc_190",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "What is the main channel connecting distant countries in the process of Globalisation?",
+          "options": [
+            "Only local village markets",
+            "Multinational Corporations (MNCs) and Foreign Trade",
+            "Barter exchanges",
+            "Postal services only"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Multinational Corporations (MNCs) and Foreign Trade",
+          "solution": "MNCs own or control production in more than one nation where resources and labour are cheap."
+        },
+        {
+          "id": "soc_191",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Investment made by Multinational Corporations (MNCs) to buy assets such as land, buildings, machines and equipment in another country is called _____ investment.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Foreign",
+          "solution": "Foreign investment aims at earning high profits by lowering production costs globally."
+        },
+        {
+          "id": "soc_192",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Removing barriers or restrictions set by the government on foreign trade and foreign investment is known as Liberalisation.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "True — India introduced major economic liberalisation reforms in 1991.",
+          "solution": "Opposite of liberalisation is imposing Trade Barriers (like import taxes/quotas)."
+        },
+        {
+          "id": "soc_193",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which international organisation aims to liberalise international trade and establish rules regarding trade across member countries?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "World Trade Organisation (WTO)",
+          "solution": "Though supposed to promote free trade for all, developing countries complain that developed nations retain unfair agricultural subsidies."
+        },
+        {
+          "id": "soc_194",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which certification logo is checked on gold jewellery to assure purity for consumers in India?",
+          "options": [
+            "ISI",
+            "Agmark",
+            "Hallmark",
+            "ISO 9000"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Hallmark",
+          "solution": "ISI mark is for industrial/electrical products, Agmark for agricultural/food items, and Hallmark for precious jewellery."
+        },
+        {
+          "id": "soc_195",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What is a 'Trade Barrier'? Why did the Indian government put barriers to foreign trade after Independence?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Meaning: Restrictions (such as import taxes or quotas) imposed by a government to regulate and limit foreign goods entering the domestic market.\n2. Reason After 1947: To protect nascent Indian domestic producers from stiff competition by powerful foreign industries during the 1950s and 1960s, allowing only essential machinery, fertilisers and petroleum imports.",
+          "solution": "Removed largely after 1991 once Indian industries became mature enough to compete."
+        },
+        {
+          "id": "soc_196",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain three major factors that have enabled Globalisation rapidly in recent decades.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Rapid Improvement in Transportation Technology: Huge container ships, faster railways and cheaper air cargo allow bulk goods to be shipped quickly across continents at far lower cost.\n2. Information & Communication Technology (ICT): Telecommunications, computers, mobile networks, email and satellite internet enable instant global coordination, e-banking and outsourcing (e.g., call centres and software design in India).\n3. Liberalisation of Foreign Trade & Investment Policies: Removal of import duties, quotas and investment restrictions since 1991 encouraged MNCs to invest and trade freely across borders.",
+          "solution": "Three standard drivers: Transport tech, ICT/Internet, and Liberalisation policies."
+        },
+        {
+          "id": "soc_197",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain how MNCs set up or control production across different countries in three ways.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "1. Joint Partnerships with Local Companies: MNCs collaborate with existing local companies, bringing additional investment and latest technology for faster production (e.g., Ford Motors initially partnering with Mahindra & Mahindra).\n2. Buying Up Local Companies: Most commonly, MNCs buy established local firms and rapidly expand production using their massive capital (e.g., Cargill Foods buying Parakh Foods in India).\n3. Placing Orders with Small Producers: Large MNCs place production orders for garments, footwear and sports goods with hundreds of small producers globally and sell those products under their own famous brand names.",
+          "solution": "Give real NCERT examples: Cargill/Parakh Foods, Ford/Mahindra, garment/footwear outsourcing."
+        },
+        {
+          "id": "soc_198",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the impact of Globalisation on India — mention two positive impacts and two negative challenges.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Positive Impacts:\n1. Greater Choice & Lower Prices for Consumers: Urban well-off consumers enjoy wider choices of better-quality cars, smartphones, electronics and garments at competitive prices.\n2. Emergence of Indian MNCs & IT Jobs: Indian companies like Tata Motors, Infosys, Ranbaxy, Asian Paints and Sundaram Fasteners emerged as global MNCs, while IT, customer care and accounting services created high-paying jobs.\nNegative Challenges:\n3. Threat to Small Local Producers: Small manufacturers of batteries, capacitors, plastics, toys, tyres and dairy faced stiff competition from cheap imports and many units shut down.\n4. Uncertain Employment for Workers: To cut costs, companies increasingly hire workers flexibly on temporary terms with long hours and no social security.",
+          "solution": "Balanced 4-mark evaluation covers both benefits (consumers/IT/Indian MNCs) and hardships (small producers/flexible labour)."
+        },
+        {
+          "id": "soc_199",
+          "type": "LONG",
+          "marks": 4,
+          "question": "What was COPRA (Consumer Protection Act, 1986)? Explain four key rights of a consumer in India.",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "COPRA (Consumer Protection Act, 1986, amended in 2019) established a three-tier quasi-judicial machinery (District, State and National Consumer Disputes Redressal Commissions) to provide quick redressal to exploited consumers.\nFour Key Consumer Rights:\n1. Right to Safety: Consumers must be protected against goods and services hazardous to life and health (e.g., faulty pressure cookers or expired medicines).\n2. Right to Be Informed: Manufacturers must print accurate details about ingredients, price (MRP), batch number, manufacture/expiry date and directions on packaging.\n3. Right to Choose & Seek Redressal: Consumers cannot be forced to buy unwanted add-ons (like buying a stove to get a gas connection) and have the right to seek compensation in consumer forums against unfair trade practices.\n4. Right to Represent & Consumer Education: Citizens have the right to be heard in consumer courts and to become aware, vigilant buyers.",
+          "solution": "Include 3-tier system (District <=1 Cr, State 1–10 Cr, National >10 Cr under updated norms / COPRA 1986 foundation) + 4 consumer rights."
+        },
+        {
+          "id": "soc_200",
+          "type": "LONG",
+          "marks": 5,
+          "question": "What are the various ways in which consumers are exploited in the marketplace, and how can 'Fair Globalisation' alongside consumer awareness protect ordinary people?",
+          "options": null,
+          "correctOptionIndex": null,
+          "answer": "Introduction: Both unorganised markets and giant corporate marketplaces can exploit buyers and workers unless backed by strong laws, fair rules and public awareness.\n1. Ways Consumers Are Exploited: Common practices include under-weighing goods, adulteration of food/spices, hoarding and black-marketing to create artificial scarcity, charging above MRP, hiding hidden fees or selling defective/substandard products.\n2. Tools of Consumer Protection: Consumers should check ISI, Agmark and Hallmark certifications, insist on a valid cash memo/bill, exercise their Right to Information (RTI, 2005) and file cases in District Consumer Commissions.\n3. Need for 'Fair Globalisation': Fair globalisation ensures opportunities are shared equitably rather than benefiting only rich consumers and giant corporations.\n4. Role of Government & Collective Solidarity: Governments must enforce labour laws strictly, support small domestic producers with credit and technology to upgrade, negotiate fairer rules at the WTO with fellow developing nations, and empower consumer awareness ('Jago Grahak Jago').\nConclusion: An alert consumer ('Jago Grahak Jago') combined with proactive, fair government regulation creates a just economy for all.",
+          "solution": "5-mark comprehensive answer linking Consumer Protection (Ch. 5) and Fair Globalisation (Ch. 4)."
+        }
+      ]
+    }
+  ]
+}

@@ -23,3 +23,36 @@ data class SocialPdfStateEntity(
     val lastPage: Int = 0,
     val updatedAt: Long = System.currentTimeMillis()
 )
+
+@Entity(tableName = "study_resume_state")
+data class StudyResumeEntity(
+    @PrimaryKey val id: Int = 1,
+    val subjectId: String,
+    val chapterId: String,
+    val chapterTitle: String,
+    val questionId: String,
+    val questionPrompt: String,
+    val updatedAt: Long = System.currentTimeMillis()
+)
+
+@Entity(tableName = "doubt_sessions")
+data class DoubtSessionEntity(
+    @PrimaryKey val id: String,
+    val title: String,
+    val subjectId: String,
+    val createdAt: Long,
+    val updatedAt: Long
+)
+
+@Entity(tableName = "doubt_messages")
+data class DoubtMessageEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0L,
+    val sessionId: String,
+    val role: String, // "USER" or "MODEL"
+    val text: String,
+    val subjectId: String,
+    val marksLabel: String,
+    val hinglishMode: Boolean,
+    val imagePath: String? = null,
+    val createdAt: Long = System.currentTimeMillis()
+)

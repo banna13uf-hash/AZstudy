@@ -2,27 +2,39 @@ package com.example.data.repository
 
 import android.content.Context
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.graphics.pdf.PdfRenderer
 import android.net.Uri
 import android.os.ParcelFileDescriptor
 import android.provider.OpenableColumns
+import com.example.data.local.DoubtMessageEntity
+import com.example.data.local.DoubtSessionEntity
 import com.example.data.local.QuestionStateEntity
 import com.example.data.local.SocialPdfStateEntity
 import com.example.data.local.StudyDao
-import com.example.model.ChapterInfo
+import com.example.data.local.StudyResumeEntity
+import com.example.model.DoubtMessage
+import com.example.model.DoubtRole
+import com.example.model.DoubtSession
 import com.example.model.QuestionType
 import com.example.model.SocialPdfDocument
 import com.example.model.SocialPdfSlot
 import com.example.model.StudyQuestion
+import com.example.model.StudyResumeState
 import com.example.model.SubjectBankDto
 import com.example.model.SubjectId
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
 import java.io.File
+import java.io.FileOutputStream
+import java.util.UUID
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
+import kotlin.math.max
+import kotlin.math.roundToInt
 
 data class LoadedQuestionBank(
     val subjects: Map<SubjectId, SubjectBankDto>,
@@ -47,6 +59,34 @@ class StudyRepository(
 
     fun observeSocialPdfStates(): Flow<List<SocialPdfStateEntity>> =
         studyDao.observeSocialPdfStates()
+
+    fun observeResumeState(): Flow<StudyResumeState?> =
+        studyDao.observeResumeState().map { entity ->
+            entity?.let {
+                StudyResumeState(
+                    subjectId = SubjectId.fromId(it.subjectId),
+                    chapterId = it.chapterId,
+                    chapterTitle = it.chapterTitle,
+                    questionId = it.questionId,
+                    questionPrompt = it.questionPrompt,
+                    updatedAt = it.updatedAt
+                )
+            }
+        }
+
+    suspend fun saveResumeState(question: StudyQuestion) {
+        studyDao.upsertResumeState(
+            StudyResumeEntity(
+                id = 1,
+                subjectId = question.subjectId.id,
+                chapterId = question.chapterId,
+                chapterTitle = question.chapterTitle,
+                questionId = question.id,
+                questionPrompt = question.question,
+                updatedAt = System.currentTimeMillis()
+            )
+        )
+    }
 
     suspend fun loadQuestionBank(): LoadedQuestionBank = withContext(Dispatchers.IO) {
         cachedBank?.let { return@withContext it }
@@ -138,6 +178,177 @@ class StudyRepository(
     suspend fun resetAllProgress() {
         studyDao.resetAllProgress()
     }
+
+    // --- AI Doubt History Persistence ---
+
+    fun observeDoubtSessions(): Flow<List<DoubtSession>> =
+        studyDao.observeDoubtSessions().map { list ->
+            list.map {
+                DoubtSession(
+                    id = it.id,
+                    title = it.title,
+                    subjectId = SubjectId.fromId(it.subjectId),
+                    createdAt = it.createdAt,
+                    updatedAt = it.updatedAt
+                )
+            }
+        }
+
+    fun observeDoubtMessages(sessionId: String): Flow<List<DoubtMessage>> =
+        studyDao.observeDoubtMessages(sessionId).map { list ->
+            list.map { it.toDomain() }
+        }
+
+    suspend fun getDoubtMessagesOnce(sessionId: String): List<DoubtMessage> =
+        studyDao.getDoubtMessagesOnce(sessionId).map { it.toDomain() }
+
+    suspend fun ensureDoubtSession(
+        sessionId: String,
+        title: String,
+        subjectId: SubjectId
+    ) {
+        val existing = studyDao.getDoubtSession(sessionId)
+        val now = System.currentTimeMillis()
+        if (existing == null) {
+            studyDao.upsertDoubtSession(
+                DoubtSessionEntity(
+                    id = sessionId,
+                    title = title,
+                    subjectId = subjectId.id,
+                    createdAt = now,
+                    updatedAt = now
+                )
+            )
+        } else {
+            val resolvedTitle = if (existing.title == "New Doubt Session" && title.isNotBlank()) {
+                title
+            } else {
+                existing.title
+            }
+            studyDao.upsertDoubtSession(
+                existing.copy(
+                    title = resolvedTitle,
+                    subjectId = subjectId.id,
+                    updatedAt = now
+                )
+            )
+        }
+    }
+
+    suspend fun appendDoubtMessage(
+        sessionId: String,
+        role: DoubtRole,
+        text: String,
+        subjectId: SubjectId,
+        marksLabel: String,
+        hinglishMode: Boolean,
+        imagePath: String? = null
+    ): DoubtMessage {
+        val now = System.currentTimeMillis()
+        val entity = DoubtMessageEntity(
+            sessionId = sessionId,
+            role = role.name,
+            text = text,
+            subjectId = subjectId.id,
+            marksLabel = marksLabel,
+            hinglishMode = hinglishMode,
+            imagePath = imagePath,
+            createdAt = now
+        )
+        val rowId = studyDao.insertDoubtMessage(entity)
+        return entity.copy(id = rowId).toDomain()
+    }
+
+    suspend fun clearSessionMessages(sessionId: String) = withContext(Dispatchers.IO) {
+        val msgs = studyDao.getDoubtMessagesOnce(sessionId)
+        msgs.forEach { msg ->
+            msg.imagePath?.let { path -> runCatching { File(path).delete() } }
+        }
+        studyDao.deleteMessagesForSession(sessionId)
+        val existing = studyDao.getDoubtSession(sessionId)
+        if (existing != null) {
+            studyDao.upsertDoubtSession(
+                existing.copy(
+                    title = "New Doubt Session",
+                    updatedAt = System.currentTimeMillis()
+                )
+            )
+        }
+    }
+
+    suspend fun deleteDoubtSession(sessionId: String) = withContext(Dispatchers.IO) {
+        val msgs = studyDao.getDoubtMessagesOnce(sessionId)
+        msgs.forEach { msg ->
+            msg.imagePath?.let { path -> runCatching { File(path).delete() } }
+        }
+        studyDao.deleteMessagesForSession(sessionId)
+        studyDao.deleteDoubtSession(sessionId)
+    }
+
+    suspend fun saveDoubtBitmap(bitmap: Bitmap): String? = withContext(Dispatchers.IO) {
+        runCatching {
+            val scaled = scaleBitmapForAi(bitmap, maxDimPx = 1280)
+            val dir = File(context.filesDir, "doubt_images").apply { mkdirs() }
+            val outFile = File(dir, "doubt_${UUID.randomUUID()}.jpg")
+            FileOutputStream(outFile).use { fos ->
+                scaled.compress(Bitmap.CompressFormat.JPEG, 85, fos)
+            }
+            outFile.absolutePath
+        }.getOrNull()
+    }
+
+    suspend fun loadDoubtBitmap(imagePath: String): Bitmap? = withContext(Dispatchers.IO) {
+        runCatching {
+            val file = File(imagePath)
+            if (!file.exists()) return@runCatching null
+            BitmapFactory.decodeFile(file.absolutePath)
+        }.getOrNull()
+    }
+
+    suspend fun decodeScaledBitmapFromUri(uri: Uri, maxDimPx: Int = 1280): Bitmap? =
+        withContext(Dispatchers.IO) {
+            runCatching {
+                val boundsOpts = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+                context.contentResolver.openInputStream(uri)?.use { stream ->
+                    BitmapFactory.decodeStream(stream, null, boundsOpts)
+                }
+                val largest = max(boundsOpts.outWidth, boundsOpts.outHeight)
+                var sampleSize = 1
+                if (largest > maxDimPx) {
+                    while (largest / sampleSize > maxDimPx * 2) {
+                        sampleSize *= 2
+                    }
+                }
+                val decodeOpts = BitmapFactory.Options().apply { inSampleSize = sampleSize }
+                val raw = context.contentResolver.openInputStream(uri)?.use { stream ->
+                    BitmapFactory.decodeStream(stream, null, decodeOpts)
+                } ?: return@runCatching null
+                scaleBitmapForAi(raw, maxDimPx)
+            }.getOrNull()
+        }
+
+    fun scaleBitmapForAi(bitmap: Bitmap, maxDimPx: Int = 1280): Bitmap {
+        val maxSide = max(bitmap.width, bitmap.height)
+        if (maxSide <= maxDimPx) return bitmap
+        val ratio = maxDimPx.toFloat() / maxSide.toFloat()
+        val targetW = (bitmap.width * ratio).roundToInt().coerceAtLeast(1)
+        val targetH = (bitmap.height * ratio).roundToInt().coerceAtLeast(1)
+        return Bitmap.createScaledBitmap(bitmap, targetW, targetH, true)
+    }
+
+    private fun DoubtMessageEntity.toDomain(): DoubtMessage = DoubtMessage(
+        id = id,
+        sessionId = sessionId,
+        role = runCatching { DoubtRole.valueOf(role) }.getOrDefault(DoubtRole.USER),
+        text = text,
+        subjectId = SubjectId.fromId(subjectId),
+        marksLabel = marksLabel,
+        hinglishMode = hinglishMode,
+        imagePath = imagePath,
+        createdAt = createdAt
+    )
+
+    // --- Social Science Strict PDF Vault ---
 
     /**
      * Discovers any pre-bundled PDFs placed in assets/social_science/ without altering

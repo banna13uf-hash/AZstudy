@@ -6,6 +6,7 @@ enum class QuestionType(val label: String, val shortLabel: String) {
     MCQ("Multiple Choice", "MCQ"),
     FILL_BLANK("Fill in the Blank", "Fill Blank"),
     TRUE_FALSE("True / False", "T/F"),
+    ONE_WORD("One-Word Answer", "One Word"),
     VERY_SHORT("Very Short Answer", "Very Short"),
     SHORT("Short Answer", "Short"),
     LONG("Long Answer", "Long");
@@ -22,50 +23,52 @@ enum class SubjectId(
     val shortTitle: String,
     val subtitle: String,
     val assetPath: String?,
-    val isPdfOnly: Boolean = false
+    val isPdfOnly: Boolean = false,
+    val hasPdfVault: Boolean = false
 ) {
     MATHS_STANDARD(
         id = "maths_standard",
         displayName = "Mathematics Standard",
         shortTitle = "Maths Std",
-        subtitle = "14 Chapters • 100 Qs & Solutions",
+        subtitle = "14 Chapters • 200 Qs & Solutions",
         assetPath = "questions/maths_standard.json"
     ),
     SCIENCE(
         id = "science",
         displayName = "Science",
         shortTitle = "Science",
-        subtitle = "13 Chapters • Physics, Chem & Bio",
+        subtitle = "13 Chapters • 200 Qs (Phy, Chem & Bio)",
         assetPath = "questions/science.json"
+    ),
+    SOCIAL_SCIENCE(
+        id = "social_science",
+        displayName = "Social Science",
+        shortTitle = "Social Sci",
+        subtitle = "21 Chapters • 200 Qs + Strict PDF Vault",
+        assetPath = "questions/social_science.json",
+        isPdfOnly = false,
+        hasPdfVault = true
     ),
     HINDI(
         id = "hindi",
         displayName = "Hindi",
         shortTitle = "Hindi",
-        subtitle = "11 Units • Kshitij, Kritika & Grammar",
+        subtitle = "11 Units • 200 Qs (Kshitij, Kritika & Grammar)",
         assetPath = "questions/hindi.json"
     ),
     ENGLISH(
         id = "english",
         displayName = "English",
         shortTitle = "English",
-        subtitle = "10 Units • First Flight, Footprints & Grammar",
+        subtitle = "10 Units • 200 Qs (First Flight & Grammar)",
         assetPath = "questions/english.json"
     ),
     SANSKRIT(
         id = "sanskrit",
         displayName = "Sanskrit",
         shortTitle = "Sanskrit",
-        subtitle = "11 Units • Shemushi & Vyakaran",
+        subtitle = "11 Units • 200 Qs (Shemushi & Vyakaran)",
         assetPath = "questions/sanskrit.json"
-    ),
-    SOCIAL_SCIENCE(
-        id = "social_science",
-        displayName = "Social Science",
-        shortTitle = "Social Sci",
-        subtitle = "Strict PDF Mode • Unchanged Source PDFs",
-        assetPath = null,
-        isPdfOnly = true
     );
 
     companion object {
@@ -73,7 +76,7 @@ enum class SubjectId(
             entries.firstOrNull { it.id == id } ?: MATHS_STANDARD
 
         val questionBankSubjects: List<SubjectId>
-            get() = entries.filter { !it.isPdfOnly }
+            get() = entries.filter { it.assetPath != null }
     }
 }
 
@@ -141,6 +144,15 @@ data class SubjectOverview(
     val chapterCount: Int
 )
 
+data class StudyResumeState(
+    val subjectId: SubjectId,
+    val chapterId: String,
+    val chapterTitle: String,
+    val questionId: String,
+    val questionPrompt: String,
+    val updatedAt: Long
+)
+
 enum class SocialPdfSlot(val slotId: String, val label: String) {
     PDF_1("pdf_1", "Social Science PDF 1"),
     PDF_2("pdf_2", "Social Science PDF 2");
@@ -159,4 +171,38 @@ data class SocialPdfDocument(
     val totalPages: Int,
     val lastPage: Int,
     val isAvailable: Boolean
+)
+
+enum class DoubtMarksOption(val label: String, val instruction: String) {
+    AUTO("Auto", "Detect the appropriate MP Board mark weightage (1M, 2M, 3M, 4M or 5M) from the question."),
+    ONE_MARK("1 Mark", "Format strictly as an MP Board 1-mark precise answer plus a short 'Why this is correct' note."),
+    TWO_MARKS("2 Marks", "Format strictly as an MP Board 2-mark answer with 2 clear meaningful points or full calculation."),
+    THREE_MARKS("3 Marks", "Format strictly as an MP Board 3-mark answer with 3 well-explained points or full derivation/diagram labels."),
+    FOUR_MARKS("4 Marks", "Format strictly as an MP Board 4-mark comprehensive structured answer with key points, steps or examples."),
+    FIVE_MARKS("5 Marks", "Format strictly as an MP Board 5-mark long board-exam-ready answer with Introduction, detailed numbered headings/steps and Conclusion.")
+}
+
+enum class DoubtRole {
+    USER,
+    MODEL
+}
+
+data class DoubtSession(
+    val id: String,
+    val title: String,
+    val subjectId: SubjectId,
+    val createdAt: Long,
+    val updatedAt: Long
+)
+
+data class DoubtMessage(
+    val id: Long,
+    val sessionId: String,
+    val role: DoubtRole,
+    val text: String,
+    val subjectId: SubjectId,
+    val marksLabel: String,
+    val hinglishMode: Boolean,
+    val imagePath: String?,
+    val createdAt: Long
 )

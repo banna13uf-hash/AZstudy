@@ -12,7 +12,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which of the following is an exothermic process?",
-          "options": ["Respiration", "Photosynthesis", "Decomposition of silver chloride", "Electrolysis of water"],
+          "options": [
+            "Respiration",
+            "Photosynthesis",
+            "Decomposition of silver chloride",
+            "Electrolysis of water"
+          ],
           "correctOptionIndex": 0,
           "answer": "Respiration",
           "solution": "During respiration, glucose combines with oxygen in cells to release energy along with CO2 and H2O, making it an exothermic reaction."
@@ -22,7 +27,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "In the reaction Fe2O3 + 2Al -> Al2O3 + 2Fe, the type of reaction is:",
-          "options": ["Combination reaction", "Double displacement reaction", "Decomposition reaction", "Displacement reaction"],
+          "options": [
+            "Combination reaction",
+            "Double displacement reaction",
+            "Decomposition reaction",
+            "Displacement reaction"
+          ],
           "correctOptionIndex": 3,
           "answer": "Displacement reaction",
           "solution": "More reactive aluminium displaces iron from iron(III) oxide (Thermite reaction)."
@@ -48,7 +58,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Why should a magnesium ribbon be cleaned before burning in air?",
-          "answer": "To remove the protective layer of basic magnesium oxide/carbonate formed on its surface so it burns easily.",
+          "answer": "1. Removal of Oxide/Carbonate Layer: Magnesium is a moderately reactive metal. On exposure to moist air, a protective white layer of basic magnesium carbonate / magnesium oxide forms on its surface.\n2. Smooth Combustion: This layer hinders direct reaction with oxygen during burning. Rubbing the ribbon with sandpaper removes this coating so pure magnesium catches fire easily and burns with a dazzling white flame:\n   2Mg(s) + O₂(g) → 2MgO(s)",
           "solution": "Magnesium reacts with atmospheric oxygen/moisture to form an oxide layer that slows down combustion; rubbing with sandpaper exposes pure magnesium."
         },
         {
@@ -56,7 +66,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Write a balanced chemical equation for: (a) Calcium hydroxide + Carbon dioxide -> Calcium carbonate + Water, (b) Zinc + Silver nitrate -> Zinc nitrate + Silver.",
-          "answer": "(a) Ca(OH)2 + CO2 -> CaCO3 + H2O; (b) Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag.",
+          "answer": "Balanced Chemical Equations (satisfying the Law of Conservation of Mass):\n(a) Calcium hydroxide + Carbon dioxide → Calcium carbonate + Water:\n    Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s)↓ + H₂O(l)\n    (Here, Ca = 1, O = 4, H = 2, C = 1 on both reactant and product sides.)\n\n(b) Zinc + Silver nitrate → Zinc nitrate + Silver:\n    Zn(s) + 2AgNO₃(aq) → Zn(NO₃)₂(aq) + 2Ag(s)\n    (Here, Zn = 1, Ag = 2, N = 2, O = 6 on both sides; Zinc displaces Silver because Zn is more reactive than Ag.)",
           "solution": "Both equations satisfy the law of conservation of mass with equal atoms on reactant and product sides."
         },
         {
@@ -64,7 +74,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What is a redox reaction? Identify the substance oxidised and reduced in: CuO + H2 -> Cu + H2O.",
-          "answer": "A reaction where oxidation and reduction occur simultaneously. H2 is oxidised to H2O; CuO is reduced to Cu.",
+          "answer": "1. Definition of Redox Reaction: A chemical reaction in which oxidation and reduction take place simultaneously is called a redox (reduction–oxidation) reaction.\n2. Substance Oxidised: Hydrogen gas (H₂) gains oxygen to form water (H₂O), so H₂ is oxidised (acts as reducing agent).\n3. Substance Reduced: Copper(II) oxide (CuO) loses oxygen to form copper metal (Cu), so CuO is reduced (acts as oxidising agent).\n   Equation: CuO(s) + H₂(g) —(Heat)→ Cu(s) + H₂O(g)",
           "solution": "H2 gains oxygen (oxidation) while CuO loses oxygen (reduction)."
         },
         {
@@ -72,8 +82,79 @@
           "type": "LONG",
           "marks": 4,
           "question": "Define corrosion and rancidity. State two methods each to prevent them.",
-          "answer": "Corrosion is slow eating up of metals by air/moisture; rancidity is aerial oxidation of fats/oils causing bad smell/taste.",
+          "answer": "1. Corrosion: The slow eating away or deterioration of a metal surface when attacked by moisture, air, or acids around it is called corrosion.\n   • Example: Rusting of iron (Fe₂O₃·xH₂O), blackening of silver (Ag₂S), green coating on copper.\n   • Two Prevention Methods:\n     (a) Painting, oiling, or greasing to cut off air and moisture contact.\n     (b) Galvanisation (coating iron articles with a thin layer of zinc).\n\n2. Rancidity: The aerial oxidation of fats and oils in food items leading to an unpleasant smell and sour taste is called rancidity.\n   • Two Prevention Methods:\n     (a) Flushing food packets (like potato chips) with unreactive nitrogen gas.\n     (b) Storing food in airtight containers, refrigerating, or adding antioxidants (e.g., BHA/BHT).",
           "solution": "Corrosion prevention: (1) Painting or oiling/greasing metal surfaces, (2) Galvanisation (coating iron with zinc). Rancidity prevention: (1) Adding antioxidants like BHA/BHT or storing in airtight containers, (2) Flushing food packets with nitrogen gas."
+        },
+        {
+          "id": "sci_101",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the brown fumes evolved when lead nitrate is heated strongly.",
+          "answer": "Nitrogen dioxide (NO2)",
+          "solution": "2Pb(NO3)2(s) --(Heat)--> 2PbO(s) + 4NO2(g) + O2(g); NO2 forms brown fumes."
+        },
+        {
+          "id": "sci_102",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "White silver chloride turns grey in sunlight due to:",
+          "options": [
+            "Combination reaction",
+            "Photolytic decomposition",
+            "Displacement reaction",
+            "Neutralisation"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Photolytic decomposition",
+          "solution": "2AgCl(s) --(Sunlight)--> 2Ag(s) + Cl2(g); metallic silver makes it grey."
+        },
+        {
+          "id": "sci_103",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In the reaction MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2, the oxidising agent is _____.",
+          "answer": "MnO2",
+          "solution": "MnO2 loses oxygen (gets reduced to MnCl2) and oxidises HCl to Cl2."
+        },
+        {
+          "id": "sci_104",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why does the colour of copper sulphate solution change when an iron nail is dipped in it?",
+          "answer": "1. Displacement Reaction: Iron is more reactive than copper in the reactivity series, so it displaces copper from aqueous copper sulphate solution.\n2. Visible Change & Equation: The blue colour of CuSO₄ fades to pale green due to formation of ferrous sulphate (FeSO₄), and reddish-brown copper deposits on the nail:\n   Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)",
+          "solution": "Classic reactivity series displacement experiment."
+        },
+        {
+          "id": "sci_105",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What is a double displacement reaction? Explain precipitation reaction with a balanced chemical equation.",
+          "answer": "1. Double Displacement Reaction: A chemical reaction in which there is an exchange of ions between two reactant compounds in aqueous solution is called a double displacement reaction.\n2. Precipitation Reaction: When an insoluble solid substance (precipitate) settles out during a reaction, it is called a precipitation reaction.\n3. Example & Balanced Equation:\n   Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ (white precipitate) + 2NaCl(aq)\n   Here SO₄²⁻ and Cl⁻ ions exchange between Na⁺ and Ba²⁺, forming insoluble white barium sulphate.",
+          "solution": "All precipitation reactions involving ionic salts are double displacements."
+        },
+        {
+          "id": "sci_106",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why are decomposition reactions called the opposite of combination reactions? Write equations for these reactions.",
+          "answer": "1. Combination Reaction: Two or more reactants combine to form a single product.\n   Example: C(s) + O₂(g) → CO₂(g)  (or CaO + H₂O → Ca(OH)₂ + Heat)\n2. Decomposition Reaction: A single reactant breaks down to give two or more simpler products upon absorbing heat, light, or electricity.\n   Example: CaCO₃(s) —(Heat)→ CaO(s) + CO₂(g)\n3. Opposite Nature: Combination builds one compound by releasing energy in most cases, whereas decomposition splits one compound by absorbing energy.",
+          "solution": "Write one clear balanced equation for each type."
+        },
+        {
+          "id": "sci_107",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Explain the three types of decomposition reactions (Thermal, Electrolytic, Photolytic) with one balanced chemical equation and activity example for each.",
+          "answer": "Introduction: A decomposition reaction is one in which a single reactant breaks down into simpler products by absorbing energy in the form of heat, electricity, or light.\n\n1. Thermal Decomposition (Using Heat):\n   • Heating solid calcium carbonate produces quick lime and CO₂ gas.\n   • Equation: CaCO₃(s) —(Heat)→ CaO(s) + CO₂(g)\n   • Activity: Heating green ferrous sulphate crystals yields Fe₂O₃, SO₂ and SO₃.\n\n2. Electrolytic Decomposition (Using Electricity):\n   • Passing direct electric current through acidified water decomposes it into H₂ at cathode and O₂ at anode in 2:1 volume ratio.\n   • Equation: 2H₂O(l) —(Electricity)→ 2H₂(g) + O₂(g)\n\n3. Photolytic Decomposition (Using Sunlight):\n   • White silver chloride or pale-yellow silver bromide decomposes when kept in sunlight, turning grey due to silver metal formation (used in black-and-white photography).\n   • Equation: 2AgBr(s) —(Sunlight)→ 2Ag(s) + Br₂(g)\n\nConclusion: Thus, every decomposition reaction is endothermic as energy is required to break chemical bonds.",
+          "solution": "Remember the 2:1 H2:O2 volume ratio in water electrolysis!"
+        },
+        {
+          "id": "sci_188",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Respiration is considered an endothermic reaction because oxygen is inhaled.",
+          "answer": "False",
+          "solution": "Respiration releases energy by oxidising glucose (C6H12O6 + 6O2 -> 6CO2 + 6H2O + Energy), so it is exothermic."
         }
       ]
     },
@@ -87,7 +168,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "A solution turns red litmus blue; its pH is likely to be:",
-          "options": ["1", "4", "5", "10"],
+          "options": [
+            "1",
+            "4",
+            "5",
+            "10"
+          ],
           "correctOptionIndex": 3,
           "answer": "10",
           "solution": "Bases turn red litmus blue and have pH greater than 7."
@@ -97,7 +183,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which acid is present in ant sting?",
-          "options": ["Acetic acid", "Methanoic acid", "Citric acid", "Tartaric acid"],
+          "options": [
+            "Acetic acid",
+            "Methanoic acid",
+            "Citric acid",
+            "Tartaric acid"
+          ],
           "correctOptionIndex": 1,
           "answer": "Methanoic acid",
           "solution": "Ant sting injects methanoic (formic) acid, which causes pain and irritation."
@@ -123,7 +214,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What is a neutralisation reaction? Give one example.",
-          "answer": "A reaction between an acid and a base to form salt and water. Example: NaOH + HCl -> NaCl + H2O.",
+          "answer": "1. Definition: A reaction between an acid and a base to produce salt and water, with the evolution of heat, is called a neutralisation reaction (Acid + Base → Salt + Water).\n2. Example & Equation:\n   NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)\n   (Here H⁺ ions from HCl combine with OH⁻ ions from NaOH to form neutral water molecules.)",
           "solution": "H+ ions from acid combine with OH- ions from base to form H2O."
         },
         {
@@ -131,7 +222,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why does tooth decay start when the pH of the mouth falls below 5.5?",
-          "answer": "Acid produced by bacteria corrodes tooth enamel (calcium hydroxyapatite) below pH 5.5.",
+          "answer": "1. Cause of Acidic pH: Bacteria present in the mouth degrade leftover sugar and food particles stuck between teeth and produce lactic/organic acids.\n2. Enamel Corrosion Below pH 5.5: Tooth enamel is the hardest substance in the human body and is made of calcium hydroxyapatite (crystalline calcium phosphate). It does not dissolve in water, but starts corroding when mouth pH falls below 5.5.\n3. Prevention: Cleaning teeth after eating using toothpastes, which are generally basic, neutralises the excess acid and prevents tooth decay.",
           "solution": "Tooth enamel is the hardest substance in the body, made of calcium hydroxyapatite, which dissolves when mouth pH drops below 5.5. Using basic toothpaste neutralises excess acid."
         },
         {
@@ -139,7 +230,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Write the chemical name, formula, and two uses of Baking Soda.",
-          "answer": "Sodium hydrogencarbonate (NaHCO3). Uses: making baking powder/cakes fluffy, and as an antacid.",
+          "answer": "1. Chemical Name & Formula:\n   • Chemical Name: Sodium hydrogencarbonate (Sodium bicarbonate)\n   • Chemical Formula: NaHCO₃\n2. Preparation Note: NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃\n3. Important Uses:\n   (a) In Baking Powder: Mixed with a mild edible acid (like tartaric acid), it releases CO₂ on heating, making cakes and bread soft and spongy.\n   (b) As an Antacid: Being mildly alkaline, it neutralises excess stomach acid (HCl) and relieves acidity/indigestion.\n   (c) In Soda-Acid Fire Extinguishers: Reacts with acid to produce CO₂ gas rapidly.",
           "solution": "It is also used in soda-acid fire extinguishers."
         },
         {
@@ -147,8 +238,79 @@
           "type": "LONG",
           "marks": 4,
           "question": "Explain the Chlor-alkali process with a balanced chemical equation. Name the three products formed and state one use of each.",
-          "answer": "Electrolysis of aqueous NaCl (brine) produces NaOH, Cl2, and H2.",
+          "answer": "1. Introduction: When electricity is passed through an aqueous solution of sodium chloride (called brine), it decomposes to form sodium hydroxide, chlorine gas, and hydrogen gas. Because the products formed are chlor (chlorine) and alkali (NaOH), it is called the Chlor-Alkali process.\n2. Balanced Chemical Equation:\n   2NaCl(aq) + 2H₂O(l) —(Electricity)→ 2NaOH(aq) + Cl₂(g) + H₂(g)\n   • Cl₂ gas is released at the anode; H₂ gas at the cathode; NaOH solution forms near the cathode.\n3. Three Products and Their Uses:\n   • Sodium hydroxide (NaOH): Used for making soaps and detergents, paper manufacturing, and artificial fibres.\n   • Chlorine (Cl₂): Used for water treatment (disinfectant), swimming pools, PVC, and bleaching powder manufacture.\n   • Hydrogen (H₂): Used as rocket/clean fuel, for hydrogenation of oils (margarine), and making ammonia for fertilisers.",
           "solution": "2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g). Uses: NaOH for soap/paper making; Cl2 for water treatment/PVC; H2 for fuels/ammonia for fertilisers."
+        },
+        {
+          "id": "sci_108",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the pH value of pure distilled water at 25°C?",
+          "answer": "7",
+          "solution": "Neutral solutions have pH = 7."
+        },
+        {
+          "id": "sci_109",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which compound is used for making toys, smooth wall surfaces, and supporting fractured bones?",
+          "options": [
+            "Washing soda",
+            "Baking soda",
+            "Bleaching powder",
+            "Plaster of Paris"
+          ],
+          "correctOptionIndex": 3,
+          "answer": "Plaster of Paris",
+          "solution": "CaSO4 · 1/2 H2O mixes with water to set into hard gypsum."
+        },
+        {
+          "id": "sci_110",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Diluting a concentrated acid should always be done by adding acid slowly to water with constant stirring.",
+          "answer": "True",
+          "solution": "Dilution is highly exothermic; adding water to acid can cause splashing and burns."
+        },
+        {
+          "id": "sci_111",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Write the chemical name, formula, and two uses of Bleaching Powder.",
+          "answer": "1. Chemical Name & Formula: Calcium oxychloride (CaOCl₂), prepared by passing Cl₂ gas over dry slaked lime Ca(OH)₂.\n2. Two Uses:\n   (a) For bleaching cotton and linen in textile industry and wood pulp in paper factories.\n   (b) As a disinfectant for making drinking water free from germs.",
+          "solution": "Ca(OH)2 + Cl2 -> CaOCl2 + H2O."
+        },
+        {
+          "id": "sci_112",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How is Washing Soda prepared from Baking Soda? Write its chemical formula and two industrial uses.",
+          "answer": "1. Formula: Na₂CO₃·10H₂O (Sodium carbonate decahydrate).\n2. Preparation from Baking Soda:\n   • Step 1: Heating baking soda gives anhydrous sodium carbonate: 2NaHCO₃ —(Heat)→ Na₂CO₃ + H₂O + CO₂\n   • Step 2: Recrystallisation of sodium carbonate with water gives washing soda: Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O\n3. Two Uses:\n   (a) Used in glass, soap, and paper industries.\n   (b) Used for removing permanent hardness of water and as a domestic cleaning agent.",
+          "solution": "10H2O is water of crystallisation."
+        },
+        {
+          "id": "sci_113",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What happens when zinc granules react with dilute sulphuric acid? Name the gas evolved and write how to test it.",
+          "answer": "1. Reaction & Observation: Zinc reacts with dilute sulphuric acid to form zinc sulphate and hydrogen gas bubbles.\n2. Chemical Equation: Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)↑\n3. Test for Hydrogen Gas: When a burning candle is brought near the gas-filled soap bubbles or mouth of the test tube, hydrogen gas burns with a characteristic 'pop' sound.",
+          "solution": "Metal + Acid -> Salt + Hydrogen gas."
+        },
+        {
+          "id": "sci_114",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the importance of pH in everyday life with four examples (digestive system, tooth decay, soil pH, self-defence by animals/plants).",
+          "answer": "pH Importance in Everyday Life:\n1. In Our Digestive System: Our stomach produces HCl (pH ~1.5–2) to aid digestion without harming the stomach. During indigestion, excess acid causes pain; mild bases (antacids) like Milk of Magnesia [Mg(OH)₂] neutralise it.\n2. Tooth Decay: Below pH 5.5, tooth enamel (calcium hydroxyapatite) corrodes due to acids formed by mouth bacteria; basic toothpaste prevents this.\n3. Soil pH and Plant Growth: Crops require specific neutral/near-neutral soil pH for healthy growth. Acidic soil is treated with quick lime (CaO) or slaked lime.\n4. Self-Defence by Animals & Plants: Bee stings and nettle leaf hairs inject methanoic acid causing burning pain; rubbing a mild base like baking soda gives relief.",
+          "solution": "All 4 NCERT daily-life pH examples covered cleanly."
+        },
+        {
+          "id": "sci_189",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which acid is present naturally in sour milk / curd?",
+          "answer": "Lactic acid",
+          "solution": "Lactobacillus converts lactose sugar in milk into lactic acid."
         }
       ]
     },
@@ -162,7 +324,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which of the following metals is liquid at room temperature?",
-          "options": ["Sodium", "Mercury", "Gallium", "Lead"],
+          "options": [
+            "Sodium",
+            "Mercury",
+            "Gallium",
+            "Lead"
+          ],
           "correctOptionIndex": 1,
           "answer": "Mercury",
           "solution": "Mercury is the only metal that exists as a liquid at standard room temperature."
@@ -172,7 +339,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The most malleable and ductile metal is:",
-          "options": ["Copper", "Aluminium", "Gold", "Iron"],
+          "options": [
+            "Copper",
+            "Aluminium",
+            "Gold",
+            "Iron"
+          ],
           "correctOptionIndex": 2,
           "answer": "Gold",
           "solution": "Gold can be beaten into extremely thin sheets and drawn into wires of about 2 km from just 1 gram."
@@ -198,7 +370,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What are amphoteric oxides? Give two examples.",
-          "answer": "Metal oxides that react with both acids and bases to produce salts and water. Examples: Al2O3 and ZnO.",
+          "answer": "1. Definition: Metal oxides that react with both acids as well as bases to produce salts and water are known as amphoteric oxides.\n2. Two Examples & Equations: Aluminium oxide (Al₂O₃) and Zinc oxide (ZnO).\n   • Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O  (acting as basic oxide)\n   • Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O  (acting as acidic oxide)",
           "solution": "Al2O3 + 6HCl -> 2AlCl3 + 3H2O; Al2O3 + 2NaOH -> 2NaAlO2 + H2O."
         },
         {
@@ -206,7 +378,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Differentiate between Roasting and Calcination with one example each.",
-          "answer": "Roasting heats sulphide ores strongly in excess air; Calcination heats carbonate ores strongly in limited air.",
+          "answer": "Key Differences Between Roasting and Calcination:\n1. Type of Ore:\n   • Roasting is used for sulphide ores.\n   • Calcination is used for carbonate ores.\n2. Presence of Air:\n   • Roasting involves heating strongly in the presence of excess air (oxygen).\n   • Calcination involves heating strongly in limited or absence of air.\n3. Gas Evolved & Examples:\n   • Roasting gives off SO₂ gas: 2ZnS(s) + 3O₂(g) —(Heat)→ 2ZnO(s) + 2SO₂(g)\n   • Calcination gives off CO₂ gas: ZnCO₃(s) —(Heat)→ ZnO(s) + CO₂(g)",
           "solution": "Roasting: 2ZnS + 3O2 -> 2ZnO + 2SO2. Calcination: ZnCO3 -> ZnO + CO2."
         },
         {
@@ -214,7 +386,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why do ionic compounds have high melting points and conduct electricity in molten state?",
-          "answer": "Strong electrostatic forces between oppositely charged ions require high energy to break; ions become free to move in molten/aqueous state.",
+          "answer": "1. Reason for High Melting Points: Ionic compounds consist of positively and negatively charged ions held together by very strong electrostatic forces of attraction. A large amount of thermal energy is needed to break these inter-ionic attractions, resulting in high melting points.\n2. Non-Conduction in Solid State: In the solid state, ions occupy fixed positions in a rigid crystal lattice and cannot move freely.\n3. Conduction in Molten/Aqueous State: When melted or dissolved in water, electrostatic attractions weaken and the ions become free to move toward opposite electrodes, conducting electricity.",
           "solution": "In solid state, ions are held in a rigid lattice and cannot move, so solid ionic compounds do not conduct electricity."
         },
         {
@@ -222,8 +394,79 @@
           "type": "LONG",
           "marks": 4,
           "question": "Explain the electrolytic refining of copper.",
-          "answer": "Impure copper is made anode, pure copper strip is cathode, and acidified CuSO4 solution is electrolyte.",
+          "answer": "Principle: Impure copper is refined by electrolysis to obtain 99.9% pure copper.\n1. Electrolytic Cell Setup (Diagram Labels):\n   • Anode (+): Thick block of impure copper.\n   • Cathode (-): Thin strip of pure copper.\n   • Electrolyte: Acidified aqueous copper sulphate solution (CuSO₄ + dil. H₂SO₄).\n2. Working & Electrode Reactions:\n   On passing electric current:\n   • At Anode: Pure copper oxidises and enters solution as Cu²⁺ ions: Cu(s) → Cu²⁺(aq) + 2e⁻.\n   • At Cathode: An equivalent amount of Cu²⁺ ions gain electrons and deposit as pure copper on the cathode: Cu²⁺(aq) + 2e⁻ → Cu(s).\n3. Fate of Impurities:\n   • Soluble impurities dissolve into the electrolyte.\n   • Insoluble impurities (like silver and gold) settle at the bottom below the anode as 'anode mud'.",
           "solution": "On passing current, pure copper from anode dissolves into electrolyte and deposits on cathode. Soluble impurities go into solution while insoluble impurities settle below the anode as anode mud."
+        },
+        {
+          "id": "sci_115",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name a non-metal which is lustrous (shiny).",
+          "answer": "Iodine",
+          "solution": "Iodine (a non-metal) has metallic lustre."
+        },
+        {
+          "id": "sci_116",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Cinnabar (HgS) is an ore of which metal?",
+          "options": [
+            "Copper",
+            "Zinc",
+            "Mercury",
+            "Lead"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Mercury",
+          "solution": "Roasting cinnabar HgS yields HgO, which decomposes on heating to mercury."
+        },
+        {
+          "id": "sci_117",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "An alloy of any metal with mercury is called an _____.",
+          "answer": "amalgam",
+          "solution": "Example: Sodium amalgam, dental amalgam."
+        },
+        {
+          "id": "sci_118",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What is Aqua Regia? State its composition and property.",
+          "answer": "1. Composition: Aqua regia ('royal water') is a freshly prepared mixture of concentrated hydrochloric acid (HCl) and concentrated nitric acid (HNO₃) in the ratio 3 : 1 by volume.\n2. Property: It is a highly corrosive, fuming liquid capable of dissolving noble metals like gold and platinum, even though neither acid can do so alone.",
+          "solution": "Remember ratio 3 HCl : 1 HNO3."
+        },
+        {
+          "id": "sci_119",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What is Thermite reaction? Write its balanced equation and main application.",
+          "answer": "1. Definition: The highly exothermic displacement reaction in which aluminium reduces iron(III) oxide (Fe₂O₃) to molten iron metal is called the thermite reaction.\n2. Balanced Equation: Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + Heat\n3. Application: Because the iron is produced in the molten state due to huge heat, it is widely used to join cracked railway tracks and heavy machine parts.",
+          "solution": "Aluminium acts as a strong reducing agent."
+        },
+        {
+          "id": "sci_120",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Write three physical/chemical differences between metals and non-metals.",
+          "answer": "Three Differences Between Metals and Non-Metals:\n1. Malleability & Ductility: Metals are malleable (beaten into thin sheets) and ductile (drawn into wires); non-metals are brittle and non-ductile.\n2. Electrical Conduction: Metals are good conductors of heat and electricity; non-metals are poor conductors (except graphite).\n3. Nature of Oxides: Metals generally form basic oxides (Na₂O, MgO); non-metals form acidic or neutral oxides (CO₂, SO₂).",
+          "solution": "Chemical differences carry full weight in Class 10 exams."
+        },
+        {
+          "id": "sci_121",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Explain the extraction of metals of medium reactivity (like Zinc from sulphide and carbonate ores) with balanced chemical equations.",
+          "answer": "Introduction: Metals in the middle of the activity series (Fe, Zn, Pb, Cu) occur naturally mainly as sulphide or carbonate ores. Converting them first into metal oxides makes reduction easy.\n\nStep 1 — Conversion to Metal Oxide:\n• For Sulphide Ore (Roasting): Heating strongly in excess air converts ZnS to ZnO.\n  Equation: 2ZnS(s) + 3O₂(g) —(Heat)→ 2ZnO(s) + 2SO₂(g)\n• For Carbonate Ore (Calcination): Heating strongly in limited air converts ZnCO₃ to ZnO.\n  Equation: ZnCO₃(s) —(Heat)→ ZnO(s) + CO₂(g)\n\nStep 2 — Reduction of Oxide to Metal:\n• Zinc oxide is reduced by heating with carbon (coke):\n  Equation: ZnO(s) + C(s) —(Heat)→ Zn(s) + CO(g)\n\nStep 3 — Electrolytic Refining:\n• Crude zinc obtained is finally purified by electrolytic refining.\nConclusion: Thus roasting, calcination, and reduction extract pure medium-reactivity metals efficiently.",
+          "solution": "Always specify roasting vs calcination accurately."
+        },
+        {
+          "id": "sci_190",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Give reasons: (a) Platinum, gold and silver are used to make jewellery. (b) Copper is used to make hot water tanks, not steel.",
+          "answer": "(a) Gold, silver, and platinum are highly lustrous, malleable, ductile, and extremely unreactive (least reactive metals), so they do not corrode easily.\n(b) Copper does not react with cold water, hot water, or steam, whereas iron (present in steel) reacts with steam to corrode the tank.",
+          "solution": "Directly from NCERT Chapter 3 Exercises."
         }
       ]
     },
@@ -237,7 +480,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Ethane, with the molecular formula C2H6, has:",
-          "options": ["6 covalent bonds", "7 covalent bonds", "8 covalent bonds", "9 covalent bonds"],
+          "options": [
+            "6 covalent bonds",
+            "7 covalent bonds",
+            "8 covalent bonds",
+            "9 covalent bonds"
+          ],
           "correctOptionIndex": 1,
           "answer": "7 covalent bonds",
           "solution": "Ethane has 1 C-C single bond and 6 C-H single bonds, giving 7 covalent bonds."
@@ -247,7 +495,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Butanone is a four-carbon compound with the functional group:",
-          "options": ["Carboxylic acid", "Aldehyde", "Ketone", "Alcohol"],
+          "options": [
+            "Carboxylic acid",
+            "Aldehyde",
+            "Ketone",
+            "Alcohol"
+          ],
           "correctOptionIndex": 2,
           "answer": "Ketone",
           "solution": "The suffix '-one' represents the ketone functional group (>C=O)."
@@ -273,7 +526,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "State the two properties of carbon that lead to the huge number of carbon compounds we see around us.",
-          "answer": "Catenation (self-linking ability) and Tetravalency (valency of 4).",
+          "answer": "1. Catenation: Carbon has the unique ability to form strong covalent bonds with other carbon atoms, giving rise to long straight chains, branched chains, and closed rings.\n2. Tetravalency: Carbon has a valency of 4 (four valence electrons), so it can bond with four other carbon atoms or atoms of monovalent elements like H, O, N, S, and halogens to form millions of stable compounds.",
           "solution": "Carbon forms strong covalent bonds with itself (chains, branches, rings) and with H, O, N, S, halogens."
         },
         {
@@ -281,7 +534,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What is hydrogenation? State its industrial application.",
-          "answer": "Addition of hydrogen to unsaturated hydrocarbons in presence of Ni/Pd catalyst to form saturated hydrocarbons.",
+          "answer": "1. Definition: The addition of hydrogen to unsaturated hydrocarbons (compounds containing double or triple covalent bonds) in the presence of catalysts such as Nickel (Ni) or Palladium (Pd) to form saturated hydrocarbons is called hydrogenation.\n2. General Chemical Equation:\n   R₂C=CR₂ + H₂ —(Ni catalyst / Heat)→ R₂HC–CHR₂\n3. Industrial Application: Used in the food industry to convert liquid vegetable oils (containing unsaturated carbon chains) into solid vanaspati/vegetable ghee (saturated fats).",
           "solution": "Industrially used to convert liquid vegetable oils (unsaturated) into solid vegetable ghee (saturated fats)."
         },
         {
@@ -289,7 +542,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Explain esterification reaction with a chemical equation.",
-          "answer": "Ethanoic acid reacts with ethanol in presence of conc. H2SO4 to form sweet-smelling ethyl ethanoate (ester) and water.",
+          "answer": "1. Definition: The reaction in which a carboxylic acid reacts with an alcohol in the presence of an acid catalyst (concentrated H₂SO₄) to form a sweet-smelling ester and water is called esterification.\n2. Balanced Chemical Equation:\n   CH₃COOH (Ethanoic acid) + CH₃CH₂OH (Ethanol) —(conc. H₂SO₄)→ CH₃COOC₂H₅ (Ethyl ethanoate ester) + H₂O\n3. Properties & Uses: Esters are sweet-smelling substances used in making perfumes and as flavouring agents. Conc. H₂SO₄ acts as both catalyst and dehydrating agent.",
           "solution": "CH3COOH + CH3CH2OH --(conc. H2SO4)--> CH3COOC2H5 + H2O."
         },
         {
@@ -297,8 +550,86 @@
           "type": "LONG",
           "marks": 4,
           "question": "Explain the cleansing action of soap with the structure of a micelle.",
-          "answer": "Soap molecules have a hydrophilic ionic head and a hydrophobic hydrocarbon tail that form spherical micelles trapping oily dirt.",
+          "answer": "1. Structure of a Soap Molecule: A soap molecule (e.g., sodium stearate) has two distinct ends:\n   • Hydrophilic ionic head (-COO⁻Na⁺): Water-loving and dissolves in water.\n   • Hydrophobic hydrocarbon tail: Water-repelling but oil/grease-soluble.\n2. Formation of Micelle (Diagram Description):\n   When soap is dissolved in water along with greasy clothes, the hydrophobic hydrocarbon tails dissolve inside the oily dirt droplet while the ionic hydrophilic heads project outward into water. This radial spherical cluster is called a 'micelle'.\n3. Cleansing Action:\n   Since all micelles have negatively charged outer ionic surfaces, they repel one another and stay suspended as a stable emulsion in water. On rinsing and agitation, the trapped grease/dirt is lifted off the cloth and washed away with water.",
           "solution": "In water, hydrophobic tails attach to oil/grease droplets while hydrophilic heads face outward into water, forming an emulsion (micelle) that washes dirt away when rinsed."
+        },
+        {
+          "id": "sci_122",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the hardest naturally occurring allotrope of carbon.",
+          "answer": "Diamond",
+          "solution": "Each carbon in diamond is bonded to 4 other carbons in a rigid 3D tetrahedral structure."
+        },
+        {
+          "id": "sci_123",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Ethanoic acid turns blue litmus red and reacts with NaHCO3 to release brisk effervescence of:",
+          "options": [
+            "H2",
+            "O2",
+            "CO2",
+            "CH4"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "CO2",
+          "solution": "CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2."
+        },
+        {
+          "id": "sci_124",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Saturated hydrocarbons generally burn with a clean blue flame in sufficient oxygen.",
+          "answer": "True",
+          "solution": "Unsaturated hydrocarbons give a yellow sooty flame due to incomplete carbon combustion."
+        },
+        {
+          "id": "sci_125",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Draw the electron dot structure of (a) Methane (CH4) and (b) Nitrogen molecule (N2).",
+          "answer": "1. Methane (CH₄): Carbon atom (4 valence electrons) shares one pair of electrons each with four Hydrogen atoms (1 valence electron each), forming 4 single covalent bonds so C gets an octet and each H gets a duplet.\n2. Nitrogen (N₂): Each Nitrogen atom (5 valence electrons) shares 3 pairs of electrons (triple covalent bond N≡N) with the other N atom, leaving one lone pair on each N so both complete octets.",
+          "solution": "Represent shared pairs as crosses/dots between symbols."
+        },
+        {
+          "id": "sci_126",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What is a homologous series? State any three characteristics of a homologous series.",
+          "answer": "Definition: A series of organic compounds having the same functional group and similar chemical properties, in which successive members differ by a –CH₂– unit, is called a homologous series.\nThree Characteristics:\n1. Common General Formula: All members follow the same general formula (e.g., Alkanes CₙH₂ₙ₊₂).\n2. Constant Molecular Mass Difference: Successive members differ by –CH₂– group and 14 u in molecular mass.\n3. Gradation in Physical Properties: Melting point, boiling point, and solubility show a regular gradual change with increasing molecular mass, while chemical properties remain similar.",
+          "solution": "Mention -CH2- and 14 u difference clearly."
+        },
+        {
+          "id": "sci_127",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Differentiate between soaps and detergents (three points).",
+          "answer": "Three Differences Between Soaps and Detergents:\n1. Chemical Nature: Soaps are sodium or potassium salts of long-chain carboxylic acids; detergents are sodium salts of sulphonic acids or ammonium salts with Cl⁻/Br⁻ ions.\n2. Action in Hard Water: Soaps form insoluble scum with Ca²⁺/Mg²⁺ ions in hard water; detergents do not form scum and work effectively even in hard water.\n3. Biodegradability: Soaps are completely biodegradable, whereas some branched-chain synthetic detergents are non-biodegradable and cause water pollution.",
+          "solution": "Hard-water scum formation is the key board-exam point."
+        },
+        {
+          "id": "sci_128",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write four chemical properties of Ethanol / Ethanoic acid with balanced equations: (a) Ethanol with Sodium, (b) Dehydration of Ethanol, (c) Oxidation of Ethanol, (d) Saponification of Ester.",
+          "answer": "1. Reaction of Ethanol with Sodium:\n   2CH₃CH₂OH + 2Na → 2CH₃CH₂O⁻Na⁺ (Sodium ethoxide) + H₂↑\n2. Dehydration of Ethanol (at 443 K with excess conc. H₂SO₄):\n   CH₃CH₂OH —(Hot conc. H₂SO₄, 443 K)→ CH₂=CH₂ (Ethene) + H₂O\n3. Oxidation of Ethanol to Ethanoic Acid:\n   CH₃CH₂OH —(Alkaline KMnO₄ + Heat)→ CH₃COOH + H₂O\n4. Saponification (Alkaline hydrolysis of ester used in soap making):\n   CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa",
+          "solution": "Must-learn reaction equations for Chapter 4."
+        },
+        {
+          "id": "sci_191",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "How many structural isomers can you draw for pentane (C5H12)?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "3",
+          "solution": "n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane)."
         }
       ]
     },
@@ -312,7 +643,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The xylem in plants is responsible for:",
-          "options": ["Transport of water", "Transport of food", "Transport of amino acids", "Transport of oxygen"],
+          "options": [
+            "Transport of water",
+            "Transport of food",
+            "Transport of amino acids",
+            "Transport of oxygen"
+          ],
           "correctOptionIndex": 0,
           "answer": "Transport of water",
           "solution": "Xylem conducts water and minerals upward from roots to leaves, whereas phloem transports food."
@@ -322,7 +658,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The breakdown of pyruvate to give carbon dioxide, water and energy takes place in:",
-          "options": ["Cytoplasm", "Mitochondria", "Chloroplast", "Nucleus"],
+          "options": [
+            "Cytoplasm",
+            "Mitochondria",
+            "Chloroplast",
+            "Nucleus"
+          ],
           "correctOptionIndex": 1,
           "answer": "Mitochondria",
           "solution": "Aerobic breakdown of pyruvate occurs inside mitochondria."
@@ -348,7 +689,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What is the role of hydrochloric acid in the human stomach?",
-          "answer": "HCl creates an acidic medium for pepsin enzyme to act on proteins and kills harmful bacteria entering with food.",
+          "answer": "1. Acidic Medium for Pepsin: Gastric HCl creates an acidic environment (pH ~1.5–2) in the stomach, which is essential to convert inactive pepsinogen into active pepsin enzyme for digesting proteins.\n2. Killing Harmful Microbes: It destroys harmful bacteria and pathogens that enter the stomach along with swallowed food.",
           "solution": "Gastric glands secrete HCl, pepsin, and mucus."
         },
         {
@@ -356,7 +697,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Write three differences between aerobic and anaerobic respiration.",
-          "answer": "Aerobic uses oxygen, occurs in cytoplasm+mitochondria, yields 38 ATP (more energy) with CO2+H2O; anaerobic occurs without oxygen in cytoplasm, yields 2 ATP with lactic acid or ethanol+CO2.",
+          "answer": "Three Differences Between Aerobic and Anaerobic Respiration:\n1. Oxygen Requirement:\n   • Aerobic respiration takes place in the presence of oxygen.\n   • Anaerobic respiration takes place in the absence of oxygen.\n2. Breakdown & End Products:\n   • Aerobic completely oxidises glucose into CO₂ and H₂O.\n   • Anaerobic incompletely breaks down glucose into ethanol + CO₂ (in yeast) or lactic acid (in human muscle cells).\n3. Energy Released & Site:\n   • Aerobic releases much higher energy (38 ATP) in cytoplasm + mitochondria.\n   • Anaerobic releases very little energy (2 ATP) only in cytoplasm.",
           "solution": "Incomplete breakdown of glucose occurs in anaerobic respiration."
         },
         {
@@ -364,7 +705,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How are alveoli designed to maximise the exchange of gases in human lungs?",
-          "answer": "Alveoli are balloon-like structures with extremely thin moist walls and an extensive network of blood capillaries, providing a very large surface area.",
+          "answer": "1. Enormous Surface Area: Human lungs contain millions of tiny balloon-like sacs called alveoli, providing a huge combined surface area (~80 m²) for gaseous exchange.\n2. Extremely Thin Walls: The walls of alveoli are only one cell thick and moist, minimizing the diffusion distance for oxygen and carbon dioxide.\n3. Rich Capillary Network: Each alveolus is surrounded by an extensive network of blood capillaries, maintaining a steep concentration gradient so O₂ rapidly enters haemoglobin and CO₂ diffuses out.",
           "solution": "This enables rapid diffusion of O2 into blood and CO2 into alveolar air."
         },
         {
@@ -372,7 +713,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What is double circulation in human beings? Why is it necessary?",
-          "answer": "Blood passes through the heart twice in one complete cycle (pulmonary and systemic circulation). It prevents mixing of oxygenated and deoxygenated blood.",
+          "answer": "1. Definition of Double Circulation: In human beings and mammals, blood passes through the heart twice during one complete cycle through the body — pulmonary circulation (heart → lungs → heart) and systemic circulation (heart → body organs → heart).\n2. Complete Separation of Blood: A four-chambered heart keeps oxygenated blood (left side) completely separated from deoxygenated blood (right side).\n3. Why It Is Necessary: Warm-blooded animals (birds and mammals) continuously require a large amount of energy to maintain a constant body temperature, which demands highly efficient oxygen delivery without mixing.",
           "solution": "Warm-blooded birds and mammals need high energy supply to maintain constant body temperature, requiring efficient oxygen delivery."
         },
         {
@@ -380,8 +721,79 @@
           "type": "LONG",
           "marks": 4,
           "question": "Explain the process of nutrition in Amoeba and list the three main events of photosynthesis.",
-          "answer": "Amoeba engulfs food using pseudopodia forming a food vacuole; photosynthesis involves light absorption, water splitting, and CO2 reduction.",
+          "answer": "Part A — Nutrition in Amoeba (Holozoic Nutrition):\n1. Ingestion: Amoeba senses food and extends finger-like temporary projections called pseudopodia around it, fusing to form a food vacuole.\n2. Digestion & Absorption: Digestive enzymes enter the food vacuole, breaking complex food into simple soluble molecules that diffuse into the cytoplasm.\n3. Assimilation & Egestion: Absorbed food provides energy and growth; undigested waste moves to the cell surface and is thrown out.\n\nPart B — Three Main Events of Photosynthesis:\n1. Absorption of light energy by chlorophyll.\n2. Conversion of light energy into chemical energy and splitting of water molecules into hydrogen and oxygen.\n3. Reduction of carbon dioxide (CO₂) to carbohydrates (glucose).\n   Equation: 6CO₂ + 12H₂O —(Sunlight, Chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O",
           "solution": "Photosynthesis events: (1) Absorption of light energy by chlorophyll, (2) Conversion of light energy to chemical energy and splitting of water into H2 and O2, (3) Reduction of CO2 to carbohydrates."
+        },
+        {
+          "id": "sci_129",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the respiratory pigment present in human red blood cells.",
+          "answer": "Haemoglobin",
+          "solution": "Haemoglobin has high affinity for oxygen."
+        },
+        {
+          "id": "sci_130",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The autotrophic mode of nutrition requires:",
+          "options": [
+            "CO2 and water",
+            "Chlorophyll",
+            "Sunlight",
+            "All of the above"
+          ],
+          "correctOptionIndex": 3,
+          "answer": "All of the above",
+          "solution": "Photosynthesis requires CO2, water, chlorophyll, and sunlight."
+        },
+        {
+          "id": "sci_131",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Plants transport food from leaves to other parts through _____ tissue by a process called translocation.",
+          "answer": "phloem",
+          "solution": "Phloem translocation uses energy in the form of ATP."
+        },
+        {
+          "id": "sci_132",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "State two functions of stomata in leaves.",
+          "answer": "1. Gaseous Exchange: Stomata allow intake of CO₂ for photosynthesis and release of O₂ (and respiratory gases).\n2. Transpiration: Large amounts of water vapour escape through open stomatal pores, creating transpiration pull for upward water ascent.",
+          "solution": "Opening and closing of stomata is controlled by guard cells."
+        },
+        {
+          "id": "sci_133",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Compare the functioning of xylem and phloem in plants (three points).",
+          "answer": "1. Substance Transported: Xylem transports water and dissolved minerals; phloem transports prepared food (sucrose) and hormones.\n2. Direction of Flow: Transport in xylem is unidirectional (roots upward to leaves); transport in phloem is bidirectional (upwards and downwards).\n3. Driving Mechanism: Xylem transport relies on physical forces like transpiration pull and root pressure; phloem translocation actively requires energy (ATP).",
+          "solution": "Focus on material, direction, and energy use."
+        },
+        {
+          "id": "sci_134",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "List three functions of lymph in the human body.",
+          "answer": "1. Drainage of Excess Tissue Fluid: Lymph collects fluid leaked from blood capillaries into intercellular spaces and returns it to the blood.\n2. Fat Absorption: Lymph in lacteals of intestinal villi absorbs and transports digested fats.\n3. Immunity & Defence: Lymphocytes present in lymph destroy harmful bacteria and foreign microbes.",
+          "solution": "Lymph is colourless plasma minus large blood proteins and RBCs."
+        },
+        {
+          "id": "sci_135",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Describe the structure and functioning of a nephron with a labelled diagram guide.",
+          "answer": "Introduction: A nephron is the microscopic filtration unit inside human kidneys. Each kidney contains about one million nephrons that filter nitrogenous wastes (urea) from blood to form urine.\n\n1. Structure (Diagram Labels):\n   • Bowman's Capsule: Cup-shaped upper end enclosing a cluster of thin-walled blood capillaries called the Glomerulus.\n   • Tubular Region: Proximal Convoluted Tubule (PCT), Loop of Henle, Distal Convoluted Tubule (DCT), opening into a Collecting Duct.\n\n2. Functioning (Steps of Urine Formation):\n   (a) Glomerular Filtration: Blood enters the glomerulus under pressure; water, urea, glucose, amino acids, and salts filter into Bowman's capsule.\n   (b) Selective Reabsorption: Useful substances like glucose, amino acids, major salts, and excess water are selectively reabsorbed into surrounding capillaries as filtrate flows along the tubule.\n   (c) Secretion & Collection: Concentrated urine containing urea enters the collecting duct and passes through ureters into the urinary bladder.\n\nConclusion: Thus nephrons perform both excretion and osmoregulation simultaneously.",
+          "solution": "One of the top 5-mark Biology diagram questions in MP Board."
+        },
+        {
+          "id": "sci_192",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why are walls of ventricles thicker than the walls of atria in the human heart?",
+          "answer": "1. Higher Pumping Pressure: Atria only pump blood short distances into adjacent ventricles immediately below them.\n2. Long-Distance Circulation: Ventricles must pump blood under high pressure to the lungs and all distant organs of the entire body, requiring thicker muscular walls.",
+          "solution": "Left ventricle has the thickest wall as it pumps oxygenated blood to the entire body."
         }
       ]
     },
@@ -395,7 +807,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The gap between two neurons is called a:",
-          "options": ["Dendrite", "Synapse", "Axon", "Impulse"],
+          "options": [
+            "Dendrite",
+            "Synapse",
+            "Axon",
+            "Impulse"
+          ],
           "correctOptionIndex": 1,
           "answer": "Synapse",
           "solution": "At a synapse, electrical impulses release neurotransmitters to cross the microscopic gap to the next neuron."
@@ -405,7 +822,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which plant hormone inhibits growth and causes wilting of leaves?",
-          "options": ["Auxin", "Gibberellin", "Cytokinin", "Abscisic acid"],
+          "options": [
+            "Auxin",
+            "Gibberellin",
+            "Cytokinin",
+            "Abscisic acid"
+          ],
           "correctOptionIndex": 3,
           "answer": "Abscisic acid",
           "solution": "Auxins, gibberellins, and cytokinins promote growth, whereas abscisic acid inhibits growth."
@@ -431,7 +853,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Why is the use of iodised salt advisable?",
-          "answer": "Iodine is essential for the thyroid gland to synthesise thyroxine hormone, which regulates metabolism and prevents goitre.",
+          "answer": "1. Synthesis of Thyroxine: Iodine is an essential mineral required by the thyroid gland to synthesise the hormone thyroxine, which regulates carbohydrate, protein, and fat metabolism for balanced growth.\n2. Prevention of Goitre: Deficiency of iodine in our diet reduces thyroxine production and causes enlargement of the thyroid gland (swollen neck), a disease known as Goitre.",
           "solution": "Thyroxine controls carbohydrate, protein, and fat metabolism."
         },
         {
@@ -439,7 +861,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What is a reflex arc? Trace the path of a reflex action when a hand touches a hot object.",
-          "answer": "Receptor -> Sensory neuron -> Spinal cord (Relay neuron) -> Motor neuron -> Effector (Muscle).",
+          "answer": "1. Definition of Reflex Arc: The neural pathway followed by nerve impulses during an involuntary, rapid reflex action from receptor to effector via the spinal cord is called a reflex arc.\n2. Path on Touching a Hot Object (Flow Diagram):\n   Stimulus (Heat) → Thermo-receptors in skin → Sensory Neuron → Spinal Cord (Relay Neuron / Interneuron) → Motor Neuron → Effector (Arm Muscle contracts) → Hand withdrawn immediately.\n3. Significance: Routing through the spinal cord enables instant protective action without waiting for slower conscious thinking in the brain.",
           "solution": "Reflex arcs allow rapid automatic responses via the spinal cord before conscious brain processing."
         },
         {
@@ -447,8 +869,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Name four endocrine glands in humans, the hormones they secrete, and one function of each hormone.",
-          "answer": "Pituitary (Growth hormone), Thyroid (Thyroxine), Pancreas (Insulin), Adrenal (Adrenaline).",
+          "answer": "Four Important Endocrine Glands in Humans:\n1. Pituitary Gland (Master Gland):\n   • Hormone: Growth Hormone (GH)\n   • Function: Regulates overall growth and development of bones and body tissues; deficiency in childhood causes dwarfism.\n2. Thyroid Gland:\n   • Hormone: Thyroxine\n   • Function: Regulates metabolism of carbohydrates, proteins, and fats.\n3. Pancreas:\n   • Hormone: Insulin\n   • Function: Lowers and regulates blood glucose (sugar) level; deficiency leads to diabetes.\n4. Adrenal Glands:\n   • Hormone: Adrenaline\n   • Function: Prepares the body for emergency ('fight or flight') by increasing heart rate, breathing rate, and blood flow to skeletal muscles.",
           "solution": "1. Pituitary: Growth hormone regulates body growth. 2. Thyroid: Thyroxine regulates metabolism. 3. Pancreas: Insulin lowers blood sugar level. 4. Adrenal: Adrenaline prepares body for emergency (fight or flight)."
+        },
+        {
+          "id": "sci_136",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Name the plant hormone responsible for cell elongation and phototropism.",
+          "answer": "Auxin",
+          "solution": "Auxin diffuses towards the shady side of the shoot, bending it toward light."
+        },
+        {
+          "id": "sci_137",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Involuntary actions like blood pressure, salivation and vomiting are controlled by the:",
+          "options": [
+            "Cerebellum",
+            "Medulla",
+            "Pons",
+            "Cerebrum"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Medulla",
+          "solution": "Medulla oblongata in the hindbrain controls vital involuntary activities."
+        },
+        {
+          "id": "sci_138",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "How is the brain and spinal cord protected inside the human body?",
+          "answer": "1. Bony Protection: The brain sits inside a hard bony box called the cranium (skull), while the spinal cord is protected inside the vertebral column (backbone).\n2. Fluid Cushion: Both are surrounded by three protective membranes (meninges) filled with cerebrospinal fluid that absorbs mechanical shocks.",
+          "solution": "Mention both skull/backbone and fluid shock absorber."
+        },
+        {
+          "id": "sci_139",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Distinguish between phototropism, geotropism, and hydrotropism in plants with examples.",
+          "answer": "1. Phototropism: Directional growth movement of plant parts in response to light. Example: Shoots bend towards sunlight (positively phototropic); roots grow away.\n2. Geotropism: Directional growth in response to gravity. Example: Roots grow downward towards gravity (positively geotropic); shoots grow upward.\n3. Hydrotropism: Directional growth in response to water/moisture. Example: Roots always curve and grow towards moist soil regions.",
+          "solution": "Tropic movements are slow, directional, and growth-dependent."
+        },
+        {
+          "id": "sci_140",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Draw a neat labelled structure of a neuron and state the function of its three main parts.",
+          "answer": "Diagram Labels: Dendrites, Cell Body (Cyton with Nucleus), Axon, Nerve Ending.\nFunctions of Main Parts:\n1. Dendrites: Branched hair-like projections that receive information (stimuli) from receptors or previous neurons.\n2. Cell Body (Cyton): Processes the received stimulus into an electrical nerve impulse.\n3. Axon & Nerve Ending: Axon conducts electrical impulses away from the cell body; nerve endings release chemical neurotransmitters across the synapse.",
+          "solution": "Electrical signal -> chemical signal at synapse -> electrical signal in next neuron."
+        },
+        {
+          "id": "sci_141",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Describe the three major parts of the human brain (Forebrain, Midbrain, Hindbrain) and state their specific functions.",
+          "answer": "1. Forebrain (Main Thinking Part):\n   • Consists mainly of Cerebrum and Olfactory/Sensory lobes.\n   • Controls voluntary movements, thinking, memory, reasoning, hunger satiety, and interprets visual, auditory, and smell impulses.\n2. Midbrain:\n   • Connects forebrain and hindbrain; controls certain visual and auditory reflex movements (pupil size adjustment).\n3. Hindbrain (Three Components):\n   • Cerebellum: Coordinates precision of voluntary actions and maintains body posture and balance (e.g., walking in a straight line, riding a bicycle).\n   • Medulla: Controls vital involuntary actions such as blood pressure, heartbeat, salivation, and vomiting.\n   • Pons: Assists in regulating respiration.",
+          "solution": "Clearly separate Cerebrum (thinking) from Cerebellum (balance) and Medulla (involuntary)."
+        },
+        {
+          "id": "sci_193",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Chemically, plant and animal coordination uses electrical impulses and special chemical messengers called _____.",
+          "answer": "hormones",
+          "solution": "Hormones travel throughout the body via blood (in animals) or diffusion (in plants)."
         }
       ]
     },
@@ -462,7 +947,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Asexual reproduction takes place through budding in:",
-          "options": ["Amoeba", "Yeast", "Plasmodium", "Leishmania"],
+          "options": [
+            "Amoeba",
+            "Yeast",
+            "Plasmodium",
+            "Leishmania"
+          ],
           "correctOptionIndex": 1,
           "answer": "Yeast",
           "solution": "Yeast and Hydra reproduce asexually by budding; Amoeba/Leishmania by binary fission; Plasmodium by multiple fission."
@@ -472,7 +962,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The anther contains:",
-          "options": ["Sepals", "Ovules", "Pistil", "Pollen grains"],
+          "options": [
+            "Sepals",
+            "Ovules",
+            "Pistil",
+            "Pollen grains"
+          ],
           "correctOptionIndex": 3,
           "answer": "Pollen grains",
           "solution": "Stamen consists of filament and anther, and anther produces pollen grains."
@@ -498,7 +993,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What is the role of the placenta in human pregnancy?",
-          "answer": "Placenta provides nutrition and oxygen from mother's blood to the embryo and removes waste products from the embryo.",
+          "answer": "1. Nutrient & Oxygen Supply: The placenta is a specialised disc-like tissue embedded in the uterine wall containing villi on the embryo's side and blood spaces on the mother's side. It provides a large surface area for glucose and oxygen to pass from mother to embryo.\n2. Waste Removal: Metabolic wastes (carbon dioxide and urea) produced by the developing embryo are transferred back into the mother's blood through the placenta for disposal.",
           "solution": "It is a disc-like tissue embedded in the uterine wall with villi on the embryo's side."
         },
         {
@@ -506,7 +1001,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Differentiate between self-pollination and cross-pollination.",
-          "answer": "Self-pollination transfers pollen to the stigma of the same flower; cross-pollination transfers pollen to another flower of the same species.",
+          "answer": "Three Differences Between Self-Pollination and Cross-Pollination:\n1. Definition & Transfer:\n   • Self-pollination transfers pollen from anther to stigma of the same flower or another flower on the same plant.\n   • Cross-pollination transfers pollen from anther of one plant's flower to stigma of a flower on another plant of the same species.\n2. External Agents:\n   • Self-pollination usually needs no external pollinating agents.\n   • Cross-pollination requires external agents such as wind, water, insects, or birds.\n3. Genetic Variation:\n   • Self-pollination produces offspring with little variation (preserves parental traits).\n   • Cross-pollination introduces greater genetic variation, helping adaptation and evolution.",
           "solution": "Cross-pollination requires agents like wind, water, or insects and produces greater genetic variation."
         },
         {
@@ -514,7 +1009,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why is variation beneficial to the species but not necessarily for the individual?",
-          "answer": "Variations help a population survive sudden environmental changes (like temperature shifts or disease), ensuring continuity of the species.",
+          "answer": "1. Survival During Environmental Change: Variations present in some individuals of a population help them survive sudden unfavourable environmental changes (e.g., rise in water temperature, drought, or new disease).\n2. Individual vs Species Benefit: A single variation might appear neutral or even slightly inconvenient to one individual in stable conditions, so it is not necessarily beneficial to that individual immediately.\n3. Continuity of Species: However, if the environment shifts drastically, resistant variants survive and reproduce, saving the entire species from extinction.",
           "solution": "An individual may not immediately benefit, or a variant may survive only under altered conditions."
         },
         {
@@ -522,8 +1017,79 @@
           "type": "LONG",
           "marks": 4,
           "question": "What are the different methods of contraception? Explain briefly.",
-          "answer": "Barrier methods, Hormonal (oral) pills, IUCDs (Copper-T), and Surgical methods (Vasectomy & Tubectomy).",
+          "answer": "Four Major Methods of Contraception (Birth Control):\n1. Mechanical / Barrier Methods: Use of condoms (males) or diaphragms/cervical caps (females) physically prevents sperm from reaching the egg. Condoms also protect against sexually transmitted diseases (STDs).\n2. Hormonal / Chemical Methods: Oral contraceptive pills alter the hormonal balance in females so eggs are not released (ovulation is prevented). They may have side effects if misused.\n3. Intrauterine Contraceptive Devices (IUCDs): Devices like Copper-T or Loop are placed inside the uterus by a doctor to prevent implantation and suppress sperm motility.\n4. Surgical Methods (Permanent): Vasectomy (blocking/cutting vas deferens in males) and Tubectomy (blocking/tying fallopian tubes in females) prevent gamete transport permanently.",
           "solution": "1. Mechanical barriers (condoms) prevent sperm meeting egg and protect against STDs. 2. Oral pills alter hormonal balance to prevent ovulation. 3. Copper-T placed in uterus prevents implantation. 4. Surgical blocking of vas deferens (males) or fallopian tubes (females) provides permanent contraception."
+        },
+        {
+          "id": "sci_142",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which organism reproduces by multiple fission?",
+          "answer": "Plasmodium",
+          "solution": "Malarial parasite Plasmodium divides into many daughter cells inside a cyst."
+        },
+        {
+          "id": "sci_143",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "After fertilisation in flowering plants, the ovule develops into a _____ and the ovary develops into a _____.",
+          "options": [
+            "Fruit, seed",
+            "Seed, fruit",
+            "Embryo, pollen",
+            "Stigma, style"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Seed, fruit",
+          "solution": "Ovule -> Seed; Ovary -> Fruit."
+        },
+        {
+          "id": "sci_144",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Planaria and Hydra can regenerate new individuals from small cut body pieces.",
+          "answer": "True",
+          "solution": "Regeneration uses specialised stem-like cells."
+        },
+        {
+          "id": "sci_145",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why are testes located outside the abdominal cavity in the scrotum in human males?",
+          "answer": "1. Lower Temperature Requirement: Sperm formation (spermatogenesis) requires a temperature about 2°C to 2.5°C lower than the normal internal body temperature (37°C).\n2. Function of Scrotum: The scrotum keeps the testes outside the abdominal cavity to maintain this cooler optimal temperature for viable sperm production.",
+          "solution": "Very common 2-mark MP Board Biology question."
+        },
+        {
+          "id": "sci_146",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Give three advantages of vegetative propagation in plants.",
+          "answer": "1. Seedless Plants Can Be Grown: Plants like banana, orange, rose, and jasmine that have lost the capacity to produce viable seeds can be propagated.\n2. Faster Flowering & Fruiting: Plants raised by vegetative propagation bear flowers and fruits earlier than those grown from seeds.\n3. Genetic Uniformity: All new plants are genetically identical (clones) to the parent plant, preserving desirable fruit taste or flower qualities.",
+          "solution": "Methods include cutting, layering, grafting, and tissue culture."
+        },
+        {
+          "id": "sci_147",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Differentiate between binary fission in Amoeba and multiple fission in Plasmodium (three points).",
+          "answer": "1. Number of Daughter Cells: Binary fission produces two daughter cells; multiple fission produces many daughter cells simultaneously.\n2. Conditions: Binary fission occurs under favourable conditions; multiple fission (in Plasmodium) occurs inside a protective cyst during unfavourable conditions.\n3. Nuclear Division: In binary fission nucleus divides once followed by cytoplasm; in multiple fission nucleus divides repeatedly first, then cytoplasm surrounds each nucleus.",
+          "solution": "Note that Leishmania shows binary fission in a definite longitudinal orientation."
+        },
+        {
+          "id": "sci_148",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Draw a neat labelled diagram of the longitudinal section of a flower and explain the role of its four whorls (Sepals, Petals, Stamens, Pistil/Carpel).",
+          "answer": "Diagram Guide: Show central swollen Ovary with Ovules, vertical Style, sticky Stigma (= Pistil); surrounding Anthers on Filaments (= Stamens); brightly coloured Petals; green base Sepals on Pedicel.\n\nRole of Four Whorls:\n1. Sepals (Calyx): Outermost green leaf-like structures that protect the flower during the bud stage.\n2. Petals (Corolla): Brightly coloured and often scented parts that attract insects and birds for cross-pollination.\n3. Stamens (Male Reproductive Part): Consists of filament and bilobed anther; produces yellowish pollen grains containing male germ cells.\n4. Pistil / Carpel (Female Reproductive Part): Centrally located with sticky Stigma (receives pollen), Style (tube path), and swollen Ovary containing Ovules (each has an egg cell).\n\nConclusion: Together these four whorls protect gametes, ensure pollination, and enable double fertilisation leading to seed and fruit formation.",
+          "solution": "Bisexual flowers like Hibiscus and Mustard possess all four whorls."
+        },
+        {
+          "id": "sci_194",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What happens when an egg is not fertilised in the human female body?",
+          "answer": "1. Disintegration of Egg & Uterine Lining: The unfertilised egg survives for about a day. Since no embryo arrives, the thick spongy lining of blood vessels built up inside the uterus is no longer needed.\n2. Menstruation: This lining slowly breaks down and comes out through the vagina as blood and mucus, a cycle occurring roughly every 28 days called menstruation.",
+          "solution": "Lasts about 2 to 8 days each month."
         }
       ]
     },
@@ -537,7 +1103,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "A Mendelian experiment consisted of breeding tall pea plants bearing violet flowers with short pea plants bearing white flowers. All F1 progeny had violet flowers, but almost half were short. The genetic make-up of the tall parent can be depicted as:",
-          "options": ["TTWW", "TTww", "TtWW", "TtWw"],
+          "options": [
+            "TTWW",
+            "TTww",
+            "TtWW",
+            "TtWw"
+          ],
           "correctOptionIndex": 2,
           "answer": "TtWW",
           "solution": "Since all F1 had violet flowers (dominant W), parent was homozygous WW; since half were short (tt), tall parent was heterozygous Tt."
@@ -563,7 +1134,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What are dominant and recessive traits?",
-          "answer": "A dominant trait expresses itself even in the presence of an alternative allele (e.g., Tt); a recessive trait expresses only when both alleles are recessive (tt).",
+          "answer": "1. Dominant Trait: A trait that expresses itself in the F₁ hybrid generation even when paired with a contrasting allele (e.g., Tallness 'T' expresses in both TT and Tt pea plants).\n2. Recessive Trait: A trait whose expression is masked in the presence of a dominant allele and appears only in the homozygous recessive condition (e.g., Dwarfness 't' expresses only in tt plants).",
           "solution": "Mendel demonstrated this in pea plants using height (Tall T vs Dwarf t)."
         },
         {
@@ -571,7 +1142,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How is the sex of a child determined in human beings?",
-          "answer": "All ova carry an X chromosome, while sperms carry either X or Y. An X-sperm produces a girl (XX) and a Y-sperm produces a boy (XY).",
+          "answer": "1. Chromosomes in Humans: Humans have 23 pairs (46) of chromosomes. 22 pairs are autosomes and 1 pair is sex chromosomes — XX in females and XY in males.\n2. Gamete Formation: All ova (eggs) produced by the mother carry only an X chromosome. Sperms produced by the father are of two equal types: 50% carry X and 50% carry Y.\n3. Determination of Child's Sex:\n   • If an X-carrying sperm fertilises the egg (X) → Zygote is XX (Girl child).\n   • If a Y-carrying sperm fertilises the egg (X) → Zygote is XY (Boy child).\n   Hence, sex of the child is genetically determined by the chromosome inherited from the father (50% probability each).",
           "solution": "Therefore, sex of the child is genetically determined by the chromosome inherited from the father."
         },
         {
@@ -579,8 +1150,78 @@
           "type": "LONG",
           "marks": 4,
           "question": "How do Mendel's experiments show that traits are inherited independently?",
-          "answer": "In a dihybrid cross (round-yellow RRYY x wrinkled-green rryy), F2 generation produces new combinations (round-green and wrinkled-yellow) in 9:3:3:1 ratio.",
+          "answer": "Mendel's Law of Independent Assortment (Dihybrid Cross):\n1. Parental Cross (P): Mendel crossed pure-breeding pea plants having Round-Yellow seeds (RRYY) with Wrinkled-Green seeds (rryy).\n2. F₁ Generation: All F₁ progeny had Round-Yellow seeds (RrYy), proving Round and Yellow are dominant.\n3. F₂ Generation (Selfing F₁): On self-pollinating RrYy plants, four distinct phenotypes appeared in the ratio 9 : 3 : 3 : 1:\n   • 9 Round-Yellow\n   • 3 Round-Green (new combination)\n   • 3 Wrinkled-Yellow (new combination)\n   • 1 Wrinkled-Green\n4. Conclusion: The appearance of new recombinant combinations (Round-Green and Wrinkled-Yellow) proves that seed shape and seed colour traits are inherited independently of each other.",
           "solution": "The appearance of recombinant phenotypes in F2 proves that seed shape and seed colour genes assort independently during gamete formation."
+        },
+        {
+          "id": "sci_149",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Who is known as the Father of Genetics?",
+          "answer": "Gregor Johann Mendel",
+          "solution": "He formulated laws of inheritance using Pisum sativum (garden pea)."
+        },
+        {
+          "id": "sci_150",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The genotypic ratio in F2 generation of a Mendelian monohybrid cross (Tt x Tt) is:",
+          "options": [
+            "3 : 1",
+            "1 : 2 : 1",
+            "9 : 3 : 3 : 1",
+            "2 : 1"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "1 : 2 : 1",
+          "solution": "1 TT : 2 Tt : 1 tt."
+        },
+        {
+          "id": "sci_151",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why did Mendel choose garden pea plants (Pisum sativum) for his experiments?",
+          "answer": "1. Clear Contrasting Traits & Short Life Cycle: Pea plants possess easily observable contrasting characters (tall/dwarf, round/wrinkled seeds) and complete their life cycle in one short season.\n2. Easy Self & Cross-Pollination: They naturally self-pollinate to produce pure lines yet can be artificially cross-pollinated easily.",
+          "solution": "Two crisp reasons earn full 2 marks."
+        },
+        {
+          "id": "sci_152",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain how genes control characteristics (traits) in organisms using tallness in pea plants as an example.",
+          "answer": "1. Genes Code for Proteins/Enzymes: A section of cellular DNA providing information for one protein is called a gene.\n2. Hormone Production Example: Plant height depends on the amount of a particular plant growth hormone (gibberellin-like enzyme activity).\n3. Dominant vs Recessive Gene Action: An efficient functional gene (T) produces sufficient enzyme and hormone, making the plant tall; a less efficient mutated copy (t) produces less hormone, resulting in a dwarf plant if both copies are recessive (tt).",
+          "solution": "Directly connects DNA -> Protein -> Enzyme -> Trait."
+        },
+        {
+          "id": "sci_153",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Illustrate a Mendelian monohybrid cross between pure Tall (TT) and pure Dwarf (tt) pea plants up to F2 generation with phenotypic and genotypic ratios.",
+          "answer": "1. Parents (P): Pure Tall (TT) × Pure Dwarf (tt)\n   Gametes: T (from TT) and t (from tt)\n2. F₁ Generation: Cross gives 100% Tt plants. Phenotypically all F₁ plants are Tall because T is dominant over t.\n3. Self-Pollination of F₁ (Tt × Tt):\n   Gametes produced: T and t by each parent.\n   Punnett Square Combinations: TT, Tt, Tt, tt.\n4. F₂ Generation Ratios:\n   • Phenotypic Ratio: 3 Tall : 1 Dwarf (75% Tall, 25% Dwarf)\n   • Genotypic Ratio: 1 TT : 2 Tt : 1 tt\n   Conclusion: Proves Law of Dominance and Law of Segregation (recessive trait reappears unblended in F₂).",
+          "solution": "Include Punnett square layout cleanly in board exams."
+        },
+        {
+          "id": "sci_195",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If a tall pea plant (Tt) is crossed with a dwarf pea plant (tt), what percentage of offspring will be dwarf?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "50%",
+          "solution": "Tt x tt yields Tt, Tt, tt, tt => 50% Tall and 50% Dwarf."
+        },
+        {
+          "id": "sci_196",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "In snails, individuals can change sex during their lifetime, showing that sex is not always genetically determined.",
+          "answer": "True",
+          "solution": "In some reptiles incubation temperature determines sex; in snails sex can change."
         }
       ]
     },
@@ -594,7 +1235,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "No matter how far you stand from a mirror, your image appears erect. The mirror is likely to be:",
-          "options": ["Only plane", "Only concave", "Only convex", "Either plane or convex"],
+          "options": [
+            "Only plane",
+            "Only concave",
+            "Only convex",
+            "Either plane or convex"
+          ],
           "correctOptionIndex": 3,
           "answer": "Either plane or convex",
           "solution": "Both plane mirrors and convex mirrors always form virtual, erect images for all positions of a real object."
@@ -604,7 +1250,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The SI unit of power of a lens is:",
-          "options": ["Watt", "Dioptre", "Metre", "Joule"],
+          "options": [
+            "Watt",
+            "Dioptre",
+            "Metre",
+            "Joule"
+          ],
           "correctOptionIndex": 1,
           "answer": "Dioptre",
           "solution": "Power P = 1/f (with f in metres), measured in dioptre (D)."
@@ -630,7 +1281,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Find the power of a concave lens of focal length 2 m.",
-          "answer": "-0.5 D",
+          "answer": "Given: Concave (diverging) lens with focal length f = -2 m (negative by sign convention).\nFormula: Power P = 1 / f (in metres)\nCalculation:\nP = 1 / (-2) = -0.5 D (Dioptre).\nFinal Answer: Power of the concave lens is -0.5 D.",
           "solution": "Focal length of concave lens f = -2 m. Power P = 1/f = 1/(-2) = -0.5 D."
         },
         {
@@ -638,7 +1289,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why do we prefer a convex mirror as a rear-view mirror in vehicles?",
-          "answer": "It always forms an erect, diminished image and has a wider field of view because it is curved outwards.",
+          "answer": "Convex mirrors are preferred as rear-view mirrors in vehicles for three key reasons:\n1. Always Forms Erect Image: Regardless of the distance of the approaching vehicle, a convex mirror always forms an upright (virtual and erect) image.\n2. Diminished Image Size: It forms smaller images so multiple vehicles behind can be seen clearly.\n3. Wider Field of View: Because its reflecting surface curves outwards, it provides a much wider field of view than a plane mirror, reducing blind spots.",
           "solution": "This enables the driver to view much larger traffic area behind the vehicle."
         },
         {
@@ -646,7 +1297,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "State Snell's law of refraction. What is meant by refractive index 1.5 of glass?",
-          "answer": "sin i / sin r = constant (refractive index). Refractive index 1.5 means speed of light in vacuum is 1.5 times its speed in glass.",
+          "answer": "1. Snell's Law of Refraction: For a given pair of media and a given colour of light, the ratio of the sine of angle of incidence (i) to the sine of angle of refraction (r) is a constant:\n   sin i / sin r = constant = n₂₁ (refractive index).\n2. Meaning of Refractive Index n = 1.5 of Glass:\n   It means the ratio of the speed of light in vacuum (c) to the speed of light in glass (v) is 1.5.\n3. Calculation: n = c / v => v_glass = (3 × 10⁸ m/s) / 1.5 = 2 × 10⁸ m/s.",
           "solution": "n = c/v = (3 x 10^8 m/s) / v_glass = 1.5 => v_glass = 2 x 10^8 m/s."
         },
         {
@@ -654,7 +1305,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Write the mirror formula and lens formula with the meaning of each symbol.",
-          "answer": "Mirror formula: 1/v + 1/u = 1/f; Lens formula: 1/v - 1/u = 1/f.",
+          "answer": "1. Mirror Formula: 1/v + 1/u = 1/f\n2. Lens Formula: 1/v - 1/u = 1/f\n3. Meaning of Symbols (according to New Cartesian Sign Convention):\n   • u = Object distance (from pole of mirror or optical centre of lens)\n   • v = Image distance (from pole or optical centre)\n   • f = Focal length (positive for concave/convex per sign convention: concave mirror f < 0, convex lens f > 0).",
           "solution": "Here u = object distance, v = image distance, f = focal length."
         },
         {
@@ -662,8 +1313,87 @@
           "type": "LONG",
           "marks": 4,
           "question": "An object 4 cm in size is placed at 25 cm in front of a concave mirror of focal length 15 cm. At what distance from the mirror should a screen be placed to obtain a sharp image? Find the nature and size of the image.",
-          "answer": "v = -37.5 cm (37.5 cm in front of mirror), real, inverted, height = -6 cm.",
+          "answer": "Given (by New Cartesian Sign Convention for Concave Mirror):\n• Object size h = +4 cm\n• Object distance u = -25 cm\n• Focal length f = -15 cm\nStep 1 (Find Image Distance v using Mirror Formula):\n1/v + 1/u = 1/f => 1/v = 1/f - 1/u\n1/v = 1/(-15) - 1/(-25) = -1/15 + 1/25 = (-5 + 3)/75 = -2/75\n=> v = -37.5 cm.\nThe screen must be placed 37.5 cm in front of the concave mirror.\nStep 2 (Find Nature and Size of Image):\nMagnification m = -v/u = -(-37.5)/(-25) = -1.5\nAlso m = h'/h => h' = m × h = -1.5 × 4 = -6 cm.\nFinal Answer: Image distance = 37.5 cm in front of mirror; Nature = Real and inverted; Size = 6 cm (enlarged).",
           "solution": "u = -25 cm, f = -15 cm, h = +4 cm. Mirror formula: 1/v = 1/f - 1/u = -1/15 - (-1/25) = -1/15 + 1/25 = (-5 + 3)/75 = -2/75 => v = -37.5 cm. Magnification m = -v/u = -(-37.5)/(-25) = -1.5. Image height h' = m x h = -1.5 x 4 = -6 cm (real and inverted)."
+        },
+        {
+          "id": "sci_154",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the SI unit of power of a lens?",
+          "answer": "Dioptre (D)",
+          "solution": "1 Dioptre = 1 m^-1."
+        },
+        {
+          "id": "sci_155",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "To obtain a real, inverted image of the exact same size using a concave mirror, the object must be placed at:",
+          "options": [
+            "Focus (F)",
+            "Centre of curvature (C)",
+            "Between F and P",
+            "Infinity"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Centre of curvature (C)",
+          "solution": "When object is at C, real inverted image of same size forms at C."
+        },
+        {
+          "id": "sci_156",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The relationship between focal length f and radius of curvature R of a spherical mirror of small aperture is R = _____.",
+          "answer": "2f",
+          "solution": "f = R/2 => R = 2f."
+        },
+        {
+          "id": "sci_157",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "State the two laws of reflection of light.",
+          "answer": "1. First Law: The angle of incidence (∠i) is always equal to the angle of reflection (∠r).\n2. Second Law: The incident ray, the normal to the mirror at the point of incidence, and the reflected ray all lie in the same plane.",
+          "solution": "Valid for all reflecting surfaces including spherical mirrors."
+        },
+        {
+          "id": "sci_158",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Write two practical uses each of concave and convex mirrors.",
+          "answer": "1. Uses of Concave Mirror: (a) In torches, searchlights, and vehicle headlights to get powerful parallel beams; (b) By dentists to see enlarged images of patients' teeth (and as shaving mirrors).\n2. Uses of Convex Mirror: (a) As rear-view mirrors in vehicles; (b) As security mirrors at blind turns and shops due to wide field of view.",
+          "solution": "Solar furnaces also use large concave mirrors."
+        },
+        {
+          "id": "sci_159",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A concave lens has focal length of 15 cm. At what distance should the object from the lens be placed so that it forms an image at 10 cm from the lens? Also find the magnification produced.",
+          "answer": "Given (by Sign Convention for Concave Lens):\n• Focal length f = -15 cm\n• Image distance v = -10 cm (concave lens always forms virtual image on object side)\nStep 1 (Apply Lens Formula):\n1/f = 1/v - 1/u => 1/u = 1/v - 1/f\n1/u = 1/(-10) - 1/(-15) = -1/10 + 1/15 = (-3 + 2)/30 = -1/30\n=> u = -30 cm.\nStep 2 (Find Magnification m):\nm = v / u = (-10) / (-30) = +1/3 = +0.33 (virtual, erect, diminished).\nFinal Answer: Object distance = 30 cm in front of lens; Magnification = +1/3 (+0.33).",
+          "solution": "Positive magnification confirms virtual and erect image."
+        },
+        {
+          "id": "sci_160",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain the ray diagram and image formation (position, nature, size) for a convex lens when the object is placed: (a) Between F1 and 2F1, (b) Between O and F1.",
+          "answer": "Case (a): Object Placed Between F₁ and 2F₁ (Diagram Labels: Principal axis, optical centre O, foci F₁, F₂, centres 2F₁, 2F₂):\n• Rays Drawn: One ray parallel to principal axis refracts through F₂; second ray passes undeviated through O.\n• Image Position: Beyond 2F₂ on the other side.\n• Nature & Size: Real, inverted, and magnified (enlarged).\n\nCase (b): Object Placed Between Optical Centre O and F₁ (Simple Magnifier Case):\n• Rays Drawn: Parallel ray refracts through F₂; ray through O goes straight. Both diverge on right side and meet when extended backwards.\n• Image Position: On the same side of the lens as the object.\n• Nature & Size: Virtual, erect, and highly enlarged.",
+          "solution": "Case (b) is used in magnifying glasses / watchmakers' lenses."
+        },
+        {
+          "id": "sci_161",
+          "type": "LONG",
+          "marks": 5,
+          "question": "A 2.0 cm tall object is placed perpendicular to the principal axis of a convex lens of focal length 10 cm. The distance of the object from the lens is 15 cm. Find the nature, position, size of the image and also its magnification.",
+          "answer": "Given (by New Cartesian Sign Convention for Convex Lens):\n• Height of object h = +2.0 cm\n• Focal length f = +10 cm\n• Object distance u = -15 cm\n\nStep 1 (Find Image Position v using Lens Formula):\n1/v - 1/u = 1/f => 1/v = 1/f + 1/u\n1/v = 1/10 + 1/(-15) = (3 - 2)/30 = +1/30\n=> v = +30 cm.\nSince v is positive, the image forms 30 cm on the other side of the lens.\n\nStep 2 (Find Magnification m):\nm = v / u = (+30) / (-15) = -2.\n\nStep 3 (Find Image Size h' and Nature):\nm = h' / h => h' = m × h = (-2) × 2.0 = -4.0 cm.\nNegative sign of m and h' indicates the image is real and inverted.\n\nFinal Answer: Position = 30 cm behind lens; Nature = Real and inverted; Size = 4.0 cm (enlarged); Magnification = -2.",
+          "solution": "NCERT Chapter 9 Solved Numerical Example."
+        },
+        {
+          "id": "sci_197",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Two thin lenses of power +3.5 D and -2.5 D are placed in contact. Find the power and focal length of the lens combination.",
+          "answer": "Given: P₁ = +3.5 D, P₂ = -2.5 D.\n1. Net Power of Combination: P = P₁ + P₂ = +3.5 + (-2.5) = +1.0 D.\n2. Focal Length: f = 1 / P = 1 / (+1.0) = +1.0 m = +100 cm (behaves as a convex lens).\nFinal Answer: Power = +1.0 D; Focal length = +1 m.",
+          "solution": "Powers of lenses in contact simply add algebraically."
         }
       ]
     },
@@ -677,7 +1407,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The least distance of distinct vision for a young adult with normal vision is about:",
-          "options": ["25 m", "2.5 cm", "25 cm", "2.5 m"],
+          "options": [
+            "25 m",
+            "2.5 cm",
+            "25 cm",
+            "2.5 m"
+          ],
           "correctOptionIndex": 2,
           "answer": "25 cm",
           "solution": "The near point of a normal human eye is 25 cm; far point is infinity."
@@ -687,7 +1422,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The twinkling of stars is due to:",
-          "options": ["Dispersion of light", "Scattering of light", "Atmospheric refraction of starlight", "Total internal reflection"],
+          "options": [
+            "Dispersion of light",
+            "Scattering of light",
+            "Atmospheric refraction of starlight",
+            "Total internal reflection"
+          ],
           "correctOptionIndex": 2,
           "answer": "Atmospheric refraction of starlight",
           "solution": "Continuous variation in atmospheric refractive index causes fluctuating apparent position and brightness of point-sized stars."
@@ -713,7 +1453,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What is power of accommodation of the eye?",
-          "answer": "The ability of the eye lens to adjust its focal length with the help of ciliary muscles to see both nearby and distant objects clearly.",
+          "answer": "1. Definition: The ability of the human eye lens to adjust its focal length with the help of ciliary muscles so that both distant and nearby objects are sharply focused on the retina is called power of accommodation.\n2. Mechanism: For distant objects, ciliary muscles relax (lens becomes thin, focal length increases); for nearby objects (up to least distance of distinct vision 25 cm), ciliary muscles contract (lens becomes thicker, focal length decreases).",
           "solution": "Ciliary muscles relax for distant objects and contract for nearby objects."
         },
         {
@@ -721,7 +1461,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why does the clear sky appear blue?",
-          "answer": "Fine molecules in air scatter shorter-wavelength blue light much more strongly than longer-wavelength red light (Rayleigh scattering).",
+          "answer": "1. Small Size of Atmospheric Particles: Molecules of air and fine atmospheric particles have sizes smaller than the wavelength of visible light.\n2. Stronger Scattering of Shorter Wavelengths (Rayleigh Scattering): Short-wavelength blue light (approx. 400–450 nm) is scattered much more effectively by these air molecules than longer-wavelength red light (approx. 700 nm).\n3. Reason Sky Looks Blue: When sunlight passes through the atmosphere, this scattered blue light spreads in all directions and enters our eyes, making a clear sky appear blue.",
           "solution": "This scattered blue light enters our eyes, making the sky appear blue."
         },
         {
@@ -729,8 +1469,86 @@
           "type": "LONG",
           "marks": 4,
           "question": "Explain myopia and hypermetropia with their causes and corrective lenses.",
-          "answer": "Myopia (near-sightedness) is corrected by concave lens; Hypermetropia (far-sightedness) is corrected by convex lens.",
+          "answer": "1. Myopia (Near-Sightedness):\n   • Defect: A person can see nearby objects clearly but cannot see distant objects distinctly; image forms in front of the retina.\n   • Causes: (a) Excessive curvature of the eye lens, (b) Elongation of the eyeball.\n   • Correction: Using a concave (diverging) lens of suitable negative power.\n\n2. Hypermetropia (Far-Sightedness):\n   • Defect: A person can see distant objects clearly but cannot see nearby objects distinctly; image forms behind the retina.\n   • Causes: (a) Focal length of the eye lens is too long, (b) Eyeball has become too small.\n   • Correction: Using a convex (converging) lens of suitable positive power.",
           "solution": "Myopia: distant objects blurred; image forms in front of retina due to excessive curvature of eye lens or elongation of eyeball; corrected by concave lens. Hypermetropia: nearby objects blurred; image forms behind retina due to too long focal length or too small eyeball; corrected by convex lens."
+        },
+        {
+          "id": "sci_162",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the least distance of distinct vision (near point) for a young human adult with normal vision?",
+          "answer": "25 cm",
+          "solution": "Far point for normal eye is infinity."
+        },
+        {
+          "id": "sci_163",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The human eye forms the image of an object at its:",
+          "options": [
+            "Cornea",
+            "Iris",
+            "Pupil",
+            "Retina"
+          ],
+          "correctOptionIndex": 3,
+          "answer": "Retina",
+          "solution": "Retina has light-sensitive rods and cones that transmit signals via optic nerve."
+        },
+        {
+          "id": "sci_164",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "A rainbow is always formed in a direction opposite to that of the Sun.",
+          "answer": "True",
+          "solution": "Water droplets refract, disperse, internally reflect, and refract sunlight back toward the observer."
+        },
+        {
+          "id": "sci_165",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why do danger signal lights appear red in colour?",
+          "answer": "1. Longest Visible Wavelength: Among visible colours, red light has the longest wavelength (~700 nm).\n2. Least Scattering: Consequently, red light is scattered the least by fog or smoke particles and remains clearly visible from long distances.",
+          "solution": "Rayleigh scattering is inversely proportional to fourth power of wavelength."
+        },
+        {
+          "id": "sci_166",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why do stars twinkle while planets do not twinkle?",
+          "answer": "1. Point Source & Atmospheric Refraction: Stars are very far away and act as point-sized sources of light. Continuous fluctuations in atmospheric refractive index bend starlight slightly, changing apparent star position and brightness rapidly — causing twinkling.\n2. Extended Source for Planets: Planets are much closer to Earth and act as extended collections of many point-sized light sources.\n3. Averaging Effect: Variations from individual point sources cancel out to an average zero net fluctuation, so planets shine steadily without twinkling.",
+          "solution": "Key atmospheric refraction distinction."
+        },
+        {
+          "id": "sci_167",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What is Tyndall effect? Give two real-life examples of Tyndall effect.",
+          "answer": "1. Definition: The phenomenon of scattering of a beam of visible light by colloidal particles present in its path, making the path of light visible, is called the Tyndall effect.\n2. Two Examples:\n   (a) Visible beam of sunlight entering a smoke-filled dark room through a small hole.\n   (b) Sunlight passing through the canopy of a dense misty forest where tiny water droplets scatter light.",
+          "solution": "Explains both blue sky and misty sunlight beams."
+        },
+        {
+          "id": "sci_168",
+          "type": "LONG",
+          "marks": 4,
+          "question": "What is dispersion of white light? Explain Newton's prism recombination experiment with a diagram description.",
+          "answer": "1. Dispersion of White Light: The splitting of white light into its seven constituent colours (VIBGYOR: Violet, Indigo, Blue, Green, Yellow, Orange, Red) when passed through a glass prism is called dispersion.\n   • Reason: Different colours travel at different speeds in glass; Violet bends the most and Red bends the least.\n2. Spectrum: The band of seven coloured components obtained on a screen is called a spectrum.\n3. Newton's Recombination Experiment (Diagram Guide):\n   • Place prism P₁ upright and an identical second prism P₂ inverted next to P₁.\n   • P₁ disperses white light into seven colours, while inverted P₂ recombines all seven rays back into a single emergent beam of white light.\n   • Conclusion: Sunlight (white light) itself is composed of seven distinct colours.",
+          "solution": "Always list VIBGYOR in correct order of increasing/decreasing deviation."
+        },
+        {
+          "id": "sci_198",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "A person cannot see objects distinctly beyond 2 m. The power of lens required to correct this defect is:",
+          "options": [
+            "+0.5 D",
+            "-0.5 D",
+            "+0.2 D",
+            "-0.2 D"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "-0.5 D",
+          "solution": "Myopic far point = 2 m => Concave lens f = -2 m => P = 1/(-2) = -0.5 D."
         }
       ]
     },
@@ -744,7 +1562,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be:",
-          "options": ["100 W", "75 W", "50 W", "25 W"],
+          "options": [
+            "100 W",
+            "75 W",
+            "50 W",
+            "25 W"
+          ],
           "correctOptionIndex": 3,
           "answer": "25 W",
           "solution": "R = V^2/P = 220^2/100 = 484 ohm. At V' = 110 V, P' = V'^2/R = 110^2/484 = 12100/484 = 25 W."
@@ -754,7 +1577,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The SI unit of electric potential difference is:",
-          "options": ["Ampere", "Ohm", "Volt", "Coulomb"],
+          "options": [
+            "Ampere",
+            "Ohm",
+            "Volt",
+            "Coulomb"
+          ],
           "correctOptionIndex": 2,
           "answer": "Volt",
           "solution": "Potential difference V = W/Q is measured in Volt (Joule per Coulomb)."
@@ -780,7 +1608,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "State Ohm's Law and write its mathematical expression.",
-          "answer": "At constant temperature, the electric current flowing through a metallic conductor is directly proportional to the potential difference across its ends: V = I R.",
+          "answer": "1. Statement of Ohm's Law: At a constant temperature, the electric current (I) flowing through a metallic conductor is directly proportional to the potential difference (V) applied across its ends.\n2. Mathematical Expression:\n   V ∝ I => V = I × R (where R is the constant electrical resistance of the conductor, SI unit: ohm Ω).",
           "solution": "Here R is the constant resistance of the conductor."
         },
         {
@@ -788,7 +1616,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "List the factors on which the resistance of a cylindrical conductor depends.",
-          "answer": "Resistance depends on (1) length l (R proportional to l), (2) area of cross-section A (R inversely proportional to A), (3) nature of material, and (4) temperature.",
+          "answer": "The resistance R of a uniform cylindrical metallic conductor depends on:\n1. Length (l): Directly proportional to its length (R ∝ l).\n2. Cross-sectional Area (A): Inversely proportional to its area of cross-section (R ∝ 1/A).\n3. Nature of Material: Depends on resistivity (ρ) of the material: R = ρ(l / A).\n4. Temperature: For metallic conductors, resistance increases with rise in temperature.",
           "solution": "R = rho * (l / A), where rho is resistivity."
         },
         {
@@ -796,7 +1624,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why are coils of electric toasters and electric irons made of an alloy rather than a pure metal?",
-          "answer": "Alloys have higher resistivity than pure metals and do not oxidise (burn) easily at high temperatures.",
+          "answer": "1. High Resistivity: Alloys (such as Nichrome) have much higher electrical resistivity than pure metals, producing large amounts of heat (H = I²Rt) even for compact coil lengths.\n2. Resistance to Oxidation: Alloys do not oxidise (burn) readily even at very high glowing temperatures.\n3. High Melting Point: Heating alloys maintain mechanical strength and do not melt easily during continuous operation.",
           "solution": "Nichrome is commonly used for heating elements."
         },
         {
@@ -804,7 +1632,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Three resistors of 2 ohm, 3 ohm, and 6 ohm are connected in parallel. Find their equivalent resistance.",
-          "answer": "1 ohm",
+          "answer": "Given Resistors in Parallel: R₁ = 2 Ω, R₂ = 3 Ω, R₃ = 6 Ω.\nFormula for Parallel Combination:\n1/Rp = 1/R₁ + 1/R₂ + 1/R₃\nSubstitution:\n1/Rp = 1/2 + 1/3 + 1/6 = (3 + 2 + 1) / 6 = 6 / 6 = 1 Ω⁻¹\n=> Rp = 1 Ω.\nFinal Answer: Equivalent resistance of the parallel combination is 1 ohm.",
           "solution": "1/Rp = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 6/6 = 1 => Rp = 1 ohm."
         },
         {
@@ -812,8 +1640,79 @@
           "type": "LONG",
           "marks": 4,
           "question": "State Joule's Law of Heating. Calculate the heat generated in a 20 ohm resistor carrying 5 A current for 30 seconds.",
-          "answer": "H = I^2 R t; Heat generated = 15,000 J (15 kJ).",
+          "answer": "1. Joule's Law of Heating:\n   Heat H produced in a resistor is directly proportional to:\n   (a) Square of current for a given resistance (H ∝ I²),\n   (b) Resistance of the conductor for a given current (H ∝ R), and\n   (c) Time for which current flows (H ∝ t).\n   Formula: H = I²Rt.\n\n2. Numerical Calculation:\n   Given: R = 20 Ω, I = 5 A, t = 30 s.\n   H = (5)² × 20 × 30 = 25 × 600 = 15,000 J = 15 kJ.\n   Final Answer: Heat generated = 15,000 J (or 15 kJ).",
           "solution": "Joule's Law: Heat produced is directly proportional to square of current, resistance, and time (H = I^2 R t). Calculation: H = (5)^2 x 20 x 30 = 25 x 600 = 15,000 J."
+        },
+        {
+          "id": "sci_169",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the commercial unit of electrical energy equal to 3.6 x 10^6 J?",
+          "answer": "Kilowatt-hour (kWh)",
+          "solution": "1 kWh = 1000 W x 3600 s = 3.6 x 10^6 J."
+        },
+        {
+          "id": "sci_170",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If a wire of resistance R is stretched to double its length (volume constant), its new resistance becomes:",
+          "options": [
+            "2R",
+            "4R",
+            "R/2",
+            "R/4"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "4R",
+          "solution": "When length doubles (2l), area halves (A/2); R' = rho*(2l)/(A/2) = 4R."
+        },
+        {
+          "id": "sci_171",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In a circuit, an ammeter is always connected in _____ while a voltmeter is connected in _____.",
+          "answer": "series, parallel",
+          "solution": "Ammeter has very low resistance (series); voltmeter has very high resistance (parallel)."
+        },
+        {
+          "id": "sci_172",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why are domestic electric appliances connected in parallel instead of series?",
+          "answer": "1. Independent Operation: In parallel, each appliance gets its own switch and independent path; switching off one does not stop others.\n2. Full Supply Voltage & Equal Power: Every appliance receives the full standard 220 V potential difference across its ends and draws current according to its own resistance, reducing total equivalent resistance.",
+          "solution": "In series, voltage divides and a single broken bulb turns off the entire house."
+        },
+        {
+          "id": "sci_173",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "An electric iron of resistance 20 ohm takes a current of 5 A. Calculate the heat developed in 30 s and the power consumed.",
+          "answer": "Given: Resistance R = 20 Ω, Current I = 5 A, Time t = 30 s.\n1. Electric Power Consumed:\n   P = I²R = (5)² × 20 = 25 × 20 = 500 W (0.5 kW).\n2. Heat Developed (Joule's Law):\n   H = I²Rt = 500 × 30 = 15,000 J = 15 kJ.\nFinal Answer: Power = 500 W and Heat developed = 15,000 J.",
+          "solution": "Notice H = P * t as well."
+        },
+        {
+          "id": "sci_174",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Derive the expression for equivalent resistance of three resistors R1, R2 and R3 connected in (a) series and (b) parallel.",
+          "answer": "(a) Series Combination (Same Current I):\n• Total potential difference V = V₁ + V₂ + V₃\n• By Ohm's Law: V₁ = IR₁, V₂ = IR₂, V₃ = IR₃, and V = IRs\n• Substituting: IRs = IR₁ + IR₂ + IR₃ => Rs = R₁ + R₂ + R₃.\n\n(b) Parallel Combination (Same Potential Difference V):\n• Total current I = I₁ + I₂ + I₃\n• By Ohm's Law: I₁ = V/R₁, I₂ = V/R₂, I₃ = V/R₃, and I = V/Rp\n• Substituting: V/Rp = V/R₁ + V/R₂ + V/R₃ => 1/Rp = 1/R₁ + 1/R₂ + 1/R₃.",
+          "solution": "Key NCERT Chapter 11 derivation."
+        },
+        {
+          "id": "sci_175",
+          "type": "LONG",
+          "marks": 5,
+          "question": "An electric refrigerator rated 400 W operates 8 hours/day. What is the cost of the energy to operate it for 30 days at Rs 3.00 per kWh? Also express total energy in Joules.",
+          "answer": "Given:\n• Power rating of refrigerator (P) = 400 W = 400/1000 kW = 0.4 kW\n• Daily usage hours = 8 hours/day\n• Number of days = 30 days; Rate = Rs 3.00 per kWh\n\nStep 1 (Calculate Total Hours):\nTotal time = 8 hours/day × 30 days = 240 hours.\n\nStep 2 (Calculate Total Energy in kWh):\nEnergy E = P × t = 0.4 kW × 240 h = 96 kWh (96 commercial units).\n\nStep 3 (Calculate Total Cost):\nTotal Cost = 96 × Rs 3.00 = Rs 288.00.\n\nStep 4 (Convert Energy into Joules):\n1 kWh = 3.6 × 10⁶ J => E = 96 × 3.6 × 10⁶ = 3.456 × 10⁸ J.\n\nFinal Answer: Cost = Rs 288; Energy consumed = 96 kWh (3.456 × 10⁸ J).",
+          "solution": "Always convert Watts to kilowatts before multiplying by hours."
+        },
+        {
+          "id": "sci_199",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Define 1 Volt potential difference and 1 Ampere electric current.",
+          "answer": "1. 1 Volt: The potential difference between two points in a current-carrying conductor is 1 Volt when 1 Joule of work is done to move a charge of 1 Coulomb from one point to the other (1 V = 1 J/C).\n2. 1 Ampere: Electric current is 1 Ampere when 1 Coulomb of electric charge flows through any cross-section of a conductor in 1 second (1 A = 1 C/s).",
+          "solution": "Always write mathematical unit equations V = W/Q and I = Q/t."
         }
       ]
     },
@@ -827,7 +1726,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The magnetic field inside a long straight solenoid carrying current:",
-          "options": ["Is zero", "Decreases as we move towards its end", "Increases as we move towards its end", "Is the same at all points"],
+          "options": [
+            "Is zero",
+            "Decreases as we move towards its end",
+            "Increases as we move towards its end",
+            "Is the same at all points"
+          ],
           "correctOptionIndex": 3,
           "answer": "Is the same at all points",
           "solution": "Field lines inside a long straight current-carrying solenoid are parallel straight lines, indicating a uniform magnetic field."
@@ -837,7 +1741,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "In India, the frequency of alternating current (AC) supply is:",
-          "options": ["60 Hz", "50 Hz", "100 Hz", "220 Hz"],
+          "options": [
+            "60 Hz",
+            "50 Hz",
+            "100 Hz",
+            "220 Hz"
+          ],
           "correctOptionIndex": 1,
           "answer": "50 Hz",
           "solution": "Domestic AC in India has voltage 220 V and frequency 50 Hz (changes direction 100 times per second)."
@@ -863,7 +1772,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "State the Right-Hand Thumb Rule.",
-          "answer": "If a current-carrying straight conductor is held in the right hand with the thumb pointing in the direction of current, the curled fingers give the direction of magnetic field lines.",
+          "answer": "1. Right-Hand Thumb Rule: Imagine holding a current-carrying straight conductor in your right hand such that the thumb points towards the direction of electric current.\n2. Field Direction: Then your fingers will wrap around the conductor in the direction of the magnetic field lines (concentric circles around the wire).",
           "solution": "Also known as Maxwell's corkscrew rule."
         },
         {
@@ -871,7 +1780,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "State Fleming's Left-Hand Rule.",
-          "answer": "Stretch thumb, forefinger, and middle finger of left hand mutually perpendicular. Forefinger = Magnetic field, Middle finger = Current, Thumb = Force/Motion on conductor.",
+          "answer": "1. Statement: Stretch the thumb, forefinger, and middle finger of your left hand so that they are mutually perpendicular to one another.\n2. Finger Representation:\n   • Forefinger points in the direction of the Magnetic Field (B).\n   • Middle finger points in the direction of Current (I).\n   • Thumb gives the direction of Motion or Force (F) acting on the conductor.\n3. Application: Used to determine force direction on a current-carrying conductor in electric motors.",
           "solution": "Used to find direction of force acting on a current-carrying conductor in a magnetic field."
         },
         {
@@ -879,8 +1788,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "What is the function of an earth wire and an electric fuse in domestic circuits? Explain short-circuiting and overloading.",
-          "answer": "Earth wire prevents electric shock from metallic appliances; fuse melts to break circuit during excess current.",
+          "answer": "1. Earth Wire (Green Insulation): Connected to a metal plate deep in the earth and to the metallic body of appliances (iron, toaster, fridge). It provides a low-resistance conducting path so any leakage current flows harmlessly to the earth, preventing severe electric shock.\n2. Electric Fuse: A safety wire of low melting point connected in series in the live wire. If excessive current flows, Joule heating melts the fuse wire and breaks the circuit.\n3. Short-Circuiting: Occurs when live wire and neutral wire come into direct contact (damaged insulation/fault), causing resistance to drop nearly to zero and current to rise abruptly.\n4. Overloading: Occurs when too many high-power appliances are connected to a single socket or beyond the circuit's safe current rating, causing overheating and fire hazards.",
           "solution": "Earth wire provides a low-resistance path to the ground if live wire touches the metallic casing. Fuse works on Joule heating and melts when current exceeds safe limit. Short-circuiting occurs when live and neutral wires touch directly; overloading happens when too many high-power appliances draw current beyond circuit rating."
+        },
+        {
+          "id": "sci_176",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the frequency of alternating current (AC) supplied in Indian homes?",
+          "answer": "50 Hz",
+          "solution": "AC changes direction 100 times per second (50 complete cycles per second)."
+        },
+        {
+          "id": "sci_177",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Inside a current-carrying long straight solenoid, the magnetic field:",
+          "options": [
+            "is zero",
+            "decreases towards its ends",
+            "increases towards its ends",
+            "is uniform at all points"
+          ],
+          "correctOptionIndex": 3,
+          "answer": "is uniform at all points",
+          "solution": "Parallel equidistant field lines inside a solenoid indicate a uniform magnetic field."
+        },
+        {
+          "id": "sci_178",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Two magnetic field lines never intersect each other.",
+          "answer": "True",
+          "solution": "If they intersected, a compass needle at that point would point in two directions simultaneously, which is impossible."
+        },
+        {
+          "id": "sci_179",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "List two properties of magnetic field lines.",
+          "answer": "1. Closed Continuous Curves: Outside a magnet, field lines emerge from the North pole and merge at the South pole; inside, they travel from South to North, forming closed loops.\n2. Non-Intersecting & Strength Indicator: No two field lines ever cross each other, and closer crowding of lines indicates a stronger magnetic field.",
+          "solution": "Also tangent at any point gives field direction."
+        },
+        {
+          "id": "sci_180",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What is a solenoid? Compare the magnetic field pattern of a current-carrying solenoid with that of a bar magnet.",
+          "answer": "1. Solenoid: A coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder is called a solenoid.\n2. Magnetic Field Pattern Similarity: One end acts as a magnetic North pole and the other as a South pole, producing curved external loops and straight uniform internal lines just like a bar magnet.\n3. Key Difference: The magnetic field strength and polarity of a solenoid can be controlled or reversed by varying current, whereas a permanent bar magnet has fixed strength and poles.",
+          "solution": "Inserting a soft iron core creates a strong electromagnet."
+        },
+        {
+          "id": "sci_181",
+          "type": "LONG",
+          "marks": 4,
+          "question": "What are the advantages of Alternating Current (AC) over Direct Current (DC)? State two safety precautions in domestic electric circuits.",
+          "answer": "Advantages of AC over DC:\n1. Long-Distance Transmission: AC can be easily stepped up or down using transformers and transmitted over long distances with minimal energy loss.\n2. Cheaper Generation & Conversion: AC generators are more economical and AC can be converted to DC easily using rectifiers.\n\nTwo Domestic Circuit Safety Precautions:\n1. Always connect an electric fuse or MCB of proper rating in the live wire to guard against overloading and short-circuiting.\n2. Ensure proper earthing of all metallic appliances (like electric press, refrigerator, heater) and avoid overloading a single socket.",
+          "solution": "Live wire is red, Neutral is black, Earth is green."
+        },
+        {
+          "id": "sci_200",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Explain domestic electric circuits in India with reference to: (a) Live, Neutral and Earth wires, (b) Parallel connection of appliances, (c) Electric Fuse and MCB.",
+          "answer": "Introduction: Domestic electricity in Indian homes is supplied at 220 V AC, 50 Hz through overhead poles or underground cables.\n\n(a) Three Main Wires & Colour Coding:\n• Live Wire (Red insulation): Carries current at high potential (220 V).\n• Neutral Wire (Black insulation): Maintained at zero potential (0 V), completing the return circuit.\n• Earth Wire (Green insulation): Connected to a copper plate buried deep in the earth; protects users from shock if live current leaks to the metallic body of appliances.\n\n(b) Separate Circuits & Parallel Connection:\n• Homes have two separate parallel circuits: 15 A (for high-power geysers, air coolers) and 5 A (for bulbs, fans).\n• Parallel connection ensures every appliance receives uniform 220 V and can operate independently.\n\n(c) Electric Fuse & MCB:\n• Connected in series in the live wire before the main meter/appliances. When overloading or short-circuiting sends excess current, the fuse melts (or MCB trips) automatically to prevent fire and appliance damage.\n\nConclusion: Proper wiring, parallel distribution, earthing, and fuses together ensure safe domestic electricity supply.",
+          "solution": "Standard 5-mark MP Board Physics board question."
         }
       ]
     },
@@ -894,7 +1866,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which of the following constitute a food chain?",
-          "options": ["Grass, wheat and mango", "Grass, goat and human", "Goat, cow and elephant", "Grass, fish and goat"],
+          "options": [
+            "Grass, wheat and mango",
+            "Grass, goat and human",
+            "Goat, cow and elephant",
+            "Grass, fish and goat"
+          ],
           "correctOptionIndex": 1,
           "answer": "Grass, goat and human",
           "solution": "Grass (producer) is eaten by goat (primary consumer), which is eaten by human (secondary consumer)."
@@ -920,7 +1897,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What is biological magnification?",
-          "answer": "The progressive increase in concentration of harmful non-biodegradable chemicals (like pesticides/DDT) at each successive trophic level of a food chain.",
+          "answer": "1. Definition: The progressive increase in concentration of harmful non-biodegradable toxic chemicals (such as DDT and heavy-metal pesticides) at each successive trophic level of a food chain is called biological magnification (biomagnification).\n2. Impact on Humans: Since human beings occupy the top level in any food chain, the maximum concentration of these chemicals accumulates in human bodies.",
           "solution": "Humans, occupying the top trophic level, accumulate the maximum concentration."
         },
         {
@@ -928,7 +1905,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Differentiate between biodegradable and non-biodegradable substances with two examples each.",
-          "answer": "Biodegradable substances are broken down by biological processes (e.g., vegetable peels, paper); non-biodegradable substances are not broken down by decomposers (e.g., plastic, DDT).",
+          "answer": "Differences Between Biodegradable and Non-Biodegradable Substances:\n1. Action of Decomposers: Biodegradable wastes are broken down into harmless simple substances by bacteria and fungi; non-biodegradable wastes cannot be broken down by biological enzymes.\n2. Persistence in Nature: Biodegradable substances decompose quickly without long-term buildup; non-biodegradable wastes persist in soil and water for centuries.\n3. Examples:\n   • Biodegradable: Vegetable/fruit peels, paper, cotton cloth, kitchen waste.\n   • Non-biodegradable: Plastics, glass bottles, DDT, synthetic polythene bags.",
           "solution": "Non-biodegradable wastes persist in the environment for a long time and cause pollution."
         },
         {
@@ -936,8 +1913,63 @@
           "type": "LONG",
           "marks": 4,
           "question": "What is ozone and how does it affect any ecosystem? Why is damage to the ozone layer a cause for concern?",
-          "answer": "Ozone (O3) is a molecule formed by three oxygen atoms; stratospheric ozone shields Earth from harmful ultraviolet (UV) radiation.",
+          "answer": "1. What is Ozone (O₃)?\n   Ozone is a molecule formed by three atoms of oxygen (O₂ + [O] —(UV)→ O₃). At ground level it is a deadly poison, but in the higher stratosphere it performs an essential protective role.\n2. Effect on Ecosystem:\n   The stratospheric ozone layer acts as a protective shield around Earth by absorbing harmful ultraviolet (UV) radiations from the Sun.\n3. Why Ozone Depletion is a Serious Concern:\n   Ozone depletion (mainly caused by CFCs — chlorofluorocarbons used in refrigerants/aerosols) allows harmful UV rays to reach Earth's surface, causing skin cancer, cataracts in eyes, immune suppression, and damage to phytoplankton and crops.",
           "solution": "At ground level ozone is a deadly poison, while in the upper atmosphere it absorbs UV rays from the Sun. Depletion of the ozone layer increases UV exposure, causing skin cancer, cataracts, and harm to crops and aquatic life."
+        },
+        {
+          "id": "sci_182",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What percentage of solar energy falling on leaves is captured by green plants in a terrestrial ecosystem?",
+          "answer": "1%",
+          "solution": "Green plants capture about 1% of incident sunlight and convert it into food energy."
+        },
+        {
+          "id": "sci_183",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which of the following groups contains only biodegradable items?",
+          "options": [
+            "Grass, flowers and leather",
+            "Grass, wood and plastic",
+            "Fruit-peels, cake and lime-juice",
+            "Cake, wood and glass"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Fruit-peels, cake and lime-juice",
+          "solution": "Plastic and glass are non-biodegradable."
+        },
+        {
+          "id": "sci_184",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The synthetic chemicals mainly responsible for the depletion of the ozone layer are _____.",
+          "answer": "Chlorofluorocarbons (CFCs)",
+          "solution": "UNEP Montreal Protocol (1987) froze CFC production."
+        },
+        {
+          "id": "sci_185",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "State the 10% Law of energy flow in a food chain with an example.",
+          "answer": "1. 10% Law: Only about 10% of the energy available at one trophic level is transferred to the next higher trophic level; the remaining 90% is lost as heat or used in life processes.\n2. Example: If Grass (Producers) has 10,000 J energy → Deer (Primary consumer) gets 1,000 J → Lion (Secondary consumer) gets 100 J.",
+          "solution": "Explains why food chains rarely exceed 3 or 4 trophic levels."
+        },
+        {
+          "id": "sci_186",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What is the role of decomposers in an ecosystem? Write three points.",
+          "answer": "1. Natural Scavengers: Decomposers (bacteria and fungi) break down complex dead remains of plants and animals as well as organic wastes.\n2. Nutrient Recycling: They release trapped minerals and nutrients back into the soil, air, and water so plants can reuse them.\n3. Environmental Balance: Without decomposers, dead matter would pile up everywhere and soil fertility would exhaust rapidly.",
+          "solution": "Essential link between biotic and abiotic components."
+        },
+        {
+          "id": "sci_187",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Give any three ways in which you can help reduce the problem of waste disposal.",
+          "answer": "1. Segregation of Waste: Separate biodegradable kitchen waste (for composting) from non-biodegradable recyclable waste (plastic, glass, metal) in distinct bins.\n2. Follow 5R Principle: Reduce single-use plastics, Reuse carry bags/jars, and Recycle paper and metals.\n3. Composting & E-Waste Safe Disposal: Convert organic waste into nutrient-rich manure and hand over batteries/e-waste to authorised collection centres.",
+          "solution": "Practical action points from NCERT Chapter 13."
         }
       ]
     }

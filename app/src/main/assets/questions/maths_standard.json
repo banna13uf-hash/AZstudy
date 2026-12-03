@@ -12,7 +12,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If the HCF of 65 and 117 is expressible in the form 65m - 117, then the value of m is:",
-          "options": ["4", "2", "1", "3"],
+          "options": [
+            "4",
+            "2",
+            "1",
+            "3"
+          ],
           "correctOptionIndex": 1,
           "answer": "2",
           "solution": "Prime factorisation: 65 = 5 x 13 and 117 = 3^2 x 13. So HCF(65, 117) = 13. Given 65m - 117 = 13 => 65m = 130 => m = 2."
@@ -22,7 +27,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The product of a non-zero rational number and an irrational number is always:",
-          "options": ["Always irrational", "Always rational", "Rational or irrational", "One"],
+          "options": [
+            "Always irrational",
+            "Always rational",
+            "Rational or irrational",
+            "One"
+          ],
           "correctOptionIndex": 0,
           "answer": "Always irrational",
           "solution": "Let r (non-zero rational) and x (irrational) give a rational product p. Then x = p/r, which is rational (contradiction). Thus the product is always irrational."
@@ -48,7 +58,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Find the LCM and HCF of 12, 15 and 21 by applying the prime factorisation method.",
-          "answer": "HCF = 3, LCM = 420",
+          "answer": "Given numbers: 12, 15 and 21.\nStep 1 (Prime Factorisation):\n• 12 = 2 × 2 × 3 = 2² × 3¹\n• 15 = 3¹ × 5¹\n• 21 = 3¹ × 7¹\nStep 2 (Find HCF):\nProduct of smallest power of each common prime factor = 3¹ = 3.\nStep 3 (Find LCM):\nProduct of greatest power of each prime factor = 2² × 3¹ × 5¹ × 7¹ = 4 × 3 × 5 × 7 = 420.\nFinal Answer: HCF = 3 and LCM = 420.",
           "solution": "12 = 2^2 x 3; 15 = 3 x 5; 21 = 3 x 7. Common prime factor with smallest power = 3^1 => HCF = 3. Product of greatest powers of each prime = 2^2 x 3 x 5 x 7 = 420 => LCM = 420."
         },
         {
@@ -56,7 +66,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Check whether 6^n can end with the digit 0 for any natural number n.",
-          "answer": "No, 6^n cannot end with the digit 0 for any natural number n.",
+          "answer": "To check: Whether 6^n can end with the digit 0 for any natural number n.\nStep 1 (Condition for ending in 0):\nIf any number ends with the digit 0, it must be divisible by 10. Since 10 = 2 × 5, its prime factorisation must contain both 2 and 5 as prime factors.\nStep 2 (Prime Factorisation of 6^n):\n6^n = (2 × 3)^n = 2^n × 3^n.\nStep 3 (Apply Fundamental Theorem of Arithmetic):\nThe only primes in the factorisation of 6^n are 2 and 3. By the uniqueness of the Fundamental Theorem of Arithmetic, 5 cannot occur as a prime factor of 6^n.\nFinal Answer: Therefore, 6^n cannot end with the digit 0 for any natural number n.",
           "solution": "If 6^n ends with the digit 0, it must be divisible by 10, so its prime factorisation must contain both 2 and 5. Now 6^n = (2 x 3)^n = 2^n x 3^n. By uniqueness of the Fundamental Theorem of Arithmetic, 5 is not a prime factor of 6^n. Hence 6^n never ends with 0."
         },
         {
@@ -64,8 +74,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Prove that 3 + 2sqrt(5) is irrational, given that sqrt(5) is irrational.",
-          "answer": "Proof by contradiction showing 3 + 2sqrt(5) is irrational.",
+          "answer": "Given: sqrt(5) is an irrational number.\nTo Prove: 3 + 2sqrt(5) is irrational.\nStep 1 (Assumption by Contradiction):\nSuppose, to the contrary, that 3 + 2sqrt(5) is rational.\nStep 2 (Express as a fraction a/b):\nThen there exist co-prime integers a and b (b ≠ 0) such that:\n3 + 2sqrt(5) = a / b\nStep 3 (Rearrange to isolate sqrt(5)):\n2sqrt(5) = (a / b) - 3 = (a - 3b) / b\n=> sqrt(5) = (a - 3b) / (2b)\nStep 4 (Logical Contradiction):\nSince a and b are integers and b ≠ 0, (a - 3b) / (2b) is a rational number. This implies that sqrt(5) is rational.\nHowever, this contradicts the given fact that sqrt(5) is irrational.\nFinal Answer: Our assumption is wrong. Hence, 3 + 2sqrt(5) is irrational.",
           "solution": "Assume 3 + 2sqrt(5) is rational. Then 3 + 2sqrt(5) = a/b where a, b are integers and b != 0. Rearranging: 2sqrt(5) = (a/b) - 3 = (a - 3b)/b => sqrt(5) = (a - 3b)/(2b). Since a and b are integers, (a - 3b)/(2b) is rational, implying sqrt(5) is rational. This contradicts the fact that sqrt(5) is irrational. Therefore, 3 + 2sqrt(5) is irrational."
+        },
+        {
+          "id": "math_101",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the HCF of the smallest composite number and the smallest prime number?",
+          "answer": "2",
+          "solution": "Smallest prime number = 2 and smallest composite number = 4. HCF(2, 4) = 2."
+        },
+        {
+          "id": "math_102",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The prime factorisation of 140 is:",
+          "options": [
+            "2 x 5 x 7",
+            "2^2 x 5 x 7",
+            "2^2 x 3 x 7",
+            "2 x 5^2 x 7"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "2^2 x 5 x 7",
+          "solution": "140 = 2 x 70 = 2 x 2 x 35 = 2^2 x 5 x 7."
+        },
+        {
+          "id": "math_103",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "If p is a prime number and p divides a^2, then p also divides _____, where a is a positive integer.",
+          "answer": "a",
+          "solution": "This is Theorem 1.2 (Fundamental Theorem of Arithmetic corollary) used in proving irrationality."
+        },
+        {
+          "id": "math_104",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Given that HCF(306, 657) = 9, find LCM(306, 657).",
+          "answer": "Given: Two numbers a = 306, b = 657 and HCF(306, 657) = 9.\nFormula: HCF(a, b) × LCM(a, b) = a × b\nCalculation:\n9 × LCM(306, 657) = 306 × 657\nLCM(306, 657) = (306 × 657) / 9 = 34 × 657 = 22338.\nFinal Answer: LCM(306, 657) = 22338.",
+          "solution": "306 / 9 = 34; 34 x 657 = 22338."
+        },
+        {
+          "id": "math_105",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Explain why 7 x 11 x 13 + 13 is a composite number.",
+          "answer": "Given Expression: 7 × 11 × 13 + 13\nStep 1 (Take Common Factor 13):\n= 13 × (7 × 11 + 1) = 13 × (77 + 1) = 13 × 78\nStep 2 (Factorise 78):\n= 13 × 2 × 3 × 13\nSince the number has prime factors other than 1 and itself (2, 3 and 13), it is a composite number.\nFinal Answer: It is composite because it can be expressed as 2 × 3 × 13².",
+          "solution": "A composite number has more than two positive divisors."
+        },
+        {
+          "id": "math_106",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the HCF and LCM of 510 and 92 and verify that LCM x HCF = product of the two numbers.",
+          "answer": "Given numbers: 510 and 92.\nStep 1 (Prime Factorisation):\n• 510 = 2 × 3 × 5 × 17\n• 92 = 2² × 23\nStep 2 (Calculate HCF and LCM):\n• HCF(510, 92) = 2\n• LCM(510, 92) = 2² × 3 × 5 × 17 × 23 = 23460.\nStep 3 (Verify Identity):\n• HCF × LCM = 2 × 23460 = 46920\n• Product of numbers = 510 × 92 = 46920\nSince LHS = RHS, LCM × HCF = product of two numbers is verified.\nFinal Answer: HCF = 2, LCM = 23460.",
+          "solution": "Always double-check by multiplying both pairs."
+        },
+        {
+          "id": "math_107",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Prove that sqrt(2) is an irrational number.",
+          "answer": "To Prove: sqrt(2) is irrational.\nStep 1 (Assumption by Contradiction):\nSuppose sqrt(2) is rational. Then there exist co-prime integers a and b (b ≠ 0) such that sqrt(2) = a / b.\nStep 2 (Squaring Both Sides):\n2 = a² / b² => a² = 2b² ...(1)\nThis means 2 divides a². Since 2 is prime, 2 also divides a.\nStep 3 (Substitute a = 2c):\nLet a = 2c for some integer c. Substituting into (1):\n(2c)² = 2b² => 4c² = 2b² => b² = 2c².\nThis implies 2 divides b², so 2 also divides b.\nStep 4 (Contradiction):\nThus, a and b have at least 2 as a common factor, contradicting our assumption that a and b are co-prime.\nFinal Answer: Hence, sqrt(2) is irrational.",
+          "solution": "Standard 4-mark NCERT Theorem 1.3 proof."
         }
       ]
     },
@@ -79,7 +152,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If alpha and beta are the zeroes of the quadratic polynomial x^2 - 5x + 6, then alpha + beta equals:",
-          "options": ["-5", "5", "6", "-6"],
+          "options": [
+            "-5",
+            "5",
+            "6",
+            "-6"
+          ],
           "correctOptionIndex": 1,
           "answer": "5",
           "solution": "Comparing x^2 - 5x + 6 with ax^2 + bx + c: a = 1, b = -5, c = 6. Sum of zeroes alpha + beta = -b/a = -(-5)/1 = 5."
@@ -89,7 +167,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The number of zeroes of a quadratic polynomial whose graph touches the x-axis at exactly one point is:",
-          "options": ["0", "1", "2", "3"],
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
           "correctOptionIndex": 1,
           "answer": "1",
           "solution": "Geometrically, the zeroes of a polynomial p(x) are the x-coordinates of the points where y = p(x) intersects the x-axis. Touching at one point gives 1 distinct real zero (two equal zeroes)."
@@ -115,7 +198,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Find a quadratic polynomial whose sum and product of zeroes are -3 and 2 respectively.",
-          "answer": "x^2 + 3x + 2",
+          "answer": "Given:\n• Sum of zeroes (α + β) = -3\n• Product of zeroes (αβ) = 2\nFormula:\np(x) = k[x² - (α + β)x + αβ], where k is any non-zero real constant.\nStep 1 (Substitute values):\np(x) = k[x² - (-3)x + 2] = k(x² + 3x + 2).\nTaking k = 1 gives p(x) = x² + 3x + 2.\nFinal Answer: The required quadratic polynomial is x² + 3x + 2.",
           "solution": "Required polynomial = k[x^2 - (sum of zeroes)x + (product of zeroes)] = k[x^2 - (-3)x + 2]. Taking k = 1 gives x^2 + 3x + 2."
         },
         {
@@ -123,7 +206,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Find the zeroes of the quadratic polynomial x^2 + 7x + 10 and verify the relationship between the zeroes and the coefficients.",
-          "answer": "Zeroes are -2 and -5; relationship verified.",
+          "answer": "Given Polynomial: p(x) = x² + 7x + 10\nComparing with ax² + bx + c: a = 1, b = 7, c = 10.\nStep 1 (Find Zeroes by Splitting the Middle Term):\nx² + 7x + 10 = x² + 5x + 2x + 10 = x(x + 5) + 2(x + 5) = (x + 2)(x + 5).\nSetting p(x) = 0: x + 2 = 0 => x = -2; x + 5 = 0 => x = -5.\nSo the zeroes are α = -2 and β = -5.\nStep 2 (Verify Relationship):\n• Sum of zeroes = α + β = (-2) + (-5) = -7 = -7/1 = -b/a. (Verified)\n• Product of zeroes = αβ = (-2)(-5) = 10 = 10/1 = c/a. (Verified)\nFinal Answer: Zeroes are -2 and -5; both relationships with coefficients are verified.",
           "solution": "x^2 + 7x + 10 = (x + 2)(x + 5) = 0 => x = -2, -5. Sum = -2 + (-5) = -7 = -7/1 = -b/a. Product = (-2)(-5) = 10 = 10/1 = c/a."
         },
         {
@@ -131,8 +214,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Find the zeroes of 4u^2 + 8u and verify the relationship between the zeroes and coefficients.",
-          "answer": "Zeroes are 0 and -2; relationship verified.",
+          "answer": "Given Polynomial: p(u) = 4u² + 8u\nComparing with au² + bu + c: a = 4, b = 8, c = 0.\nStep 1 (Factorise to Find Zeroes):\n4u² + 8u = 4u(u + 2)\nSetting p(u) = 0:\n4u(u + 2) = 0 => either 4u = 0 or u + 2 = 0 => u = 0 or u = -2.\nSo, α = 0 and β = -2.\nStep 2 (Verify Relationship with Coefficients):\n• Sum of zeroes: α + β = 0 + (-2) = -2\n  Formula value: -b/a = -8/4 = -2. Thus α + β = -b/a.\n• Product of zeroes: αβ = 0 × (-2) = 0\n  Formula value: c/a = 0/4 = 0. Thus αβ = c/a.\nFinal Answer: Zeroes are 0 and -2; sum and product relationships are verified.",
           "solution": "4u^2 + 8u = 4u(u + 2) = 0 => 4u = 0 or u + 2 = 0 => u = 0, u = -2. Here a = 4, b = 8, c = 0. Sum of zeroes = 0 + (-2) = -2 = -8/4 = -b/a. Product of zeroes = 0 x (-2) = 0 = 0/4 = c/a."
+        },
+        {
+          "id": "math_108",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the maximum number of zeroes a quadratic polynomial can have?",
+          "answer": "2",
+          "solution": "A polynomial of degree n has at most n zeroes; for degree 2, at most 2."
+        },
+        {
+          "id": "math_109",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The zeroes of the polynomial x^2 - 3 are:",
+          "options": [
+            "3 and -3",
+            "sqrt(3) and -sqrt(3)",
+            "3 and 0",
+            "9 and -9"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "sqrt(3) and -sqrt(3)",
+          "solution": "x^2 - 3 = (x - sqrt(3))(x + sqrt(3)) = 0 => x = ±sqrt(3)."
+        },
+        {
+          "id": "math_110",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "If the graph of a polynomial y = p(x) does not intersect the x-axis at any point, then p(x) has no real zeroes.",
+          "answer": "True",
+          "solution": "Real zeroes correspond to x-coordinates where the curve meets the x-axis."
+        },
+        {
+          "id": "math_111",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find a quadratic polynomial whose sum and product of zeroes are sqrt(2) and 1/3 respectively.",
+          "answer": "Given: Sum of zeroes (α + β) = sqrt(2), Product of zeroes (αβ) = 1/3.\nFormula: p(x) = k[x² - (α + β)x + αβ]\nSubstitution:\np(x) = k[x² - sqrt(2)x + 1/3].\nTaking k = 3 to clear the fraction:\np(x) = 3x² - 3sqrt(2)x + 1.\nFinal Answer: 3x² - 3sqrt(2)x + 1.",
+          "solution": "Choosing k = 3 eliminates the denominator 3."
+        },
+        {
+          "id": "math_112",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the zeroes of the polynomial 6x^2 - 3 - 7x and verify the relationship between zeroes and coefficients.",
+          "answer": "Given Polynomial: p(x) = 6x² - 7x - 3 (standard form ax² + bx + c).\nHere a = 6, b = -7, c = -3.\nStep 1 (Factorise):\n6x² - 9x + 2x - 3 = 3x(2x - 3) + 1(2x - 3) = (3x + 1)(2x - 3).\nSetting p(x) = 0 => x = -1/3 and x = 3/2.\nStep 2 (Verify Relationships):\n• Sum of zeroes = (-1/3) + (3/2) = (-2 + 9)/6 = 7/6 = -(-7)/6 = -b/a. (Verified)\n• Product of zeroes = (-1/3) × (3/2) = -3/6 = -1/2 = c/a. (Verified)\nFinal Answer: Zeroes are -1/3 and 3/2; relations verified.",
+          "solution": "Always rewrite terms in descending powers of x first."
+        },
+        {
+          "id": "math_113",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "If alpha and beta are zeroes of p(x) = 2x^2 + 5x + k satisfying alpha^2 + beta^2 + alpha*beta = 21/4, find k.",
+          "answer": "Given: p(x) = 2x² + 5x + k => a = 2, b = 5, c = k.\nStep 1 (Sum and Product of Zeroes):\nα + β = -b/a = -5/2; αβ = c/a = k/2.\nStep 2 (Simplify Expression):\nα² + β² + αβ = (α + β)² - αβ = 21/4\n=> (-5/2)² - k/2 = 21/4\n=> 25/4 - k/2 = 21/4\n=> k/2 = 25/4 - 21/4 = 4/4 = 1 => k = 2.\nFinal Answer: k = 2.",
+          "solution": "Identity: alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta."
+        },
+        {
+          "id": "math_114",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the zeroes of t^2 - 15 and 3x^2 - x - 4 and verify the sum and product relationships for both.",
+          "answer": "Part A: p(t) = t² - 15 (a = 1, b = 0, c = -15)\n• Factorisation: t² - (sqrt(15))² = (t - sqrt(15))(t + sqrt(15)) = 0 => Zeroes: sqrt(15), -sqrt(15).\n• Verification: Sum = sqrt(15) - sqrt(15) = 0 = -0/1 = -b/a; Product = -15 = c/a.\n\nPart B: q(x) = 3x² - x - 4 (a = 3, b = -1, c = -4)\n• Factorisation: 3x² - 4x + 3x - 4 = x(3x - 4) + 1(3x - 4) = (x + 1)(3x - 4) = 0 => Zeroes: -1, 4/3.\n• Verification: Sum = -1 + 4/3 = 1/3 = -(-1)/3 = -b/a; Product = -1 × (4/3) = -4/3 = c/a.\nFinal Answer: Zeroes verified for both polynomials.",
+          "solution": "Practice both binomial (missing linear term) and trinomial quadratic polynomials."
         }
       ]
     },
@@ -146,7 +292,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If the lines given by 3x + 2ky = 2 and 2x + 5y + 1 = 0 are parallel, then the value of k is:",
-          "options": ["-5/4", "2/5", "15/4", "3/2"],
+          "options": [
+            "-5/4",
+            "2/5",
+            "15/4",
+            "3/2"
+          ],
           "correctOptionIndex": 2,
           "answer": "15/4",
           "solution": "For parallel lines, a1/a2 = b1/b2 != c1/c2. Here 3/2 = (2k)/5 => 4k = 15 => k = 15/4. Also c1/c2 = -2/1 != 3/2, so k = 15/4."
@@ -156,7 +307,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "A pair of linear equations which has a unique solution is said to be:",
-          "options": ["Inconsistent", "Consistent", "Dependent", "Parallel"],
+          "options": [
+            "Inconsistent",
+            "Consistent",
+            "Dependent",
+            "Parallel"
+          ],
           "correctOptionIndex": 1,
           "answer": "Consistent",
           "solution": "A system with at least one solution (unique or infinitely many) is called consistent."
@@ -182,7 +338,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Solve the pair of linear equations by substitution: x + y = 14 and x - y = 4.",
-          "answer": "x = 9, y = 5",
+          "answer": "Given Equations:\nx + y = 14  ...(1)\nx - y = 4   ...(2)\nStep 1 (Express x in terms of y from eq. 2):\nx = y + 4  ...(3)\nStep 2 (Substitute x into eq. 1):\n(y + 4) + y = 14 => 2y + 4 = 14 => 2y = 10 => y = 5.\nStep 3 (Find x using eq. 3):\nx = 5 + 4 = 9.\nFinal Answer: x = 9 and y = 5.",
           "solution": "From x - y = 4, x = y + 4. Substitute in x + y = 14: (y + 4) + y = 14 => 2y = 10 => y = 5. Then x = 5 + 4 = 9."
         },
         {
@@ -190,7 +346,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Solve 2x + 3y = 11 and 2x - 4y = -24 and hence find the value of m for which y = mx + 3.",
-          "answer": "x = -2, y = 5, m = -1",
+          "answer": "Given Equations:\n2x + 3y = 11   ...(1)\n2x - 4y = -24  ...(2)\nStep 1 (Eliminate x by subtracting eq. 2 from eq. 1):\n(2x + 3y) - (2x - 4y) = 11 - (-24)\n7y = 35 => y = 5.\nStep 2 (Substitute y = 5 in eq. 1):\n2x + 3(5) = 11 => 2x + 15 = 11 => 2x = -4 => x = -2.\nStep 3 (Find m in y = mx + 3):\n5 = m(-2) + 3 => 5 - 3 = -2m => 2 = -2m => m = -1.\nFinal Answer: x = -2, y = 5, and m = -1.",
           "solution": "Subtracting second equation from first: (2x + 3y) - (2x - 4y) = 11 - (-24) => 7y = 35 => y = 5. Substitute y = 5 in 2x + 3(5) = 11 => 2x = -4 => x = -2. Now 5 = m(-2) + 3 => 2 = -2m => m = -1."
         },
         {
@@ -198,7 +354,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "The difference between two numbers is 26 and one number is three times the other. Find them.",
-          "answer": "39 and 13",
+          "answer": "Step 1 (Assume Variables):\nLet the larger number be x and the smaller number be y (x > y).\nStep 2 (Form Linear Equations):\nCondition 1: Difference between numbers is 26 => x - y = 26 ...(1)\nCondition 2: One number is three times the other => x = 3y ...(2)\nStep 3 (Solve by Substitution):\nSubstitute x = 3y in eq. (1): 3y - y = 26 => 2y = 26 => y = 13.\nFrom eq. (2): x = 3 × 13 = 39.\nFinal Answer: The two numbers are 39 and 13.",
           "solution": "Let the numbers be x and y (x > y). Given x - y = 26 and x = 3y. Substituting: 3y - y = 26 => 2y = 26 => y = 13. Thus x = 3(13) = 39."
         },
         {
@@ -206,8 +362,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu. How old are Nuri and Sonu?",
-          "answer": "Nuri is 50 years old and Sonu is 20 years old.",
+          "answer": "Step 1 (Let Present Ages):\nLet Nuri's present age = x years and Sonu's present age = y years.\nStep 2 (Condition 1 — Five years ago):\nx - 5 = 3(y - 5)\n=> x - 5 = 3y - 15 => x - 3y = -10  ...(1)\nStep 3 (Condition 2 — Ten years later):\nx + 10 = 2(y + 10)\n=> x + 10 = 2y + 20 => x - 2y = 10  ...(2)\nStep 4 (Solve by Elimination):\nSubtracting eq. (1) from eq. (2):\n(x - 2y) - (x - 3y) = 10 - (-10)\n=> y = 20.\nSubstitute y = 20 in eq. (2): x - 2(20) = 10 => x = 50.\nFinal Answer: Nuri's present age is 50 years and Sonu's present age is 20 years.",
           "solution": "Let Nuri's present age be x and Sonu's present age be y. Five years ago: x - 5 = 3(y - 5) => x - 3y = -10 ...(1). Ten years later: x + 10 = 2(y + 10) => x - 2y = 10 ...(2). Subtracting (1) from (2): (x - 2y) - (x - 3y) = 10 - (-10) => y = 20. From (2): x - 40 = 10 => x = 50."
+        },
+        {
+          "id": "math_115",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "For what condition do two linear equations a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 represent parallel lines?",
+          "answer": "a1/a2 = b1/b2 != c1/c2",
+          "solution": "Parallel lines never intersect, giving zero solutions (inconsistent)."
+        },
+        {
+          "id": "math_116",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If x = a, y = b is the solution of x - y = 2 and x + y = 4, then values of a and b are:",
+          "options": [
+            "3 and 5",
+            "5 and 3",
+            "3 and 1",
+            "-1 and -3"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "3 and 1",
+          "solution": "Adding equations: 2x = 6 => x = 3; then y = 4 - 3 = 1."
+        },
+        {
+          "id": "math_117",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "A pair of linear equations which has at least one solution is called a _____ pair.",
+          "answer": "consistent",
+          "solution": "Intersecting (1 solution) and coincident (infinite solutions) pairs are consistent."
+        },
+        {
+          "id": "math_118",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "For what value of k will the pair of equations kx + 3y - (k - 3) = 0 and 12x + ky - k = 0 have infinitely many solutions?",
+          "answer": "Condition for infinitely many solutions: a1/a2 = b1/b2 = c1/c2.\nHere k/12 = 3/k = -(k - 3)/(-k).\nStep 1: From k/12 = 3/k => k² = 36 => k = ±6.\nStep 2: Check 3/k = (k - 3)/k => 3 = k - 3 => k = 6.\nSince k = -6 gives 3/(-6) = -1/2 ≠ (-9)/(-6) = 3/2, only k = 6 satisfies all ratios.\nFinal Answer: k = 6.",
+          "solution": "Verify both ratio equalities to avoid extraneous root k = -6."
+        },
+        {
+          "id": "math_119",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Solve the pair of equations by elimination method: 3x + 4y = 10 and 2x - 2y = 2.",
+          "answer": "Given Equations:\n3x + 4y = 10 ...(1)\n2x - 2y = 2  ...(2)\nStep 1 (Equalise Coefficient of y):\nMultiply eq. (2) by 2: 4x - 4y = 4 ...(3)\nStep 2 (Add eq. 1 and eq. 3):\n(3x + 4y) + (4x - 4y) = 10 + 4 => 7x = 14 => x = 2.\nStep 3 (Find y):\nSubstitute x = 2 in eq. (1): 3(2) + 4y = 10 => 4y = 4 => y = 1.\nFinal Answer: x = 2 and y = 1.",
+          "solution": "Check: 3(2) + 4(1) = 10 and 2(2) - 2(1) = 2."
+        },
+        {
+          "id": "math_120",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.",
+          "answer": "Step 1 (Let Variables):\nLet numerator = x and denominator = y. Fraction = x/y.\nStep 2 (Form Equations):\nCondition 1: (x - 1)/y = 1/3 => 3x - 3 = y => 3x - y = 3 ...(1)\nCondition 2: x/(y + 8) = 1/4 => 4x = y + 8 => 4x - y = 8 ...(2)\nStep 3 (Eliminate y):\nSubtracting eq. (1) from eq. (2): (4x - y) - (3x - y) = 8 - 3 => x = 5.\nSubstitute x = 5 in eq. (1): 3(5) - y = 3 => y = 12.\nFinal Answer: The required fraction is 5/12.",
+          "solution": "Verify: (5-1)/12 = 4/12 = 1/3; 5/(12+8) = 5/20 = 1/4."
+        },
+        {
+          "id": "math_121",
+          "type": "LONG",
+          "marks": 5,
+          "question": "The sum of the digits of a two-digit number is 9. Also, nine times this number is twice the number obtained by reversing the order of the digits. Find the number.",
+          "answer": "Introduction & Variables:\nLet unit's digit = x and ten's digit = y.\n• Original two-digit number = 10y + x\n• Reversed two-digit number = 10x + y\nStep 1 (First Condition):\nx + y = 9 ...(1)\nStep 2 (Second Condition):\n9(10y + x) = 2(10x + y)\n=> 90y + 9x = 20x + 2y\n=> 88y - 11x = 0 => Dividing by 11: 8y - x = 0 => x = 8y ...(2)\nStep 3 (Solve Equations):\nSubstitute x = 8y into eq. (1): 8y + y = 9 => 9y = 9 => y = 1.\nFrom eq. (2): x = 8(1) = 8.\nStep 4 (Construct Number & Verify):\nOriginal number = 10(1) + 8 = 18. Verification: 9 × 18 = 162 and 2 × 81 = 162.\nFinal Answer: The required two-digit number is 18.",
+          "solution": "Classic 5-mark MP Board linear equations word problem."
         }
       ]
     },
@@ -221,7 +440,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The discriminant of the quadratic equation 2x^2 - 4x + 3 = 0 is:",
-          "options": ["8", "-8", "40", "0"],
+          "options": [
+            "8",
+            "-8",
+            "40",
+            "0"
+          ],
           "correctOptionIndex": 1,
           "answer": "-8",
           "solution": "D = b^2 - 4ac = (-4)^2 - 4(2)(3) = 16 - 24 = -8."
@@ -231,7 +455,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If the quadratic equation x^2 + kx + 4 = 0 has two equal real roots, then the values of k are:",
-          "options": ["+4 only", "-4 only", "+4 or -4", "0"],
+          "options": [
+            "+4 only",
+            "-4 only",
+            "+4 or -4",
+            "0"
+          ],
           "correctOptionIndex": 2,
           "answer": "+4 or -4",
           "solution": "For equal real roots, D = 0 => k^2 - 4(1)(4) = 0 => k^2 = 16 => k = +4 or -4."
@@ -257,7 +486,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Find the roots of the quadratic equation 2x^2 - x + 1/8 = 0 by factorisation.",
-          "answer": "1/4, 1/4",
+          "answer": "Given Equation: 2x² - x + 1/8 = 0\nStep 1 (Clear Denominator):\nMultiply both sides by 8: 16x² - 8x + 1 = 0\nStep 2 (Factorise):\n16x² - 4x - 4x + 1 = 0\n=> 4x(4x - 1) - 1(4x - 1) = 0 => (4x - 1)(4x - 1) = 0.\nTherefore, 4x - 1 = 0 or 4x - 1 = 0 => x = 1/4, 1/4.\nFinal Answer: The roots are 1/4 and 1/4.",
           "solution": "Multiply by 8: 16x^2 - 8x + 1 = 0 => (4x - 1)^2 = 0 => 4x - 1 = 0 => x = 1/4, 1/4."
         },
         {
@@ -265,7 +494,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Find two consecutive positive integers, sum of whose squares is 365.",
-          "answer": "13 and 14",
+          "answer": "Step 1 (Assume Variables):\nLet two consecutive positive integers be x and (x + 1).\nStep 2 (Form Equation):\nx² + (x + 1)² = 365\n=> x² + x² + 2x + 1 = 365\n=> 2x² + 2x - 364 = 0\nDividing by 2: x² + x - 182 = 0.\nStep 3 (Factorise):\nx² + 14x - 13x - 182 = 0\n=> x(x + 14) - 13(x + 14) = 0 => (x - 13)(x + 14) = 0.\nSo x = 13 or x = -14. Since x is a positive integer, reject x = -14.\nThus x = 13 and x + 1 = 14.\nFinal Answer: The two consecutive positive integers are 13 and 14.",
           "solution": "Let the consecutive positive integers be x and x + 1. Then x^2 + (x + 1)^2 = 365 => 2x^2 + 2x + 1 - 365 = 0 => 2x^2 + 2x - 364 = 0 => x^2 + x - 182 = 0 => (x + 14)(x - 13) = 0. Since x is positive, x = 13 and x + 1 = 14."
         },
         {
@@ -273,7 +502,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Find the nature of roots of 3x^2 - 4sqrt(3)x + 4 = 0 and find them if real.",
-          "answer": "Two equal real roots: 2/sqrt(3) and 2/sqrt(3)",
+          "answer": "Given Equation: 3x² - 4sqrt(3)x + 4 = 0\nComparing with ax² + bx + c = 0: a = 3, b = -4sqrt(3), c = 4.\nStep 1 (Find Discriminant D):\nD = b² - 4ac = (-4sqrt(3))² - 4(3)(4) = 48 - 48 = 0.\nStep 2 (Nature of Roots):\nSince D = 0, the equation has two equal real roots.\nStep 3 (Find Roots):\nx = -b / (2a) = -(-4sqrt(3)) / (2 × 3) = 4sqrt(3) / 6 = 2sqrt(3)/3 = 2/sqrt(3).\nFinal Answer: Two equal real roots: 2/sqrt(3) and 2/sqrt(3).",
           "solution": "a = 3, b = -4sqrt(3), c = 4. D = (-4sqrt(3))^2 - 4(3)(4) = 48 - 48 = 0. So roots are real and equal: x = -b/(2a) = 4sqrt(3)/6 = 2sqrt(3)/3 = 2/sqrt(3)."
         },
         {
@@ -281,8 +510,63 @@
           "type": "LONG",
           "marks": 4,
           "question": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
-          "answer": "40 km/h",
+          "answer": "Step 1 (Assume Speed & Write Time Equations):\nDistance = 360 km. Let the uniform speed of the train = x km/h.\nTime taken at original speed = 360 / x hours.\nIncreased speed = (x + 5) km/h; New time = 360 / (x + 5) hours.\nStep 2 (Form Equation from Given Condition):\n360/x - 360/(x + 5) = 1\n=> 360[(x + 5) - x] / [x(x + 5)] = 1\n=> 360 × 5 = x² + 5x\n=> x² + 5x - 1800 = 0.\nStep 3 (Solve Quadratic Equation):\nx² + 45x - 40x - 1800 = 0\n=> x(x + 45) - 40(x + 45) = 0 => (x - 40)(x + 45) = 0.\nSo x = 40 or x = -45. Since speed cannot be negative, x = 40.\nFinal Answer: The uniform speed of the train is 40 km/h.",
           "solution": "Let uniform speed = x km/h. Time = 360/x h. At speed (x + 5) km/h, time = 360/(x + 5) h. Given 360/x - 360/(x + 5) = 1 => 360(x + 5 - x) / [x(x + 5)] = 1 => 1800 = x^2 + 5x => x^2 + 5x - 1800 = 0 => (x + 45)(x - 40) = 0. Since speed > 0, x = 40 km/h."
+        },
+        {
+          "id": "math_122",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Write the quadratic formula for finding the roots of ax^2 + bx + c = 0 (a != 0).",
+          "answer": "x = [-b +/- sqrt(b^2 - 4ac)] / (2a)",
+          "solution": "Sridharacharya's quadratic formula, giving real roots when D = b^2 - 4ac >= 0."
+        },
+        {
+          "id": "math_123",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If 1/2 is a root of the equation x^2 + kx - 5/4 = 0, then the value of k is:",
+          "options": [
+            "2",
+            "-2",
+            "1/4",
+            "1/2"
+          ],
+          "correctOptionIndex": 0,
+          "answer": "2",
+          "solution": "Substitute x = 1/2: 1/4 + k/2 - 5/4 = 0 => k/2 = 1 => k = 2."
+        },
+        {
+          "id": "math_124",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the value of k for which the quadratic equation kx(x - 2) + 6 = 0 has two equal real roots.",
+          "answer": "Given Equation: kx(x - 2) + 6 = 0 => kx² - 2kx + 6 = 0.\nHere a = k, b = -2k, c = 6 (with k ≠ 0).\nFor equal real roots, Discriminant D = b² - 4ac = 0:\n(-2k)² - 4(k)(6) = 0 => 4k² - 24k = 0 => 4k(k - 6) = 0.\nSince k ≠ 0 for a quadratic equation, k = 6.\nFinal Answer: k = 6.",
+          "solution": "k = 0 is invalid as x^2 coefficient cannot vanish."
+        },
+        {
+          "id": "math_125",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the roots of x - 1/x = 3, x != 0, using the quadratic formula.",
+          "answer": "Given Equation: x - 1/x = 3 (x ≠ 0)\nStep 1 (Convert to Standard Form):\nMultiply by x: x² - 1 = 3x => x² - 3x - 1 = 0.\nHere a = 1, b = -3, c = -1.\nStep 2 (Calculate Discriminant D):\nD = (-3)² - 4(1)(-1) = 9 + 4 = 13 > 0.\nStep 3 (Apply Quadratic Formula):\nx = [-(-3) ± sqrt(13)] / (2 × 1) = (3 ± sqrt(13)) / 2.\nFinal Answer: The roots are (3 + sqrt(13))/2 and (3 - sqrt(13))/2.",
+          "solution": "D = 13 > 0 gives two distinct irrational roots."
+        },
+        {
+          "id": "math_126",
+          "type": "LONG",
+          "marks": 4,
+          "question": "The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides.",
+          "answer": "Step 1 (Assume Sides):\nLet the base of the right triangle = x cm.\nThen altitude = (x - 7) cm, Hypotenuse = 13 cm.\nStep 2 (Apply Pythagoras Theorem):\nBase² + Altitude² = Hypotenuse²\n=> x² + (x - 7)² = 13²\n=> x² + x² - 14x + 49 = 169\n=> 2x² - 14x - 120 = 0\nDividing by 2: x² - 7x - 60 = 0.\nStep 3 (Factorise):\n(x - 12)(x + 5) = 0 => x = 12 or x = -5.\nSince side length cannot be negative, x = 12 cm. Altitude = 12 - 7 = 5 cm.\nFinal Answer: Base = 12 cm and Altitude = 5 cm.",
+          "solution": "Pythagorean triple: 5, 12, 13."
+        },
+        {
+          "id": "math_127",
+          "type": "LONG",
+          "marks": 5,
+          "question": "A motor boat whose speed is 18 km/h in still water takes 1 hour more to go 24 km upstream than to return downstream to the same spot. Find the speed of the stream.",
+          "answer": "Given:\n• Speed of boat in still water = 18 km/h\n• Distance (each way) = 24 km\nStep 1 (Define Stream Speed & Relative Speeds):\nLet speed of the stream = x km/h.\n• Upstream speed = (18 - x) km/h\n• Downstream speed = (18 + x) km/h\nStep 2 (Write Time Difference Equation):\nTime upstream - Time downstream = 1 hour\n24 / (18 - x) - 24 / (18 + x) = 1\n=> 24[(18 + x) - (18 - x)] / [(18 - x)(18 + x)] = 1\n=> 24(2x) = 18² - x² => 48x = 324 - x²\n=> x² + 48x - 324 = 0.\nStep 3 (Solve Quadratic Equation):\nx² + 54x - 6x - 324 = 0 => (x + 54)(x - 6) = 0.\nSo x = 6 or x = -54. Rejecting negative speed, x = 6 km/h.\nFinal Answer: The speed of the stream is 6 km/h.",
+          "solution": "Upstream = 12 km/h (2 hrs), Downstream = 24 km/h (1 hr); difference = 1 hr."
         }
       ]
     },
@@ -296,7 +580,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The 10th term of the AP: 2, 7, 12, ... is:",
-          "options": ["45", "47", "52", "42"],
+          "options": [
+            "45",
+            "47",
+            "52",
+            "42"
+          ],
           "correctOptionIndex": 1,
           "answer": "47",
           "solution": "a = 2, d = 7 - 2 = 5. a10 = a + 9d = 2 + 9(5) = 2 + 45 = 47."
@@ -306,7 +595,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If the common difference of an AP is 5, then what is a18 - a13?",
-          "options": ["5", "20", "25", "30"],
+          "options": [
+            "5",
+            "20",
+            "25",
+            "30"
+          ],
           "correctOptionIndex": 2,
           "answer": "25",
           "solution": "a18 - a13 = (a + 17d) - (a + 12d) = 5d = 5 x 5 = 25."
@@ -332,7 +626,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Which term of the AP: 21, 18, 15, ... is -81?",
-          "answer": "35th term",
+          "answer": "Given AP: 21, 18, 15, ...\nFirst term (a) = 21, Common difference (d) = 18 - 21 = -3, Let nth term a_n = -81.\nFormula: a_n = a + (n - 1)d\nStep 1 (Substitute & Solve):\n-81 = 21 + (n - 1)(-3)\n=> -81 - 21 = -3(n - 1)\n=> -102 = -3(n - 1) => n - 1 = 34 => n = 35.\nFinal Answer: -81 is the 35th term of the given AP.",
           "solution": "a = 21, d = 18 - 21 = -3, an = -81. Using an = a + (n - 1)d: -81 = 21 + (n - 1)(-3) => -102 = -3(n - 1) => n - 1 = 34 => n = 35."
         },
         {
@@ -340,7 +634,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How many two-digit numbers are divisible by 3?",
-          "answer": "30",
+          "answer": "Step 1 (Identify the AP):\nTwo-digit numbers range from 10 to 99. The smallest two-digit number divisible by 3 is 12, and the largest is 99.\nList: 12, 15, 18, ..., 99 — which forms an AP with a = 12, d = 3, last term a_n = 99.\nStep 2 (Use nth Term Formula):\na_n = a + (n - 1)d\n=> 99 = 12 + (n - 1)(3)\n=> 99 - 12 = 3(n - 1) => 87 = 3(n - 1) => n - 1 = 29 => n = 30.\nFinal Answer: There are 30 two-digit numbers divisible by 3.",
           "solution": "Two-digit numbers divisible by 3 form the AP: 12, 15, 18, ..., 99. Here a = 12, d = 3, an = 99. 99 = 12 + (n - 1)3 => 87 = 3(n - 1) => n - 1 = 29 => n = 30."
         },
         {
@@ -348,8 +642,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Find the sum of the first 22 terms of an AP in which d = 7 and 22nd term is 149.",
-          "answer": "1661",
+          "answer": "Given:\n• Number of terms (n) = 22\n• Common difference (d) = 7\n• 22nd term (a_22) = 149\nStep 1 (Find First Term a):\na_22 = a + (22 - 1)d\n=> 149 = a + 21 × 7\n=> 149 = a + 147 => a = 2.\nStep 2 (Find Sum S_22):\nFormula: S_n = (n/2)(a + l)\nS_22 = (22/2)(2 + 149) = 11 × 151 = 1661.\nFinal Answer: The sum of the first 22 terms of the AP is 1661.",
           "solution": "Given d = 7, a22 = 149, n = 22. Since a22 = a + 21d => 149 = a + 21(7) => 149 = a + 147 => a = 2. Now S22 = (22/2)(a + a22) = 11(2 + 149) = 11 x 151 = 1661."
+        },
+        {
+          "id": "math_128",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "If the first term of an AP is a and the last term is l, write the formula for the sum of its first n terms.",
+          "answer": "Sn = (n/2)(a + l)",
+          "solution": "Direct formula when first term a and last term l are known."
+        },
+        {
+          "id": "math_129",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the nth term of an AP is 2n + 1, then the sum of its first three terms is:",
+          "options": [
+            "6n + 3",
+            "15",
+            "12",
+            "21"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "15",
+          "solution": "a1 = 3, a2 = 5, a3 = 7 => Sum = 3 + 5 + 7 = 15."
+        },
+        {
+          "id": "math_130",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In an AP, the common difference d can be positive, negative, or _____.",
+          "answer": "zero",
+          "solution": "Constant sequences have d = 0."
+        },
+        {
+          "id": "math_131",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the sum of the first 15 multiples of 8.",
+          "answer": "Multiples of 8 form an AP: 8, 16, 24, ...\nHere a = 8, d = 8, n = 15.\nFormula: S_n = (n/2)[2a + (n - 1)d]\nS_15 = (15/2)[2(8) + (15 - 1)(8)] = (15/2)[16 + 112] = (15/2) × 128 = 15 × 64 = 960.\nFinal Answer: Sum of first 15 multiples of 8 is 960.",
+          "solution": "Or S_15 = (15/2)(8 + 120) = 15 x 64 = 960."
+        },
+        {
+          "id": "math_132",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the 31st term of an AP whose 11th term is 38 and the 16th term is 73.",
+          "answer": "Let first term = a and common difference = d.\nStep 1 (Form Equations from Given Terms):\n• a_11 = a + 10d = 38 ...(1)\n• a_16 = a + 15d = 73 ...(2)\nStep 2 (Find d and a):\nSubtracting (1) from (2): 5d = 35 => d = 7.\nSubstitute d = 7 in (1): a + 70 = 38 => a = -32.\nStep 3 (Find 31st Term):\na_31 = a + 30d = -32 + 30(7) = -32 + 210 = 178.\nFinal Answer: The 31st term of the AP is 178.",
+          "solution": "a_n = a + (n - 1)d."
+        },
+        {
+          "id": "math_133",
+          "type": "LONG",
+          "marks": 4,
+          "question": "How many terms of the AP: 9, 17, 25, ... must be taken to give a sum of 636?",
+          "answer": "Given AP: 9, 17, 25, ... with Sum S_n = 636.\nHere a = 9, d = 17 - 9 = 8.\nStep 1 (Apply Sum Formula):\nS_n = (n/2)[2a + (n - 1)d]\n636 = (n/2)[2(9) + (n - 1)8] = (n/2)[18 + 8n - 8] = (n/2)[8n + 10] = n(4n + 5).\nStep 2 (Form & Solve Quadratic Equation):\n4n² + 5n - 636 = 0\n4n² + 53n - 48n - 636 = 0 => n(4n + 53) - 12(4n + 53) = 0 => (n - 12)(4n + 53) = 0.\nSo n = 12 or n = -53/4. Since n must be a natural number, n = 12.\nFinal Answer: 12 terms must be taken.",
+          "solution": "Number of terms n is always a positive integer."
+        },
+        {
+          "id": "math_134",
+          "type": "LONG",
+          "marks": 5,
+          "question": "If the sum of the first 7 terms of an AP is 49 and that of 17 terms is 289, find the sum of its first n terms.",
+          "answer": "Given: S_7 = 49 and S_17 = 289.\nLet first term = a and common difference = d.\nStep 1 (Use S_n Formula for n = 7):\n(7/2)[2a + 6d] = 49 => 7(a + 3d) = 49 => a + 3d = 7 ...(1)\nStep 2 (Use S_n Formula for n = 17):\n(17/2)[2a + 16d] = 289 => 17(a + 8d) = 289 => a + 8d = 17 ...(2)\nStep 3 (Solve for a and d):\nSubtracting (1) from (2): 5d = 10 => d = 2.\nSubstituting d = 2 in (1): a + 6 = 7 => a = 1.\nStep 4 (Find S_n):\nS_n = (n/2)[2(1) + (n - 1)(2)] = (n/2)[2 + 2n - 2] = (n/2)(2n) = n².\nFinal Answer: The sum of the first n terms is n².",
+          "solution": "Sum of first n odd natural numbers 1 + 3 + 5 + ... equals n^2."
         }
       ]
     },
@@ -363,7 +720,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "All circles are:",
-          "options": ["Congruent", "Similar", "Equal", "Disjoint"],
+          "options": [
+            "Congruent",
+            "Similar",
+            "Equal",
+            "Disjoint"
+          ],
           "correctOptionIndex": 1,
           "answer": "Similar",
           "solution": "All circles have the same shape regardless of radius, so they are always similar (congruent only if radii are equal)."
@@ -373,7 +735,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "In triangle ABC, DE || BC. If AD = 1.5 cm, DB = 3 cm and AE = 1 cm, then EC is:",
-          "options": ["1.5 cm", "2 cm", "3 cm", "4.5 cm"],
+          "options": [
+            "1.5 cm",
+            "2 cm",
+            "3 cm",
+            "4.5 cm"
+          ],
           "correctOptionIndex": 1,
           "answer": "2 cm",
           "solution": "By Basic Proportionality Theorem (Thales Theorem), AD/DB = AE/EC => 1.5/3 = 1/EC => 1/2 = 1/EC => EC = 2 cm."
@@ -399,7 +766,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "A vertical pole of length 6 m casts a shadow 4 m long on the ground and at the same time a tower casts a shadow 28 m long. Find the height of the tower.",
-          "answer": "42 m",
+          "answer": "Given:\n• Height of vertical pole (AB) = 6 m, Shadow of pole (BC) = 4 m\n• Shadow of tower (EF) = 28 m, Let height of tower (DE) = h m\nStep 1 (Similarity of Triangles):\nAt the same time, Sun's rays make equal angles of elevation with the ground. Both pole and tower stand vertically at 90°.\nTherefore, ΔABC ~ ΔDEF (by AA similarity).\nStep 2 (Corresponding Sides Ratio):\nDE / AB = EF / BC => h / 6 = 28 / 4 => h = 6 × 7 = 42 m.\nFinal Answer: The height of the tower is 42 m.",
           "solution": "At the same time, sun's elevation is equal, forming similar right triangles. Ratio of heights = ratio of shadows => h/6 = 28/4 => h = 6 x 7 = 42 m."
         },
         {
@@ -407,7 +774,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "State the Basic Proportionality Theorem (Thales Theorem).",
-          "answer": "If a line is drawn parallel to one side of a triangle intersecting the other two sides in distinct points, the other two sides are divided in the same ratio.",
+          "answer": "Basic Proportionality Theorem (Thales Theorem):\n1. Statement: If a line is drawn parallel to one side of a triangle intersecting the other two sides in distinct points, then the other two sides are divided in the same ratio.\n2. Mathematical Expression: In ΔABC, if line DE || BC intersects side AB at point D and side AC at point E, then:\n   AD / DB = AE / EC.\n3. Diagram & Corollaries: Draw ΔABC with DE || BC (D on AB, E on AC). From BPT, we also obtain AD/AB = AE/AC and DB/AB = EC/AC.",
           "solution": "In triangle ABC, if a line DE || BC intersects AB at D and AC at E, then AD/DB = AE/EC."
         },
         {
@@ -415,8 +782,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Diagonals AC and BD of a trapezium ABCD with AB || DC intersect each other at O. Using similarity of triangles, show that OA/OC = OB/OD.",
-          "answer": "Proof using AA similarity of triangles AOB and COD.",
+          "answer": "Given: A trapezium ABCD in which AB || DC and diagonals AC and BD intersect at O.\nTo Prove: OA / OC = OB / OD.\nDiagram Note: Draw trapezium ABCD with top side AB parallel to bottom side DC; draw diagonals AC and BD crossing at O.\nProof:\nStep 1: In ΔAOB and ΔCOD:\n• ∠OAB = ∠OCD (Alternate interior angles since AB || DC and AC is transversal)\n• ∠OBA = ∠ODC (Alternate interior angles since AB || DC and BD is transversal)\n• ∠AOB = ∠COD (Vertically opposite angles)\nStep 2: Therefore, by AA similarity criterion, ΔAOB ~ ΔCOD.\nStep 3: Since corresponding sides of similar triangles are proportional:\nOA / OC = OB / OD. (Hence proved)",
           "solution": "In triangles AOB and COD, since AB || DC: angle OAB = angle OCD (alternate interior angles) and angle OBA = angle ODC (alternate interior angles). Also angle AOB = angle COD (vertically opposite). By AA similarity, triangle AOB ~ triangle COD. Therefore corresponding sides are proportional: OA/OC = OB/OD."
+        },
+        {
+          "id": "math_135",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "In triangle ABC, DE || BC. If AD = 3 cm, DB = 4 cm and AE = 6 cm, find EC.",
+          "answer": "8 cm",
+          "solution": "By BPT, AD/DB = AE/EC => 3/4 = 6/EC => EC = 8 cm."
+        },
+        {
+          "id": "math_136",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If triangle ABC ~ triangle DEF such that AB = 4 cm, DE = 6 cm and EF = 9 cm, then BC equals:",
+          "options": [
+            "6 cm",
+            "8 cm",
+            "9 cm",
+            "4.5 cm"
+          ],
+          "correctOptionIndex": 0,
+          "answer": "6 cm",
+          "solution": "AB/DE = BC/EF => 4/6 = BC/9 => BC = 36/6 = 6 cm."
+        },
+        {
+          "id": "math_137",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "All congruent triangles are similar, and all similar triangles are necessarily congruent.",
+          "answer": "False",
+          "solution": "Congruent triangles are always similar, but similar triangles need not have equal sides."
+        },
+        {
+          "id": "math_138",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "State the Converse of the Basic Proportionality Theorem (BPT).",
+          "answer": "Converse of BPT Statement:\n1. If a line divides any two sides of a triangle in the same ratio, then the line is parallel to the third side.\n2. Mathematically: In ΔABC, if line DE intersects AB at D and AC at E such that AD/DB = AE/EC, then DE || BC.",
+          "solution": "Used to prove parallelism from proportional intercepts."
+        },
+        {
+          "id": "math_139",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "ABCD is a trapezium with AB || DC. E and F are points on non-parallel sides AD and BC respectively such that EF is parallel to AB. Show that AE/ED = BF/FC.",
+          "answer": "Given: Trapezium ABCD with AB || DC and EF || AB => EF || DC.\nTo Prove: AE/ED = BF/FC.\nConstruction: Join AC intersecting EF at G.\nProof:\nStep 1: In ΔADC, EG || DC. By Basic Proportionality Theorem (BPT):\nAE / ED = AG / GC ...(1)\nStep 2: In ΔCAB, GF || AB. By BPT:\nCG / GA = CF / FB => AG / GC = BF / FC ...(2)\nStep 3: From (1) and (2): AE / ED = BF / FC.\nFinal Answer: Hence proved.",
+          "solution": "Standard 3-mark BPT application."
+        },
+        {
+          "id": "math_140",
+          "type": "LONG",
+          "marks": 4,
+          "question": "E is a point on the side AD produced of a parallelogram ABCD and BE intersects CD at F. Show that triangle ABE ~ triangle CFB.",
+          "answer": "Given: ABCD is a parallelogram; E lies on AD produced, BE intersects CD at F.\nTo Prove: ΔABE ~ ΔCFB.\nDiagram Note: Draw parallelogram ABCD, extend AD beyond D to E, join B to E cutting CD at F.\nProof:\nStep 1: In parallelogram ABCD, opposite angles are equal:\n∠A = ∠C (i.e., ∠BAE = ∠FCB).\nStep 2: Since AE || BC (opposite sides of parallelogram extended) and BE is a transversal:\n∠AEB = ∠CBF (Alternate interior angles).\nStep 3: Thus in ΔABE and ΔCFB, two pairs of corresponding angles are equal.\nBy AA similarity criterion, ΔABE ~ ΔCFB.\nFinal Answer: Hence proved.",
+          "solution": "AA similarity needs only two equal angle pairs."
+        },
+        {
+          "id": "math_141",
+          "type": "LONG",
+          "marks": 5,
+          "question": "State and prove the Basic Proportionality Theorem (Thales Theorem).",
+          "answer": "Statement:\nIf a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.\n\nGiven: In ΔABC, DE || BC intersects AB at D and AC at E.\nTo Prove: AD / DB = AE / EC.\nConstruction & Diagram Guide: Join BE and CD. Draw DM ⊥ AC and EN ⊥ AB.\n\nProof:\n1. Area(ΔADE) = (1/2) × AD × EN and Area(ΔBDE) = (1/2) × DB × EN.\n   Dividing: Area(ΔADE) / Area(ΔBDE) = AD / DB ...(1)\n2. Similarly, Area(ΔADE) = (1/2) × AE × DM and Area(ΔDEC) = (1/2) × EC × DM.\n   Dividing: Area(ΔADE) / Area(ΔDEC) = AE / EC ...(2)\n3. Note that ΔBDE and ΔDEC lie on the same base DE and between the same parallels DE and BC.\n   Therefore, Area(ΔBDE) = Area(ΔDEC) ...(3)\n4. From (1), (2) and (3): AD / DB = AE / EC.\nConclusion: Hence Proved (Thales Theorem).",
+          "solution": "Most important 5-mark Geometry theorem in MP Board Class 10."
         }
       ]
     },
@@ -430,7 +860,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The distance of the point P(3, 4) from the origin O(0, 0) is:",
-          "options": ["3", "4", "5", "7"],
+          "options": [
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
           "correctOptionIndex": 2,
           "answer": "5",
           "solution": "Distance from origin = sqrt(x^2 + y^2) = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5."
@@ -440,7 +875,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The midpoint of the line segment joining A(-2, 8) and B(-6, -4) is:",
-          "options": ["(-4, 2)", "(4, 2)", "(-4, -2)", "(-8, 4)"],
+          "options": [
+            "(-4, 2)",
+            "(4, 2)",
+            "(-4, -2)",
+            "(-8, 4)"
+          ],
           "correctOptionIndex": 0,
           "answer": "(-4, 2)",
           "solution": "Midpoint = ((-2 + (-6))/2, (8 + (-4))/2) = (-8/2, 4/2) = (-4, 2)."
@@ -466,7 +906,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Find the values of y for which the distance between the points P(2, -3) and Q(10, y) is 10 units.",
-          "answer": "y = 3 or y = -9",
+          "answer": "Given Points: P(2, -3) and Q(10, y); Distance PQ = 10 units.\nDistance Formula: PQ = sqrt((x2 - x1)² + (y2 - y1)²)\nStep 1 (Substitute & Square Both Sides):\n(10 - 2)² + (y - (-3))² = 10²\n=> 8² + (y + 3)² = 100\n=> 64 + (y + 3)² = 100 => (y + 3)² = 36.\nStep 2 (Solve for y):\nTaking square root: y + 3 = ±6\n• Case 1: y + 3 = 6 => y = 3\n• Case 2: y + 3 = -6 => y = -9\nFinal Answer: y = 3 or y = -9.",
           "solution": "PQ^2 = (10 - 2)^2 + (y + 3)^2 = 10^2 => 64 + (y + 3)^2 = 100 => (y + 3)^2 = 36 => y + 3 = +6 or -6 => y = 3 or y = -9."
         },
         {
@@ -474,7 +914,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Find a point on the y-axis which is equidistant from the points A(6, 5) and B(-4, 3).",
-          "answer": "(0, 9)",
+          "answer": "Step 1 (Assume Point on y-axis):\nAny point on the y-axis has x-coordinate 0. Let the required point be P(0, y).\nGiven: P(0, y) is equidistant from A(6, 5) and B(-4, 3), i.e., PA = PB => PA² = PB².\nStep 2 (Apply Distance Formula):\n(6 - 0)² + (5 - y)² = (-4 - 0)² + (3 - y)²\n=> 36 + (25 - 10y + y²) = 16 + (9 - 6y + y²)\n=> 61 - 10y + y² = 25 - 6y + y²\n=> 61 - 25 = 10y - 6y => 36 = 4y => y = 9.\nFinal Answer: The required point on the y-axis is (0, 9).",
           "solution": "Let the point on y-axis be P(0, y). Given PA = PB => PA^2 = PB^2 => (6 - 0)^2 + (5 - y)^2 = (-4 - 0)^2 + (3 - y)^2 => 36 + 25 - 10y + y^2 = 16 + 9 - 6y + y^2 => 61 - 10y = 25 - 6y => 36 = 4y => y = 9. Point is (0, 9)."
         },
         {
@@ -482,8 +922,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Find the ratio in which the line segment joining A(1, -5) and B(-4, 5) is divided by the x-axis. Also find the coordinates of the point of division.",
-          "answer": "Ratio is 1:1 and point of division is (-3/2, 0).",
+          "answer": "Given Points: A(1, -5) and B(-4, 5).\nStep 1 (Assume Ratio & Point on x-axis):\nAny point on the x-axis has y-coordinate 0. Let the point of division be P(x, 0) dividing AB in ratio k : 1.\nStep 2 (Use Section Formula for y-coordinate to Find Ratio):\ny = (m1*y2 + m2*y1) / (m1 + m2)\n0 = [k(5) + 1(-5)] / (k + 1) => 5k - 5 = 0 => k = 1.\nHence, the x-axis divides AB in the ratio 1 : 1.\nStep 3 (Find x-coordinate of P):\nx = [1(-4) + 1(1)] / (1 + 1) = (-4 + 1) / 2 = -3/2.\nFinal Answer: The ratio is 1 : 1 and the point of division is (-3/2, 0).",
           "solution": "Let x-axis cut AB at P(x, 0) in ratio k:1. Using section formula for y-coordinate: 0 = (5k + (-5)(1)) / (k + 1) => 5k - 5 = 0 => k = 1. So ratio = 1:1. For x-coordinate: x = (-4(1) + 1(1)) / (1 + 1) = -3/2. Point is (-3/2, 0)."
+        },
+        {
+          "id": "math_142",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Write the distance between two points (x1, y1) and (x2, y2).",
+          "answer": "sqrt((x2 - x1)^2 + (y2 - y1)^2)",
+          "solution": "Derived using Pythagoras Theorem on the coordinate plane."
+        },
+        {
+          "id": "math_143",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The distance of the point P(-6, 8) from the origin is:",
+          "options": [
+            "8",
+            "2sqrt(7)",
+            "10",
+            "6"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "10",
+          "solution": "sqrt((-6)^2 + 8^2) = sqrt(36 + 64) = sqrt(100) = 10."
+        },
+        {
+          "id": "math_144",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The coordinates of the centroid of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) are _____.",
+          "answer": "((x1 + x2 + x3)/3, (y1 + y2 + y3)/3)",
+          "solution": "Centroid is the concurrency point of medians."
+        },
+        {
+          "id": "math_145",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the coordinates of point A, where AB is the diameter of a circle whose centre is (2, -3) and B is (1, 4).",
+          "answer": "Given: Centre O(2, -3) is the midpoint of diameter AB, with B(1, 4). Let A = (x, y).\nMidpoint Formula: ((x + 1)/2, (y + 4)/2) = (2, -3)\n• (x + 1)/2 = 2 => x + 1 = 4 => x = 3\n• (y + 4)/2 = -3 => y + 4 = -6 => y = -10\nFinal Answer: Coordinates of A are (3, -10).",
+          "solution": "Centre of circle bisects every diameter."
+        },
+        {
+          "id": "math_146",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find a relation between x and y such that the point (x, y) is equidistant from (3, 6) and (-3, 4).",
+          "answer": "Let P(x, y) be equidistant from A(3, 6) and B(-3, 4). Then PA = PB => PA² = PB².\nStep 1 (Apply Distance Formula):\n(x - 3)² + (y - 6)² = (x + 3)² + (y - 4)²\nStep 2 (Expand & Simplify):\n(x² - 6x + 9) + (y² - 12y + 36) = (x² + 6x + 9) + (y² - 8y + 16)\n-6x - 12y + 45 = 6x - 8y + 25\n=> 12x + 4y - 20 = 0\nDividing by 4: 3x + y - 5 = 0.\nFinal Answer: The required relation is 3x + y - 5 = 0.",
+          "solution": "Represents the perpendicular bisector of segment AB."
+        },
+        {
+          "id": "math_147",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the coordinates of the points of trisection of the line segment joining (4, -1) and (-2, -3).",
+          "answer": "Let A(4, -1) and B(-2, -3). Let P and Q be the points of trisection so AP = PQ = QB.\nStep 1 (Point P divides AB in ratio 1 : 2):\nUsing Section Formula:\nx = [1(-2) + 2(4)] / (1 + 2) = (-2 + 8)/3 = 6/3 = 2\ny = [1(-3) + 2(-1)] / (1 + 2) = (-3 - 2)/3 = -5/3\nSo P = (2, -5/3).\nStep 2 (Point Q divides AB in ratio 2 : 1):\nx = [2(-2) + 1(4)] / 3 = (-4 + 4)/3 = 0\ny = [2(-3) + 1(-1)] / 3 = (-6 - 1)/3 = -7/3\nSo Q = (0, -7/3).\nFinal Answer: The points of trisection are (2, -5/3) and (0, -7/3).",
+          "solution": "Trisection cuts a segment in ratios 1:2 and 2:1."
+        },
+        {
+          "id": "math_148",
+          "type": "LONG",
+          "marks": 4,
+          "question": "If (1, 2), (4, y), (x, 6) and (3, 5) are the vertices of a parallelogram taken in order, find x and y.",
+          "answer": "Let vertices in order be A(1, 2), B(4, y), C(x, 6), D(3, 5).\nProperty Used: Diagonals of a parallelogram bisect each other.\nTherefore, Midpoint of AC = Midpoint of BD.\nStep 1 (Midpoint Formula):\nMidpoint of AC = ((1 + x)/2, (2 + 6)/2) = ((1 + x)/2, 4)\nMidpoint of BD = ((4 + 3)/2, (y + 5)/2) = (7/2, (y + 5)/2)\nStep 2 (Equate Coordinates):\n• (1 + x)/2 = 7/2 => 1 + x = 7 => x = 6\n• (y + 5)/2 = 4 => y + 5 = 8 => y = 3\nFinal Answer: x = 6 and y = 3.",
+          "solution": "Diagonal bisection gives linear equations immediately."
         }
       ]
     },
@@ -497,7 +1000,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The value of 9 sec^2 A - 9 tan^2 A is:",
-          "options": ["1", "9", "8", "0"],
+          "options": [
+            "1",
+            "9",
+            "8",
+            "0"
+          ],
           "correctOptionIndex": 1,
           "answer": "9",
           "solution": "9(sec^2 A - tan^2 A) = 9(1) = 9, using identity 1 + tan^2 A = sec^2 A."
@@ -507,7 +1015,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If sin A = 3/4, then cos A equals:",
-          "options": ["sqrt(7)/4", "4/3", "sqrt(7)/3", "1/4"],
+          "options": [
+            "sqrt(7)/4",
+            "4/3",
+            "sqrt(7)/3",
+            "1/4"
+          ],
           "correctOptionIndex": 0,
           "answer": "sqrt(7)/4",
           "solution": "cos A = sqrt(1 - sin^2 A) = sqrt(1 - 9/16) = sqrt(7/16) = sqrt(7)/4."
@@ -533,7 +1046,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Evaluate: 2 tan^2 45 deg + cos^2 30 deg - sin^2 60 deg.",
-          "answer": "2",
+          "answer": "Expression: 2 tan² 45° + cos² 30° - sin² 60°\nStep 1 (Standard Trigonometric Values):\n• tan 45° = 1\n• cos 30° = sqrt(3) / 2\n• sin 60° = sqrt(3) / 2\nStep 2 (Substitute & Simplify):\n= 2(1)² + (sqrt(3)/2)² - (sqrt(3)/2)²\n= 2(1) + 3/4 - 3/4 = 2.\nFinal Answer: 2.",
           "solution": "tan 45 = 1, cos 30 = sqrt(3)/2, sin 60 = sqrt(3)/2. Expression = 2(1)^2 + (sqrt(3)/2)^2 - (sqrt(3)/2)^2 = 2 + 3/4 - 3/4 = 2."
         },
         {
@@ -541,7 +1054,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "If tan(A + B) = sqrt(3) and tan(A - B) = 1/sqrt(3), 0 < A + B <= 90 deg, A > B, find A and B.",
-          "answer": "A = 45 degrees, B = 15 degrees",
+          "answer": "Given:\n• tan(A + B) = sqrt(3)\n• tan(A - B) = 1/sqrt(3), where 0° < A + B <= 90° and A > B.\nStep 1 (Form Linear Equations):\nSince tan 60° = sqrt(3), A + B = 60° ...(1)\nSince tan 30° = 1/sqrt(3), A - B = 30° ...(2)\nStep 2 (Solve for A and B):\nAdding (1) and (2): (A + B) + (A - B) = 60° + 30° => 2A = 90° => A = 45°.\nSubstituting A = 45° in (1): 45° + B = 60° => B = 15°.\nFinal Answer: A = 45° and B = 15°.",
           "solution": "tan(A + B) = sqrt(3) = tan 60 => A + B = 60 ...(1). tan(A - B) = 1/sqrt(3) = tan 30 => A - B = 30 ...(2). Adding (1) and (2): 2A = 90 => A = 45 deg. Then B = 60 - 45 = 15 deg."
         },
         {
@@ -549,7 +1062,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Given 15 cot A = 8, find sin A and sec A.",
-          "answer": "sin A = 15/17, sec A = 17/8",
+          "answer": "Given: 15 cot A = 8 => cot A = 8 / 15.\nStep 1 (Right Triangle Ratios):\nIn a right-angled ΔABC right-angled at B, cot A = Adjacent / Opposite = AB / BC = 8 / 15.\nLet AB = 8k and BC = 15k (where k is a positive constant).\nStep 2 (Find Hypotenuse AC by Pythagoras Theorem):\nAC² = AB² + BC² = (8k)² + (15k)² = 64k² + 225k² = 289k²\n=> AC = sqrt(289k²) = 17k.\nStep 3 (Calculate sin A and sec A):\n• sin A = Opposite / Hypotenuse = 15k / 17k = 15/17\n• sec A = Hypotenuse / Adjacent = 17k / 8k = 17/8\nFinal Answer: sin A = 15/17 and sec A = 17/8.",
           "solution": "cot A = 8/15 = Adjacent/Opposite. Let Adjacent = 8k, Opposite = 15k. Hypotenuse = sqrt((8k)^2 + (15k)^2) = sqrt(64k^2 + 225k^2) = sqrt(289k^2) = 17k. Therefore sin A = 15k/17k = 15/17 and sec A = 17k/8k = 17/8."
         },
         {
@@ -557,8 +1070,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Prove that: (cosec theta - cot theta)^2 = (1 - cos theta)/(1 + cos theta).",
-          "answer": "Identity proved by converting into sin theta and cos theta.",
+          "answer": "To Prove: (cosec θ - cot θ)² = (1 - cos θ) / (1 + cos θ)\nProof:\nStep 1 (Start with LHS and express in sin θ, cos θ):\nLHS = (cosec θ - cot θ)²\n    = (1/sin θ - cos θ/sin θ)²\n    = [(1 - cos θ) / sin θ]²\n    = (1 - cos θ)² / sin² θ\nStep 2 (Apply Identity sin² θ = 1 - cos² θ):\nLHS = (1 - cos θ)² / (1 - cos² θ)\nStep 3 (Factorise Denominator using a² - b² = (a - b)(a + b)):\nLHS = (1 - cos θ)(1 - cos θ) / [(1 - cos θ)(1 + cos θ)]\nCancelling (1 - cos θ) (for cos θ ≠ 1):\nLHS = (1 - cos θ) / (1 + cos θ) = RHS.\nFinal Answer: Hence proved.",
           "solution": "LHS = (1/sin theta - cos theta/sin theta)^2 = ((1 - cos theta)/sin theta)^2 = (1 - cos theta)^2 / sin^2 theta. Since sin^2 theta = 1 - cos^2 theta = (1 - cos theta)(1 + cos theta), LHS = (1 - cos theta)^2 / [(1 - cos theta)(1 + cos theta)] = (1 - cos theta)/(1 + cos theta) = RHS."
+        },
+        {
+          "id": "math_149",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Write the value of sec^2 A - tan^2 A for 0 <= A < 90 deg.",
+          "answer": "1",
+          "solution": "Fundamental identity: 1 + tan^2 A = sec^2 A."
+        },
+        {
+          "id": "math_150",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "(1 + tan theta + sec theta)(1 + cot theta - cosec theta) equals:",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "-1"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "2",
+          "solution": "Convert to sin & cos: ((cos+sin+1)/cos)((sin+cos-1)/sin) = ((sin+cos)^2 - 1)/(sin cos) = 2."
+        },
+        {
+          "id": "math_151",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The value of cos 0° + sin 90° is _____.",
+          "answer": "2",
+          "solution": "cos 0° = 1 and sin 90° = 1 => 1 + 1 = 2."
+        },
+        {
+          "id": "math_152",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Evaluate: sin 60° cos 30° + sin 30° cos 60°.",
+          "answer": "Standard Values: sin 60° = sqrt(3)/2, cos 30° = sqrt(3)/2, sin 30° = 1/2, cos 60° = 1/2.\nSubstitution:\n= (sqrt(3)/2)(sqrt(3)/2) + (1/2)(1/2)\n= 3/4 + 1/4 = 4/4 = 1.\nFinal Answer: 1.",
+          "solution": "Identity note: sin(60° + 30°) = sin 90° = 1."
+        },
+        {
+          "id": "math_153",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Prove that: cos A / (1 + sin A) + (1 + sin A) / cos A = 2 sec A.",
+          "answer": "LHS = cos A / (1 + sin A) + (1 + sin A) / cos A\nStep 1 (Take LCM):\nLHS = [cos² A + (1 + sin A)²] / [cos A (1 + sin A)]\nStep 2 (Expand Numerator):\nLHS = [cos² A + 1 + 2 sin A + sin² A] / [cos A (1 + sin A)]\nSince sin² A + cos² A = 1:\nLHS = (1 + 1 + 2 sin A) / [cos A (1 + sin A)] = 2(1 + sin A) / [cos A (1 + sin A)]\nStep 3 (Cancel Common Factor (1 + sin A)):\nLHS = 2 / cos A = 2 sec A = RHS.\nFinal Answer: Hence proved.",
+          "solution": "Uses sin^2 A + cos^2 A = 1."
+        },
+        {
+          "id": "math_154",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Prove that: sqrt((1 + sin A) / (1 - sin A)) = sec A + tan A.",
+          "answer": "To Prove: sqrt((1 + sin A) / (1 - sin A)) = sec A + tan A (for acute angle A).\nStep 1 (Rationalise inside Square Root):\nMultiply numerator and denominator by (1 + sin A):\nLHS = sqrt([(1 + sin A)(1 + sin A)] / [(1 - sin A)(1 + sin A)])\n    = sqrt((1 + sin A)² / (1 - sin² A))\nStep 2 (Use 1 - sin² A = cos² A):\nLHS = sqrt((1 + sin A)² / cos² A)\n    = (1 + sin A) / cos A\nStep 3 (Split Terms):\nLHS = 1/cos A + sin A/cos A = sec A + tan A = RHS.\nFinal Answer: Hence proved.",
+          "solution": "High-frequency MP Board trigonometric identity."
+        },
+        {
+          "id": "math_155",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Prove that: (sin A + cosec A)^2 + (cos A + sec A)^2 = 7 + tan^2 A + cot^2 A.",
+          "answer": "LHS = (sin A + cosec A)² + (cos A + sec A)²\nStep 1 (Expand Both Squares):\nLHS = (sin² A + 2 sin A cosec A + cosec² A) + (cos² A + 2 cos A sec A + sec² A)\nStep 2 (Use Reciprocal Identities: sin A·cosec A = 1, cos A·sec A = 1):\nLHS = (sin² A + cos² A) + 2(1) + 2(1) + cosec² A + sec² A\nStep 3 (Use sin² A + cos² A = 1, cosec² A = 1 + cot² A, sec² A = 1 + tan² A):\nLHS = 1 + 2 + 2 + (1 + cot² A) + (1 + tan² A)\n    = (1 + 2 + 2 + 1 + 1) + tan² A + cot² A\n    = 7 + tan² A + cot² A = RHS.\nFinal Answer: Hence proved.",
+          "solution": "Combines all three fundamental trigonometric identities."
         }
       ]
     },
@@ -572,7 +1148,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The angle of elevation of the top of a tower from a point 30 m away from its foot is 30 degrees. The height of the tower is:",
-          "options": ["10sqrt(3) m", "30sqrt(3) m", "15 m", "10 m"],
+          "options": [
+            "10sqrt(3) m",
+            "30sqrt(3) m",
+            "15 m",
+            "10 m"
+          ],
           "correctOptionIndex": 0,
           "answer": "10sqrt(3) m",
           "solution": "tan 30 = h/30 => 1/sqrt(3) = h/30 => h = 30/sqrt(3) = 10sqrt(3) m."
@@ -598,7 +1179,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "A kite is flying at a height of 60 m above the ground. The string attached to the kite makes an angle of 60 degrees with the ground. Find the length of the string, assuming no slack.",
-          "answer": "40sqrt(3) m",
+          "answer": "Given:\n• Height of kite above ground (AB) = 60 m\n• Angle made by string with ground (∠ACB) = 60°\nDiagram Note: Right triangle ABC right-angled at B, with A = kite, B = point on ground below kite, C = observer holding string; hypotenuse AC = length of string.\nStep 1 (Apply Trigonometric Ratio):\nIn right ΔABC: sin 60° = Opposite / Hypotenuse = AB / AC\n=> sqrt(3)/2 = 60 / AC\n=> AC = 120 / sqrt(3) = (120 × sqrt(3)) / 3 = 40sqrt(3) m.\nFinal Answer: The length of the string is 40sqrt(3) m (approx. 69.28 m).",
           "solution": "sin 60 = 60 / L => sqrt(3)/2 = 60 / L => L = 120 / sqrt(3) = 40sqrt(3) m."
         },
         {
@@ -606,7 +1187,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "A tree breaks due to storm and the broken part bends so that the top of the tree touches the ground making an angle 30 degrees with it. The distance between the foot of the tree to the point where the top touches the ground is 8 m. Find the height of the tree.",
-          "answer": "8sqrt(3) m",
+          "answer": "Given:\n• Distance from foot of tree to touching point (BC) = 8 m\n• Angle made by broken part with ground (∠ACB) = 30°\nDiagram Note: Let original tree be DB; it breaks at A, so broken part AD becomes hypotenuse AC touching ground at C, forming right ΔABC right-angled at B.\nStep 1 (Find Standing Height AB):\nIn right ΔABC: tan 30° = AB / BC\n=> 1/sqrt(3) = AB / 8 => AB = 8/sqrt(3) m.\nStep 2 (Find Broken Length AC):\ncos 30° = BC / AC => sqrt(3)/2 = 8 / AC => AC = 16/sqrt(3) m.\nStep 3 (Total Height of Tree):\nTotal Height = AB + AC = 8/sqrt(3) + 16/sqrt(3) = 24/sqrt(3) = (24sqrt(3))/3 = 8sqrt(3) m.\nFinal Answer: The height of the tree is 8sqrt(3) m.",
           "solution": "Let standing part = x and bent part = y. tan 30 = x/8 => x = 8/sqrt(3) m. cos 30 = 8/y => sqrt(3)/2 = 8/y => y = 16/sqrt(3) m. Total height = x + y = 24/sqrt(3) = 8sqrt(3) m."
         },
         {
@@ -614,8 +1195,63 @@
           "type": "LONG",
           "marks": 4,
           "question": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60 degrees and the angle of depression of its foot is 45 degrees. Determine the height of the tower.",
-          "answer": "7(sqrt(3) + 1) m",
+          "answer": "Given:\n• Height of building (AB) = 7 m\n• Angle of elevation of top of tower (∠CAE) = 60°\n• Angle of depression of foot of tower (∠EAD) = 45°\nDiagram Note: Vertical building AB (7 m) opposite taller cable tower CD; AE ⊥ CD at E so ABDE is a rectangle (ED = AB = 7 m, AE = BD).\nStep 1 (Find Horizontal Distance AE):\nIn right ΔAED, ∠ADE = ∠EAD = 45° (alternate interior angles).\ntan 45° = ED / AE => 1 = 7 / AE => AE = 7 m.\nStep 2 (Find Upper Tower Height CE):\nIn right ΔCEA: tan 60° = CE / AE => sqrt(3) = CE / 7 => CE = 7sqrt(3) m.\nStep 3 (Find Total Tower Height CD):\nCD = CE + ED = 7sqrt(3) + 7 = 7(sqrt(3) + 1) m.\nFinal Answer: Height of the cable tower is 7(sqrt(3) + 1) m.",
           "solution": "Let building AB = 7 m and tower CD. Draw AE perpendicular to CD, so ED = 7 m. In right triangle AED, angle EAD = 45 deg => tan 45 = ED/AE => 1 = 7/AE => AE = 7 m. In right triangle CEA, tan 60 = CE/AE => sqrt(3) = CE/7 => CE = 7sqrt(3) m. Total height CD = CE + ED = 7sqrt(3) + 7 = 7(sqrt(3) + 1) m."
+        },
+        {
+          "id": "math_156",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "When an object is below the horizontal level of the observer's eye, which angle is formed with the line of sight?",
+          "answer": "Angle of depression",
+          "solution": "Measured downwards from horizontal eye level."
+        },
+        {
+          "id": "math_157",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the shadow of a tower is sqrt(3) times its height, then the angle of elevation of the Sun is:",
+          "options": [
+            "60 degrees",
+            "45 degrees",
+            "30 degrees",
+            "90 degrees"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "30 degrees",
+          "solution": "tan theta = h / (sqrt(3)h) = 1/sqrt(3) => theta = 30 degrees."
+        },
+        {
+          "id": "math_158",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "A circus artist is climbing a 20 m long rope, tightly stretched from the top of a vertical pole to the ground making an angle of 30° with the ground. Find the height of the pole.",
+          "answer": "Given: Length of rope (AC) = 20 m, Angle with ground (∠ACB) = 30°.\nIn right ΔABC (right-angled at B, pole AB):\nsin 30° = AB / AC => 1/2 = AB / 20 => AB = 10 m.\nFinal Answer: The height of the pole is 10 m.",
+          "solution": "Use sin ratio when opposite side and hypotenuse are involved."
+        },
+        {
+          "id": "math_159",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Two poles of equal heights are standing opposite each other on either side of an 80 m wide road. From a point between them on the road, the angles of elevation of their tops are 60° and 30°. Find the height of the poles and distance of the point from the poles.",
+          "answer": "Let equal poles be AB and CD of height h m, separated by BD = 80 m.\nLet point P lie on BD with BP = x m => PD = (80 - x) m.\nStep 1 (In right ΔABP, ∠APB = 60°):\ntan 60° = h / x => h = x sqrt(3) ...(1)\nStep 2 (In right ΔCDP, ∠CPD = 30°):\ntan 30° = h / (80 - x) => 1/sqrt(3) = (x sqrt(3)) / (80 - x)\n=> 80 - x = 3x => 4x = 80 => x = 20 m.\nStep 3 (Find Height and Other Distance):\nPD = 80 - 20 = 60 m; Height h = 20sqrt(3) m.\nFinal Answer: Height of each pole = 20sqrt(3) m; distances from poles = 20 m and 60 m.",
+          "solution": "Draw two equal vertical poles AB and CD on opposite sides of road BD."
+        },
+        {
+          "id": "math_160",
+          "type": "LONG",
+          "marks": 4,
+          "question": "As observed from the top of a 75 m high lighthouse from sea-level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side of the lighthouse, find the distance between the two ships.",
+          "answer": "Given: Height of lighthouse (AB) = 75 m; Ships at C (angle 45°) and D (angle 30°).\nStep 1 (In right ΔABC, ∠ACB = 45°):\ntan 45° = AB / BC => 1 = 75 / BC => BC = 75 m.\nStep 2 (In right ΔABD, ∠ADB = 30°):\ntan 30° = AB / BD => 1/sqrt(3) = 75 / BD => BD = 75sqrt(3) m.\nStep 3 (Distance Between Ships CD):\nCD = BD - BC = 75sqrt(3) - 75 = 75(sqrt(3) - 1) m.\nFinal Answer: Distance between the two ships is 75(sqrt(3) - 1) m.",
+          "solution": "Closer ship has larger angle of depression (45°)."
+        },
+        {
+          "id": "math_161",
+          "type": "LONG",
+          "marks": 5,
+          "question": "A 1.5 m tall boy is standing at some distance from a 30 m tall building. The angle of elevation from his eyes to the top of the building increases from 30° to 60° as he walks towards the building. Find the distance he walked towards the building.",
+          "answer": "Given:\n• Total height of building = 30 m; Height of boy = 1.5 m.\n• Effective vertical height above boy's eye level (AB) = 30 - 1.5 = 28.5 m.\nDiagram Note: Draw horizontal eye-level line from initial position D through C to wall B (∠ADB = 30°, ∠ACB = 60°, AB = 28.5 m).\nStep 1 (In right ΔABC, closer position C):\ntan 60° = AB / BC => sqrt(3) = 28.5 / BC => BC = 28.5 / sqrt(3) m.\nStep 2 (In right ΔABD, initial position D):\ntan 30° = AB / BD => 1/sqrt(3) = 28.5 / BD => BD = 28.5 sqrt(3) m.\nStep 3 (Distance Walked DC = BD - BC):\nDC = 28.5 sqrt(3) - 28.5/sqrt(3) = 28.5 × (3 - 1) / sqrt(3) = 57 / sqrt(3) = (57 sqrt(3)) / 3 = 19 sqrt(3) m.\nFinal Answer: The boy walked 19sqrt(3) m towards the building.",
+          "solution": "Subtract observer height (1.5 m) before computing ratios."
         }
       ]
     },
@@ -629,7 +1265,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "How many tangents can a circle have?",
-          "options": ["1", "2", "4", "Infinitely many"],
+          "options": [
+            "1",
+            "2",
+            "4",
+            "Infinitely many"
+          ],
           "correctOptionIndex": 3,
           "answer": "Infinitely many",
           "solution": "A circle consists of infinitely many points, and one tangent can be drawn at each point on the circle."
@@ -639,7 +1280,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. The radius of the circle is:",
-          "options": ["7 cm", "12 cm", "15 cm", "24.5 cm"],
+          "options": [
+            "7 cm",
+            "12 cm",
+            "15 cm",
+            "24.5 cm"
+          ],
           "correctOptionIndex": 0,
           "answer": "7 cm",
           "solution": "Radius OP is perpendicular to tangent PQ. By Pythagoras theorem: r = sqrt(25^2 - 24^2) = sqrt(625 - 576) = sqrt(49) = 7 cm."
@@ -665,7 +1311,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "If tangents PA and PB from a point P to a circle with centre O are inclined to each other at angle of 80 degrees, then find angle POA.",
-          "answer": "50 degrees",
+          "answer": "Given: PA and PB are tangents from P to circle with centre O, and ∠APB = 80°.\nStep 1 (Use Tangent-Radius Property):\nSince radius is perpendicular to tangent at point of contact, ∠OAP = 90° and ∠OBP = 90°.\nStep 2 (Find ∠AOB & ∠POA):\nIn quadrilateral OAPB, sum of angles = 360° => ∠AOB = 360° - (90° + 90° + 80°) = 100°.\nSince ΔOAP ≅ ΔOBP (RHS congruence), ∠POA = ∠POB = 100° / 2 = 50°.\nFinal Answer: ∠POA = 50°.",
           "solution": "In quadrilateral OAPB, angle A = angle B = 90 deg. So angle AOB = 180 - 80 = 100 deg. Triangles OAP and OBP are congruent, so angle POA = 100/2 = 50 degrees."
         },
         {
@@ -673,7 +1319,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
-          "answer": "8 cm",
+          "answer": "Given:\n• Radius of larger circle (OA) = 5 cm\n• Radius of smaller concentric circle (OP) = 3 cm\nDiagram Note: Draw two concentric circles with centre O. Draw chord AB of larger circle tangent to smaller circle at P; join OA and OP.\nStep 1 (Perpendicular Property):\nSince AB is tangent to the smaller circle at P, OP ⊥ AB. In the larger circle, perpendicular from centre to chord bisects the chord => AP = PB.\nStep 2 (Pythagoras Theorem in Right ΔOPA):\nOA² = OP² + AP² => 5² = 3² + AP² => AP² = 25 - 9 = 16 => AP = 4 cm.\nStep 3 (Find Chord Length AB):\nAB = 2 × AP = 2 × 4 = 8 cm.\nFinal Answer: The length of the chord is 8 cm.",
           "solution": "Let AB be the chord of the larger circle (R = 5 cm) touching the smaller circle (r = 3 cm) at P. OP is perpendicular to AB, so P is the midpoint of AB. AP = sqrt(5^2 - 3^2) = sqrt(25 - 9) = sqrt(16) = 4 cm. Hence AB = 2 x 4 = 8 cm."
         },
         {
@@ -681,8 +1327,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
-          "answer": "Proof using RHS congruence of two right triangles.",
+          "answer": "Theorem: The lengths of tangents drawn from an external point to a circle are equal.\nGiven: A circle with centre O, an external point P, and two tangents PQ and PR touching the circle at Q and R.\nTo Prove: PQ = PR.\nConstruction: Join OQ, OR and OP. (Draw circle centre O, external point P outside, tangents PQ and PR meeting circle at Q and R.)\nProof:\nStep 1: Since the tangent at any point is perpendicular to the radius through the point of contact:\n∠OQP = ∠ORP = 90°.\nStep 2: In right-angled ΔOQP and ΔORP:\n• OQ = OR (Radii of the same circle)\n• OP = OP (Common hypotenuse)\n• ∠OQP = ∠ORP = 90°\nStep 3: By RHS congruence criterion, ΔOQP ≅ ΔORP.\nStep 4: Therefore, PQ = PR (by CPCT).\nFinal Answer: Hence proved.",
           "solution": "Let PQ and PR be tangents from external point P to a circle with centre O. Join OQ, OR and OP. Since radius is perpendicular to tangent, angle OQP = angle ORP = 90 deg. In right triangles OQP and ORP: OQ = OR (radii), OP = OP (common hypotenuse). By RHS congruence, triangle OQP is congruent to triangle ORP. Hence PQ = PR (CPCT)."
+        },
+        {
+          "id": "math_162",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "How many parallel tangents can a circle have at most?",
+          "answer": "Two",
+          "solution": "Drawn at the two endpoints of any diameter."
+        },
+        {
+          "id": "math_163",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at a point Q so that OQ = 12 cm. Length PQ is:",
+          "options": [
+            "12 cm",
+            "13 cm",
+            "8.5 cm",
+            "sqrt(119) cm"
+          ],
+          "correctOptionIndex": 3,
+          "answer": "sqrt(119) cm",
+          "solution": "Angle OPQ = 90° => PQ = sqrt(OQ^2 - OP^2) = sqrt(144 - 25) = sqrt(119) cm."
+        },
+        {
+          "id": "math_164",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "The common point of a tangent to a circle and the circle is called the point of contact.",
+          "answer": "True",
+          "solution": "Tangent meets circle at exactly one point of contact."
+        },
+        {
+          "id": "math_165",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+          "answer": "Let AB be a diameter of circle with centre O, and PQ, RS be tangents at A and B respectively.\nStep 1: Since radius is perpendicular to tangent at point of contact:\n∠OAP = 90° and ∠OBS = 90°.\nStep 2: Therefore, ∠BAP = ∠ABS = 90°, which are equal alternate interior angles for lines PQ and RS with transversal AB.\nHence, PQ || RS.\nFinal Answer: Hence proved.",
+          "solution": "Equal alternate interior angles (90°) imply parallel lines."
+        },
+        {
+          "id": "math_166",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A quadrilateral ABCD is drawn to circumscribe a circle. Prove that AB + CD = AD + BC.",
+          "answer": "Given: Quadrilateral ABCD circumscribes a circle touching sides AB, BC, CD, DA at P, Q, R, S respectively.\nProperty Used: Tangents from an external point to a circle are equal.\nStep 1 (Write Equal Tangent Pairs):\n• AP = AS ...(1)\n• BP = BQ ...(2)\n• CR = CQ ...(3)\n• DR = DS ...(4)\nStep 2 (Add Equations 1 to 4):\n(AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ)\n=> AB + CD = AD + BC.\nFinal Answer: Hence proved.",
+          "solution": "Key Theorem 10.2 application."
+        },
+        {
+          "id": "math_167",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Prove that the parallelogram circumscribing a circle is a rhombus.",
+          "answer": "Given: Parallelogram ABCD circumscribes a circle touching sides AB, BC, CD, DA at P, Q, R, S.\nTo Prove: ABCD is a rhombus (all four sides equal).\nProof:\n1. Using tangents from external points: AP = AS, BP = BQ, CR = CQ, DR = DS.\n2. Adding all four: AB + CD = AD + BC ...(1)\n3. Since ABCD is a parallelogram, opposite sides are equal: AB = CD and BC = AD ...(2)\n4. Substituting (2) in (1): 2AB = 2BC => AB = BC.\n5. Therefore, AB = BC = CD = DA, meaning all sides of parallelogram ABCD are equal.\nFinal Answer: Hence, parallelogram ABCD is a rhombus.",
+          "solution": "A parallelogram with adjacent sides equal is a rhombus."
+        },
+        {
+          "id": "math_168",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line-segment joining the points of contact at the centre.",
+          "answer": "Given: Circle with centre O; PA and PB are two tangents from external point P touching circle at A and B.\nTo Prove: ∠APB + ∠AOB = 180°.\nDiagram Guide: Draw circle centre O, external point P outside, radii OA and OB joined to points of contact forming quadrilateral OAPB.\nProof:\n1. Since a tangent is perpendicular to the radius through the point of contact:\n   OA ⊥ PA => ∠OAP = 90°\n   OB ⊥ PB => ∠OBP = 90°\n2. In quadrilateral OAPB, sum of all interior angles = 360°:\n   ∠OAP + ∠APB + ∠OBP + ∠AOB = 360°\n3. Substituting ∠OAP = 90° and ∠OBP = 90°:\n   90° + ∠APB + 90° + ∠AOB = 360°\n   => ∠APB + ∠AOB = 360° - 180° = 180°.\nConclusion: Since their sum is 180°, the two angles are supplementary. Hence proved.",
+          "solution": "Cyclic angle property of quadrilateral OAPB."
         }
       ]
     },
@@ -696,7 +1405,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Area of a sector of angle p (in degrees) of a circle with radius R is:",
-          "options": ["(p/180) x 2piR", "(p/180) x piR^2", "(p/360) x 2piR", "(p/720) x 2piR^2"],
+          "options": [
+            "(p/180) x 2piR",
+            "(p/180) x piR^2",
+            "(p/360) x 2piR",
+            "(p/720) x 2piR^2"
+          ],
           "correctOptionIndex": 3,
           "answer": "(p/720) x 2piR^2",
           "solution": "(p/720) x 2piR^2 simplifies to (p/360) x piR^2, which is the standard formula for sector area."
@@ -706,7 +1420,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Find the area of a sector of a circle with radius 6 cm if angle of the sector is 60 degrees (use pi = 22/7).",
-          "options": ["132/7 sq cm", "66/7 sq cm", "122/7 sq cm", "44/7 sq cm"],
+          "options": [
+            "132/7 sq cm",
+            "66/7 sq cm",
+            "122/7 sq cm",
+            "44/7 sq cm"
+          ],
           "correctOptionIndex": 0,
           "answer": "132/7 sq cm",
           "solution": "Area = (60/360) x (22/7) x 6 x 6 = (1/6) x (22/7) x 36 = 132/7 sq cm."
@@ -732,7 +1451,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Find the area of a quadrant of a circle whose circumference is 22 cm (use pi = 22/7).",
-          "answer": "77/8 sq cm (9.625 sq cm)",
+          "answer": "Given: Circumference of circle (C) = 22 cm, π = 22/7.\nStep 1 (Find Radius r):\nC = 2πr => 22 = 2 × (22/7) × r => r = 7/2 cm = 3.5 cm.\nStep 2 (Area of Quadrant, θ = 90°):\nArea = (1/4)πr² = (1/4) × (22/7) × (7/2) × (7/2) = 77/8 cm² = 9.625 cm².\nFinal Answer: Area of the quadrant is 77/8 cm² (or 9.625 cm²).",
           "solution": "2 x (22/7) x r = 22 => r = 7/2 cm. Area of quadrant = (1/4) x (22/7) x (7/2) x (7/2) = 77/8 sq cm = 9.625 sq cm."
         },
         {
@@ -740,7 +1459,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "In a circle of radius 21 cm, an arc subtends an angle of 60 degrees at the centre. Find the length of the arc and area of the sector formed by the arc.",
-          "answer": "Arc length = 22 cm, Area of sector = 231 sq cm",
+          "answer": "Given: Radius (r) = 21 cm, Central angle (θ) = 60°, π = 22/7.\nStep 1 (Length of Arc):\nFormula: l = (θ / 360°) × 2πr\nl = (60° / 360°) × 2 × (22/7) × 21 = (1/6) × 132 = 22 cm.\nStep 2 (Area of Sector):\nFormula: Area = (θ / 360°) × πr²\nArea = (60° / 360°) × (22/7) × 21 × 21 = (1/6) × 1386 = 231 cm².\nFinal Answer: Length of arc = 22 cm; Area of sector = 231 cm².",
           "solution": "Arc length = (60/360) x 2 x (22/7) x 21 = (1/6) x 132 = 22 cm. Area of sector = (60/360) x (22/7) x 21 x 21 = (1/6) x 1386 = 231 sq cm."
         },
         {
@@ -748,8 +1467,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the corresponding minor segment (use pi = 3.14).",
-          "answer": "28.5 sq cm",
+          "answer": "Given: Radius (r) = 10 cm, Central angle (θ) = 90°, π = 3.14.\nDiagram Note: Circle centre O, chord AB subtending ∠AOB = 90°; shaded region below chord AB is the minor segment.\nStep 1 (Area of Minor Sector OAB):\nArea of sector = (θ / 360°) × πr² = (90° / 360°) × 3.14 × 10 × 10 = (1/4) × 314 = 78.5 cm².\nStep 2 (Area of Right ΔOAB):\nArea of ΔOAB = (1/2) × base × height = (1/2) × 10 × 10 = 50 cm².\nStep 3 (Area of Minor Segment):\nArea of minor segment = Area of sector - Area of ΔOAB = 78.5 - 50 = 28.5 cm².\nFinal Answer: The area of the corresponding minor segment is 28.5 cm².",
           "solution": "Area of sector = (90/360) x 3.14 x 10 x 10 = (1/4) x 314 = 78.5 sq cm. Area of right triangle = (1/2) x 10 x 10 = 50 sq cm. Area of minor segment = 78.5 - 50 = 28.5 sq cm."
+        },
+        {
+          "id": "math_169",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What angle does the minute hand of a clock sweep in 1 minute?",
+          "answer": "6 degrees",
+          "solution": "360 degrees / 60 minutes = 6 degrees per minute."
+        },
+        {
+          "id": "math_170",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "If the perimeter and the area of a circle are numerically equal, then the radius of the circle is:",
+          "options": [
+            "2 units",
+            "pi units",
+            "4 units",
+            "7 units"
+          ],
+          "correctOptionIndex": 0,
+          "answer": "2 units",
+          "solution": "2 pi r = pi r^2 => r = 2 units."
+        },
+        {
+          "id": "math_171",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "The length of the minute hand of a clock is 14 cm. Find the area swept by the minute hand in 5 minutes (use pi = 22/7).",
+          "answer": "Given: Radius (r) = 14 cm.\nStep 1 (Find Central Angle in 5 minutes):\nIn 60 min, angle = 360° => In 5 min, θ = (360°/60) × 5 = 30°.\nStep 2 (Area of Sector):\nArea = (θ/360°) × πr² = (30/360) × (22/7) × 14 × 14 = (1/12) × 616 = 154/3 cm² (51.33 cm²).\nFinal Answer: 154/3 cm².",
+          "solution": "Minute hand sweeps 6° per minute."
+        },
+        {
+          "id": "math_172",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A horse is tied to a peg at one corner of a square-shaped grass field of side 15 m by means of a 5 m long rope. Find the area of that part of the field in which the horse can graze (use pi = 3.14).",
+          "answer": "Given: Corner of square angle (θ) = 90°, Rope length (r) = 5 m, π = 3.14.\nStep 1 (Shape of Grazing Region):\nInside the square corner, the horse grazes a quadrant of a circle of radius 5 m.\nStep 2 (Calculate Area):\nArea = (90° / 360°) × πr² = (1/4) × 3.14 × 5 × 5 = 78.5 / 4 = 19.625 m².\nFinal Answer: The horse can graze 19.625 m² of the field.",
+          "solution": "Rope (5 m) < side (15 m), so grazing area is purely a 90° sector."
+        },
+        {
+          "id": "math_173",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "An umbrella has 8 ribs which are equally spaced. Assuming umbrella to be a flat circle of radius 45 cm, find the area between two consecutive ribs of the umbrella (use pi = 22/7).",
+          "answer": "Given: Radius (r) = 45 cm, Number of equal sectors = 8, π = 22/7.\nStep 1 (Central Angle of Each Sector):\nθ = 360° / 8 = 45°.\nStep 2 (Area Between Two Consecutive Ribs):\nArea = (1/8) × πr² = (1/8) × (22/7) × 45 × 45 = (11 × 2025) / (4 × 7) = 22275 / 28 cm².\nFinal Answer: 22275/28 cm² (approx. 795.54 cm²).",
+          "solution": "8 equally spaced ribs form 8 congruent sectors."
+        },
+        {
+          "id": "math_174",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A brooch is made with silver wire in the form of a circle with diameter 35 mm. The wire is also used in making 5 diameters which divide the circle into 10 equal sectors. Find: (i) total length of silver wire required, (ii) area of each sector (use pi = 22/7).",
+          "answer": "Given: Diameter (d) = 35 mm => Radius (r) = 35/2 mm, π = 22/7.\n(i) Total Length of Silver Wire:\nWire length = Circumference of circle + 5 × Diameter\n= πd + 5d = (22/7) × 35 + 5 × 35 = 110 + 175 = 285 mm.\n(ii) Area of Each of the 10 Equal Sectors:\nCentral angle θ = 360° / 10 = 36°.\nArea = (1/10) × πr² = (1/10) × (22/7) × (35/2) × (35/2) = 385 / 4 mm² = 96.25 mm².\nFinal Answer: (i) 285 mm, (ii) 385/4 mm² (96.25 mm²).",
+          "solution": "Remember to include all 5 diameters along with circumference."
+        },
+        {
+          "id": "math_175",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A car has two wipers which do not overlap. Each wiper has a blade of length 25 cm sweeping through an angle of 115°. Find the total area cleaned at each sweep of the blades (use pi = 22/7).",
+          "answer": "Given: Radius (r) = 25 cm, Angle (θ) = 115°, Number of blades = 2, π = 22/7.\nStep 1 (Area Cleaned by 1 Wiper Blade):\nArea = (115° / 360°) × (22/7) × 25 × 25\nStep 2 (Total Area Cleaned by 2 Non-Overlapping Blades):\nTotal Area = 2 × (115/360) × (22/7) × 625\n= (23/36) × (11/7) × 625 = 158125 / 126 cm² (approx. 1254.96 cm²).\nFinal Answer: Total area cleaned = 158125 / 126 cm².",
+          "solution": "Two equal sectors are summed cleanly."
         }
       ]
     },
@@ -763,7 +1545,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Two cubes each of volume 64 cm^3 are joined end to end. The surface area of the resulting cuboid is:",
-          "options": ["128 cm^2", "160 cm^2", "192 cm^2", "144 cm^2"],
+          "options": [
+            "128 cm^2",
+            "160 cm^2",
+            "192 cm^2",
+            "144 cm^2"
+          ],
           "correctOptionIndex": 1,
           "answer": "160 cm^2",
           "solution": "Side of each cube a = cube_root(64) = 4 cm. Resulting cuboid has l = 8 cm, b = 4 cm, h = 4 cm. TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 2(80) = 160 cm^2."
@@ -773,7 +1560,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The volume of a hemisphere of radius r is:",
-          "options": ["(4/3)pi r^3", "(2/3)pi r^3", "2 pi r^2", "3 pi r^2"],
+          "options": [
+            "(4/3)pi r^3",
+            "(2/3)pi r^3",
+            "2 pi r^2",
+            "3 pi r^2"
+          ],
           "correctOptionIndex": 1,
           "answer": "(2/3)pi r^3",
           "solution": "Volume of a hemisphere is half the volume of a sphere: (1/2) x (4/3)pi r^3 = (2/3)pi r^3."
@@ -799,7 +1591,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "A solid is in the shape of a cone standing on a hemisphere with both their radii being equal to 1 cm and the height of the cone is equal to its radius. Find the volume of the solid in terms of pi.",
-          "answer": "pi cm^3",
+          "answer": "Given:\n• Radius of hemisphere = Radius of cone (r) = 1 cm\n• Height of cone (h) = r = 1 cm\nStep 1 (Combined Volume Formula):\nVolume of solid = Volume of cone + Volume of hemisphere\n                = (1/3)πr²h + (2/3)πr³\nStep 2 (Substitute Values):\n= (1/3)π(1)²(1) + (2/3)π(1)³ = (1/3)π + (2/3)π = π cm³.\nFinal Answer: Volume of the solid is π cm³.",
           "solution": "r = 1 cm, h = 1 cm. Volume = V_cone + V_hemisphere = (1/3)pi(1)^2(1) + (2/3)pi(1)^3 = (1/3 + 2/3)pi = pi cm^3."
         },
         {
@@ -807,7 +1599,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel (use pi = 22/7).",
-          "answer": "572 cm^2",
+          "answer": "Given:\n• Diameter of hemisphere = 14 cm => Radius (r) = 14 / 2 = 7 cm\n• Total height of vessel = 13 cm\nStep 1 (Find Height of Cylindrical Part h):\nh = Total height - Radius of hemisphere = 13 - 7 = 6 cm.\nStep 2 (Formula for Inner Surface Area):\nInner Surface Area = CSA of cylinder + CSA of hemisphere\n                   = 2πrh + 2πr² = 2πr(h + r)\nStep 3 (Calculate):\n= 2 × (22/7) × 7 × (6 + 7) = 44 × 13 = 572 cm².\nFinal Answer: The inner surface area of the vessel is 572 cm².",
           "solution": "r = 14/2 = 7 cm. Height of cylinder h = 13 - 7 = 6 cm. Inner surface area = CSA of cylinder + CSA of hemisphere = 2*pi*r*h + 2*pi*r^2 = 2*pi*r(h + r) = 2 x (22/7) x 7 x (6 + 7) = 44 x 13 = 572 cm^2."
         },
         {
@@ -815,8 +1607,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "A medicine capsule is in the shape of a cylinder with two hemispheres stuck to each of its ends. The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area (use pi = 22/7).",
-          "answer": "220 mm^2",
+          "answer": "Given:\n• Total length of capsule = 14 mm\n• Diameter of capsule = 5 mm => Radius (r) = 5/2 = 2.5 mm\nDiagram Note: Cylinder of length h joined at both circular ends by two hemispheres of radius r.\nStep 1 (Length of Cylindrical Part h):\nh = 14 - (2.5 + 2.5) = 14 - 5 = 9 mm.\nStep 2 (Total Surface Area Formula):\nTSA = CSA of cylinder + 2 × CSA of hemisphere\n    = 2πrh + 2 × (2πr²) = 2πr(h + 2r)\nStep 3 (Substitute & Calculate):\nTSA = 2 × (22/7) × 2.5 × (9 + 2 × 2.5)\n    = (110 / 7) × 14 = 110 × 2 = 220 mm².\nFinal Answer: The total surface area of the medicine capsule is 220 mm².",
           "solution": "Radius r = 5/2 = 2.5 mm. Length of cylindrical part h = 14 - (2.5 + 2.5) = 9 mm. Total surface area = CSA of cylinder + 2 x CSA of hemisphere = 2*pi*r*h + 4*pi*r^2 = 2*pi*r(h + 2r) = 2 x (22/7) x 2.5 x (9 + 5) = (110/7) x 14 = 220 mm^2."
+        },
+        {
+          "id": "math_176",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Write the formula for the total surface area of a solid hemisphere of radius r.",
+          "answer": "3 pi r^2",
+          "solution": "Curved surface area (2 pi r^2) + flat circular base (pi r^2) = 3 pi r^2."
+        },
+        {
+          "id": "math_177",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "The radius of a sphere is 2r, then its volume will be:",
+          "options": [
+            "(4/3) pi r^3",
+            "4 pi r^3",
+            "(8/3) pi r^3",
+            "(32/3) pi r^3"
+          ],
+          "correctOptionIndex": 3,
+          "answer": "(32/3) pi r^3",
+          "solution": "V = (4/3) pi (2r)^3 = (4/3) pi (8r^3) = (32/3) pi r^3."
+        },
+        {
+          "id": "math_178",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the surface area of the resulting cuboid when 2 cubes each of side 4 cm are joined end to end.",
+          "answer": "Given: Side of each cube (a) = 4 cm.\nWhen joined end-to-end, dimensions of cuboid: l = 4 + 4 = 8 cm, b = 4 cm, h = 4 cm.\nFormula: TSA = 2(lb + bh + hl)\nTSA = 2(8×4 + 4×4 + 4×8) = 2(32 + 16 + 32) = 2 × 80 = 160 cm².\nFinal Answer: 160 cm².",
+          "solution": "Two inner joining faces are covered, leaving 10 square faces (10 x 16 = 160 cm^2)."
+        },
+        {
+          "id": "math_179",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height of the toy is 15.5 cm. Find the total surface area of the toy (use pi = 22/7).",
+          "answer": "Given: Radius (r) = 3.5 cm = 7/2 cm; Total height = 15.5 cm.\nStep 1 (Height & Slant Height of Cone):\nHeight of cone h = 15.5 - 3.5 = 12 cm.\nSlant height l = sqrt(r² + h²) = sqrt((3.5)² + 12²) = sqrt(12.25 + 144) = sqrt(156.25) = 12.5 cm.\nStep 2 (TSA of Toy):\nTSA = CSA of cone + CSA of hemisphere = πrl + 2πr² = πr(l + 2r)\n= (22/7) × (7/2) × (12.5 + 7) = 11 × 19.5 = 214.5 cm².\nFinal Answer: 214.5 cm².",
+          "solution": "Common circular base is hidden inside the toy."
+        },
+        {
+          "id": "math_180",
+          "type": "LONG",
+          "marks": 4,
+          "question": "A wooden article was made by scooping out a hemisphere from each end of a solid cylinder. If the height of the cylinder is 10 cm and its base radius is 3.5 cm, find the total surface area of the article (use pi = 22/7).",
+          "answer": "Given: Height of cylinder (h) = 10 cm, Radius (r) = 3.5 cm = 7/2 cm.\nDiagram Note: Cylinder with two hemispherical depressions hollowed at top and bottom circular faces.\nStep 1 (Surface Area Expression):\nTSA = CSA of cylinder + 2 × CSA of scooped-out hemisphere\n    = 2πrh + 2(2πr²) = 2πr(h + 2r)\nStep 2 (Substitute Values):\nTSA = 2 × (22/7) × 3.5 × (10 + 2 × 3.5)\n    = 22 × (10 + 7) = 22 × 17 = 374 cm².\nFinal Answer: The total surface area of the wooden article is 374 cm².",
+          "solution": "Scooping creates two curved inner hemispherical surfaces."
+        },
+        {
+          "id": "math_181",
+          "type": "LONG",
+          "marks": 5,
+          "question": "A tent is in the shape of a cylinder surmounted by a conical top. If the height and diameter of the cylindrical part are 2.1 m and 4 m respectively, and the slant height of the top is 2.8 m, find the area of canvas used and the cost of canvas at Rs 500 per m^2 (use pi = 22/7).",
+          "answer": "Given:\n• Cylindrical part: diameter = 4 m => radius (r) = 2 m, height (h) = 2.1 m\n• Conical top: radius (r) = 2 m, slant height (l) = 2.8 m\nStep 1 (Area of Canvas Formula):\nCanvas Area = CSA of cylinder + CSA of cone\n            = 2πrh + πrl = πr(2h + l)\nStep 2 (Calculate Area):\nCanvas Area = (22/7) × 2 × [2(2.1) + 2.8]\n            = (44/7) × (4.2 + 2.8) = (44/7) × 7 = 44 m².\nStep 3 (Calculate Total Cost):\nCost = Area × Rate = 44 × Rs 500 = Rs 22,000.\nFinal Answer: Area of canvas = 44 m² and Cost = Rs 22,000.",
+          "solution": "Floor of tent is not covered with canvas."
+        },
+        {
+          "id": "math_182",
+          "type": "LONG",
+          "marks": 5,
+          "question": "A pen stand made of wood is in the shape of a cuboid of dimensions 15 cm x 10 cm x 3.5 cm with four conical depressions to hold pens. The radius of each depression is 0.5 cm and the depth is 1.4 cm. Find the volume of wood in the entire stand (use pi = 22/7).",
+          "answer": "Given:\n• Cuboid dimensions: l = 15 cm, b = 10 cm, h = 3.5 cm\n• 4 Conical depressions: radius r = 0.5 cm = 1/2 cm, depth H = 1.4 cm\nStep 1 (Volume of Cuboid):\nV_cuboid = l × b × h = 15 × 10 × 3.5 = 525 cm³.\nStep 2 (Volume of 4 Conical Depressions):\nV_4cones = 4 × (1/3)πr²H\n         = 4 × (1/3) × (22/7) × (0.5)² × 1.4\n         = (4/3) × (22/7) × (1/4) × 1.4 = 22 × 0.2 / 3 = 4.4 / 3 ≈ 1.47 cm³.\nStep 3 (Net Volume of Wood):\nV_wood = 525 - 1.47 = 523.53 cm³.\nFinal Answer: The volume of wood in the entire stand is 523.53 cm³.",
+          "solution": "Subtract the 4 conical cavity volumes from the solid cuboid volume."
         }
       ]
     },
@@ -830,7 +1685,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The empirical relationship between Mean, Median and Mode is:",
-          "options": ["Mode = 3 Median - 2 Mean", "Mode = 2 Median - 3 Mean", "Median = 3 Mode - 2 Mean", "Mean = 3 Median - 2 Mode"],
+          "options": [
+            "Mode = 3 Median - 2 Mean",
+            "Mode = 2 Median - 3 Mean",
+            "Median = 3 Mode - 2 Mean",
+            "Mean = 3 Median - 2 Mode"
+          ],
           "correctOptionIndex": 0,
           "answer": "Mode = 3 Median - 2 Mean",
           "solution": "The standard empirical relation for moderately skewed distributions is 3 Median = Mode + 2 Mean, i.e., Mode = 3 Median - 2 Mean."
@@ -840,7 +1700,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "The class mark of the class interval 25 - 35 is:",
-          "options": ["25", "30", "35", "10"],
+          "options": [
+            "25",
+            "30",
+            "35",
+            "10"
+          ],
           "correctOptionIndex": 1,
           "answer": "30",
           "solution": "Class mark = (Upper limit + Lower limit)/2 = (35 + 25)/2 = 30."
@@ -866,7 +1731,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "If the mean of a distribution is 24 and the median is 26, find its mode using the empirical formula.",
-          "answer": "30",
+          "answer": "Given: Mean = 24, Median = 26.\nEmpirical Formula: 3 × Median = Mode + 2 × Mean => Mode = 3(Median) - 2(Mean).\nCalculation:\nMode = 3(26) - 2(24) = 78 - 48 = 30.\nFinal Answer: Mode = 30.",
           "solution": "Mode = 3(Median) - 2(Mean) = 3(26) - 2(24) = 78 - 48 = 30."
         },
         {
@@ -874,7 +1739,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Find the mean of the following grouped data: Class 0-10 (f=3), 10-20 (f=5), 20-30 (f=7), 30-40 (f=5).",
-          "answer": "22",
+          "answer": "Step 1 (Prepare Class Marks and f_i x_i Table):\n• 0–10: x₁ = 5, f₁ = 3 => f₁x₁ = 15\n• 10–20: x₂ = 15, f₂ = 5 => f₂x₂ = 75\n• 20–30: x₃ = 25, f₃ = 7 => f₃x₃ = 175\n• 30–40: x₄ = 35, f₄ = 5 => f₄x₄ = 175\nStep 2 (Find Totals):\nΣf_i = 3 + 5 + 7 + 5 = 20\nΣf_i x_i = 15 + 75 + 175 + 175 = 440\nStep 3 (Apply Direct Mean Formula):\nMean = Σf_i x_i / Σf_i = 440 / 20 = 22.\nFinal Answer: The mean of the grouped data is 22.",
           "solution": "Class marks xi: 5, 15, 25, 35. fixi: 3x5=15, 5x15=75, 7x25=175, 5x35=175. Sum fi = 20, Sum fixi = 440. Mean = 440/20 = 22."
         },
         {
@@ -882,8 +1747,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Find the mode of the following frequency distribution: Class 10-25 (f=2), 25-40 (f=3), 40-55 (f=7), 55-70 (f=6), 70-85 (f=6), 85-100 (f=6).",
-          "answer": "52",
+          "answer": "Step 1 (Identify Modal Class):\nThe highest frequency is 7, corresponding to the class interval 40–55. Thus, Modal class = 40–55.\nStep 2 (List Formula Quantities):\n• Lower limit of modal class (l) = 40\n• Class size (h) = 55 - 40 = 15\n• Frequency of modal class (f₁) = 7\n• Frequency preceding modal class (f₀) = 3\n• Frequency succeeding modal class (f₂) = 6\nStep 3 (Apply Mode Formula):\nMode = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × h\n     = 40 + [(7 - 3) / (2×7 - 3 - 6)] × 15\n     = 40 + (4 / 5) × 15 = 40 + 12 = 52.\nFinal Answer: The mode of the distribution is 52.",
           "solution": "Maximum frequency is 7, so modal class is 40-55. Here l = 40, h = 15, f1 = 7, f0 = 3, f2 = 6. Mode = l + [(f1 - f0)/(2f1 - f0 - f2)] x h = 40 + [(7 - 3)/(14 - 3 - 6)] x 15 = 40 + (4/5) x 15 = 40 + 12 = 52."
+        },
+        {
+          "id": "math_183",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Write the formula for finding the class mark (x_i) of a class interval.",
+          "answer": "(Upper class limit + Lower class limit) / 2",
+          "solution": "Class mark is the midpoint of a class interval."
+        },
+        {
+          "id": "math_184",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Consider the distribution: Marks 0-10 (f=3), 10-20 (f=12), 20-30 (f=15), 30-40 (f=10), 40-50 (f=5). The sum of lower limits of median class and modal class is:",
+          "options": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "40",
+          "solution": "Modal class = 20-30 (l=20); N=45, N/2=22.5, median class = 20-30 (l=20). Sum = 40."
+        },
+        {
+          "id": "math_185",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "If the mode and mean of a data set are 24 and 18 respectively, then its median is _____.",
+          "answer": "20",
+          "solution": "3 Median = Mode + 2 Mean = 24 + 36 = 60 => Median = 20."
+        },
+        {
+          "id": "math_186",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Find the median of the ungrouped data: 12, 18, 9, 25, 14, 21, 16.",
+          "answer": "Step 1 (Arrange in Ascending Order):\n9, 12, 14, 16, 18, 21, 25.\nStep 2 (Find Middle Observation):\nNumber of terms n = 7 (odd). Median = ((n + 1)/2)th term = 4th term = 16.\nFinal Answer: Median = 16.",
+          "solution": "Sorting observations in ascending order is mandatory before finding median."
+        },
+        {
+          "id": "math_187",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Find the mean daily pocket allowance (mean = Rs 18) missing frequency f: Class 11-13 (f=7), 13-15 (f=6), 15-17 (f=9), 17-19 (f=13), 19-21 (f=f), 21-23 (f=5), 23-25 (f=4).",
+          "answer": "Step 1 (Compute x_i and f_i x_i):\n• 11–13: x₁=12, f₁=7 => 84\n• 13–15: x₂=14, f₂=6 => 84\n• 15–17: x₃=16, f₃=9 => 144\n• 17–19: x₄=18, f₄=13 => 234\n• 19–21: x₅=20, f₅=f => 20f\n• 21–23: x₆=22, f₆=5 => 110\n• 23–25: x₇=24, f₇=4 => 96\nTotals: Σf_i = 44 + f; Σf_i x_i = 752 + 20f.\nStep 2 (Equate Mean = 18):\n(752 + 20f) / (44 + f) = 18\n=> 752 + 20f = 792 + 18f => 2f = 40 => f = 20.\nFinal Answer: The missing frequency f is 20.",
+          "solution": "Check: (752 + 400) / 64 = 1152 / 64 = 18."
+        },
+        {
+          "id": "math_188",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Find the median of the following grouped distribution: Class 0-20 (f=6), 20-40 (f=8), 40-60 (f=10), 60-80 (f=12), 80-100 (f=6), 100-120 (f=8).",
+          "answer": "Step 1 (Cumulative Frequency Table):\n• 0–20: f=6, cf=6\n• 20–40: f=8, cf=14\n• 40–60: f=10, cf=24\n• 60–80: f=12, cf=36\n• 80–100: f=6, cf=42\n• 100–120: f=8, cf=50\nHere N = Σf_i = 50 => N/2 = 25.\nStep 2 (Locate Median Class):\nFirst cf just greater than 25 is 36, so Median class = 60–80.\nThus l = 60, h = 20, cf = 24 (preceding class), f = 12.\nStep 3 (Apply Median Formula):\nMedian = l + [(N/2 - cf) / f] × h = 60 + [(25 - 24)/12] × 20 = 60 + 20/12 = 60 + 1.67 = 61.67.\nFinal Answer: Median = 61.67.",
+          "solution": "Always pick cf of the class preceding the median class."
+        },
+        {
+          "id": "math_189",
+          "type": "LONG",
+          "marks": 5,
+          "question": "If the median of the distribution given below is 28.5, find the values of x and y when total frequency N = 60: Class 0-10 (f=5), 10-20 (f=x), 20-30 (f=20), 30-40 (f=15), 40-50 (f=y), 50-60 (f=5).",
+          "answer": "Step 1 (Cumulative Frequency Table & First Equation):\n• 0–10: f=5, cf=5\n• 10–20: f=x, cf=5+x\n• 20–30: f=20, cf=25+x\n• 30–40: f=15, cf=40+x\n• 40–50: f=y, cf=40+x+y\n• 50–60: f=5, cf=45+x+y\nSince N = 60: 45 + x + y = 60 => x + y = 15 ...(1)\nStep 2 (Identify Median Class & Formula Terms):\nMedian = 28.5 lies in 20–30 => Median class = 20–30.\nHere l = 20, h = 10, N/2 = 30, f = 20, cf = 5 + x.\nStep 3 (Solve for x):\n28.5 = 20 + [(30 - (5 + x)) / 20] × 10\n=> 8.5 = (25 - x) / 2 => 17 = 25 - x => x = 8.\nStep 4 (Find y from eq. 1):\n8 + y = 15 => y = 7.\nFinal Answer: x = 8 and y = 7.",
+          "solution": "Most famous 5-mark Statistics question in NCERT/MP Board."
         }
       ]
     },
@@ -897,7 +1825,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which of the following cannot be the probability of an event?",
-          "options": ["2/3", "-1.5", "15%", "0.7"],
+          "options": [
+            "2/3",
+            "-1.5",
+            "15%",
+            "0.7"
+          ],
           "correctOptionIndex": 1,
           "answer": "-1.5",
           "solution": "Probability of any event E always satisfies 0 <= P(E) <= 1. A negative number (-1.5) cannot be a probability."
@@ -907,7 +1840,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "If P(E) = 0.05, what is the probability of 'not E'?",
-          "options": ["0.95", "0.05", "0.5", "1.05"],
+          "options": [
+            "0.95",
+            "0.05",
+            "0.5",
+            "1.05"
+          ],
           "correctOptionIndex": 0,
           "answer": "0.95",
           "solution": "P(not E) = 1 - P(E) = 1 - 0.05 = 0.95."
@@ -933,7 +1871,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "A die is thrown once. Find the probability of getting a prime number.",
-          "answer": "1/2",
+          "answer": "Sample Space when a die is thrown once: S = {1, 2, 3, 4, 5, 6} => Total outcomes n(S) = 6.\nFavourable outcomes (prime numbers): E = {2, 3, 5} => n(E) = 3.\nFormula: P(E) = n(E) / n(S) = 3 / 6 = 1/2.\nFinal Answer: Probability of getting a prime number is 1/2.",
           "solution": "Total outcomes = {1, 2, 3, 4, 5, 6} (n = 6). Prime numbers = {2, 3, 5} (n = 3). P(prime) = 3/6 = 1/2."
         },
         {
@@ -941,7 +1879,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "A bag contains 3 red balls and 5 black balls. A ball is drawn at random from the bag. What is the probability that the ball drawn is (i) red? (ii) not red?",
-          "answer": "(i) 3/8, (ii) 5/8",
+          "answer": "Given: Number of red balls = 3, Number of black balls = 5.\nTotal number of balls = 3 + 5 = 8.\nFormula: P(E) = Number of favourable outcomes / Total possible outcomes.\n(i) P(red ball) = 3 / 8.\n(ii) P(not red ball) = 1 - P(red) = 1 - 3/8 = 5/8 (or 5 black balls / 8 total = 5/8).\nFinal Answer: (i) 3/8 and (ii) 5/8.",
           "solution": "Total balls = 3 + 5 = 8. (i) P(red) = 3/8. (ii) P(not red) = 1 - P(red) = 1 - 3/8 = 5/8."
         },
         {
@@ -949,8 +1887,110 @@
           "type": "LONG",
           "marks": 4,
           "question": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of red colour, (ii) a face card, (iii) a spade, (iv) the queen of diamonds.",
-          "answer": "(i) 1/26, (ii) 3/13, (iii) 1/4, (iv) 1/52",
+          "answer": "Total number of cards in a well-shuffled deck = 52.\n(i) King of red colour: There are 2 red kings (Hearts and Diamonds).\n    P(red king) = 2 / 52 = 1 / 26.\n(ii) A face card: Each of the 4 suits has Jack, Queen, King => 4 × 3 = 12 face cards.\n    P(face card) = 12 / 52 = 3 / 13.\n(iii) A spade: There are 13 spade cards.\n    P(spade) = 13 / 52 = 1 / 4.\n(iv) Queen of diamonds: There is only 1 queen of diamonds.\n    P(queen of diamonds) = 1 / 52.\nFinal Answer: (i) 1/26, (ii) 3/13, (iii) 1/4, (iv) 1/52.",
           "solution": "Total cards = 52. (i) Red kings = 2 (hearts, diamonds) => P = 2/52 = 1/26. (ii) Face cards (J, Q, K in 4 suits) = 12 => P = 12/52 = 3/13. (iii) Spades = 13 => P = 13/52 = 1/4. (iv) Queen of diamonds = 1 => P = 1/52."
+        },
+        {
+          "id": "math_190",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What is the probability of a sure (certain) event?",
+          "answer": "1",
+          "solution": "For any event E, 0 <= P(E) <= 1; P(sure event) = 1."
+        },
+        {
+          "id": "math_191",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "A card is drawn at random from a deck of 52 cards. The probability of drawing an ace is:",
+          "options": [
+            "1/52",
+            "1/13",
+            "1/4",
+            "4/13"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "1/13",
+          "solution": "4 aces in 52 cards => P = 4/52 = 1/13."
+        },
+        {
+          "id": "math_192",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "For any event E, P(E) + P(not E) = _____.",
+          "answer": "1",
+          "solution": "Complementary events have probabilities summing to 1."
+        },
+        {
+          "id": "math_193",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Two coins are tossed simultaneously. Find the probability of getting at least one head.",
+          "answer": "Sample Space when two coins are tossed: S = {HH, HT, TH, TT} => Total outcomes n(S) = 4.\nFavourable outcomes (at least one head): E = {HH, HT, TH} => n(E) = 3.\nP(at least one head) = n(E) / n(S) = 3 / 4.\nFinal Answer: 3/4.",
+          "solution": "'At least one head' means 1 head or 2 heads."
+        },
+        {
+          "id": "math_194",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What is the probability that a non-leap year selected at random has 53 Sundays?",
+          "answer": "Step 1 (Weeks and Remaining Day):\nA non-leap year has 365 days = 52 complete weeks + 1 extra day (52 × 7 + 1 = 365).\nStep 2 (Find Probability):\nThe remaining 1 day can be any of the 7 days: {Mon, Tue, Wed, Thu, Fri, Sat, Sun}.\nP(53 Sundays) = 1 / 7.\nFinal Answer: 1/7.",
+          "solution": "For a leap year (366 days, 2 extra days), the answer would be 2/7."
+        },
+        {
+          "id": "math_195",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A box contains 5 red marbles, 8 white marbles and 4 green marbles. One marble is taken out at random. Find the probability that it is (i) red, (ii) white, (iii) not green.",
+          "answer": "Total marbles = 5 + 8 + 4 = 17.\n(i) P(red) = 5 / 17.\n(ii) P(white) = 8 / 17.\n(iii) P(not green) = 1 - P(green) = 1 - 4/17 = 13/17 (or (5 + 8)/17 = 13/17).\nFinal Answer: (i) 5/17, (ii) 8/17, (iii) 13/17.",
+          "solution": "Sum of probabilities of red, white, green = 5/17 + 8/17 + 4/17 = 1."
+        },
+        {
+          "id": "math_196",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "A piggy bank contains hundred 50p coins, fifty Re 1 coins, twenty Rs 2 coins and ten Rs 5 coins. If it is equally likely that one coin falls out when turned upside down, find the probability that the coin (i) will be a 50p coin, (ii) will not be a Rs 5 coin.",
+          "answer": "Total number of coins = 100 + 50 + 20 + 10 = 180.\n(i) P(50p coin) = 100 / 180 = 5 / 9.\n(ii) P(not Rs 5 coin) = 1 - P(Rs 5 coin) = 1 - (10 / 180) = 170 / 180 = 17 / 18.\nFinal Answer: (i) 5/9 and (ii) 17/18.",
+          "solution": "Always express probabilities in simplest fractional form."
+        },
+        {
+          "id": "math_197",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Two dice, one blue and one grey, are thrown at the same time. Find the probability that the sum of the two numbers appearing on top is (i) 8, (ii) 13, (iii) less than or equal to 12, (iv) a doublet.",
+          "answer": "Total possible outcomes = 6 × 6 = 36.\n(i) Sum is 8: Favourable outcomes = {(2,6), (3,5), (4,4), (5,3), (6,2)} => 5 outcomes.\n    P(sum = 8) = 5 / 36.\n(ii) Sum is 13: Maximum possible sum is 6 + 6 = 12 (impossible event).\n    P(sum = 13) = 0 / 36 = 0.\n(iii) Sum <= 12: Every pair from (1,1) to (6,6) has sum <= 12 (sure event).\n    P(sum <= 12) = 36 / 36 = 1.\n(iv) Doublet (same number on both dice): {(1,1), (2,2), (3,3), (4,4), (5,5), (6,6)} => 6 outcomes.\n    P(doublet) = 6 / 36 = 1 / 6.\nFinal Answer: (i) 5/36, (ii) 0, (iii) 1, (iv) 1/6.",
+          "solution": "Listing outcomes clearly avoids counting mistakes."
+        },
+        {
+          "id": "math_198",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "If a letter is chosen at random from the word MATHEMATICS, what is the probability that it is a vowel?",
+          "answer": "4/11",
+          "solution": "Letters = 11 (M-A-T-H-E-M-A-T-I-C-S); Vowels = A, E, A, I (4) => 4/11."
+        },
+        {
+          "id": "math_199",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "A lot consists of 144 ball pens of which 20 are defective and the others are good. Nuri buys a pen if it is good. What is the probability that she will buy it?",
+          "options": [
+            "5/36",
+            "31/36",
+            "1/5",
+            "20/144"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "31/36",
+          "solution": "Good pens = 144 - 20 = 124. P = 124/144 = 31/36."
+        },
+        {
+          "id": "math_200",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Five cards — the ten, jack, queen, king and ace of diamonds — are well-shuffled face downwards. One card is picked up at random. (i) What is the probability that the card is the queen? (ii) If the queen is drawn and put aside, what is the probability that the second card picked up is (a) an ace? (b) a queen?",
+          "answer": "Given Cards: {10 of Diamonds, Jack, Queen, King, Ace} => Total cards = 5.\n(i) First Draw (from 5 cards):\nNumber of Queens = 1.\nP(Queen) = 1 / 5.\n(ii) Second Draw (Queen is put aside, remaining 4 cards = {10, Jack, King, Ace}):\n(a) Probability of getting an Ace:\n    Remaining Ace cards = 1 out of 4.\n    P(Ace) = 1 / 4.\n(b) Probability of getting a Queen:\n    No Queen remains among the 4 cards (impossible event).\n    P(Queen) = 0 / 4 = 0.\nFinal Answer: (i) 1/5, (ii)(a) 1/4, (ii)(b) 0.",
+          "solution": "Notice total sample space reduces from 5 to 4 when a card is not replaced."
         }
       ]
     }

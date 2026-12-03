@@ -31,4 +31,36 @@ interface StudyDao {
 
     @Query("DELETE FROM social_pdf_states WHERE slotId = :slotId")
     suspend fun deleteSocialPdfState(slotId: String)
+
+    // Resume Studying State
+    @Query("SELECT * FROM study_resume_state WHERE id = 1 LIMIT 1")
+    fun observeResumeState(): Flow<StudyResumeEntity?>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertResumeState(state: StudyResumeEntity)
+
+    // AI Doubt History
+    @Query("SELECT * FROM doubt_sessions ORDER BY updatedAt DESC")
+    fun observeDoubtSessions(): Flow<List<DoubtSessionEntity>>
+
+    @Query("SELECT * FROM doubt_sessions WHERE id = :sessionId LIMIT 1")
+    suspend fun getDoubtSession(sessionId: String): DoubtSessionEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertDoubtSession(session: DoubtSessionEntity)
+
+    @Query("DELETE FROM doubt_sessions WHERE id = :sessionId")
+    suspend fun deleteDoubtSession(sessionId: String)
+
+    @Query("SELECT * FROM doubt_messages WHERE sessionId = :sessionId ORDER BY createdAt ASC, id ASC")
+    fun observeDoubtMessages(sessionId: String): Flow<List<DoubtMessageEntity>>
+
+    @Query("SELECT * FROM doubt_messages WHERE sessionId = :sessionId ORDER BY createdAt ASC, id ASC")
+    suspend fun getDoubtMessagesOnce(sessionId: String): List<DoubtMessageEntity>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertDoubtMessage(message: DoubtMessageEntity): Long
+
+    @Query("DELETE FROM doubt_messages WHERE sessionId = :sessionId")
+    suspend fun deleteMessagesForSession(sessionId: String)
 }

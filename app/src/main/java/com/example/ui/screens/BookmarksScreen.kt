@@ -59,6 +59,7 @@ fun BookmarksScreen(
     onToggleBookmark: (StudyQuestion) -> Unit,
     onToggleCompleted: (StudyQuestion) -> Unit,
     onSelectMcqOption: (StudyQuestion, Int) -> Unit,
+    onQuestionEngaged: (StudyQuestion) -> Unit = {},
     onResetProgress: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -227,7 +228,8 @@ fun BookmarksScreen(
                         onToggleBookmark = { onToggleBookmark(q) },
                         onToggleCompleted = { onToggleCompleted(q) },
                         onSelectMcqOption = { idx -> onSelectMcqOption(q, idx) },
-                        showSubjectBadge = true
+                        showSubjectBadge = true,
+                        onQuestionEngaged = { onQuestionEngaged(q) }
                     )
                 }
             }

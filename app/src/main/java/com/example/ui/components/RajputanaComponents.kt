@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -24,7 +25,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.outlined.BookmarkBorder
@@ -41,10 +44,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -57,7 +63,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.model.QuestionType
@@ -78,6 +86,7 @@ import com.example.ui.theme.RoyalSlate
 import com.example.ui.theme.RubyCrimson
 import com.example.ui.theme.SandstoneMuted
 import com.example.ui.theme.WarmAmber
+import kotlinx.coroutines.delay
 
 @Composable
 fun RajputanaRoyalCard(
@@ -110,17 +119,14 @@ fun RajputanaRoyalCard(
             modifier = Modifier
                 .fillMaxWidth()
                 .drawBehind {
-                    // Subtle Rajputana golden corner filigree brackets
                     val bracketLen = 14.dp.toPx()
                     val strokeW = 1.5.dp.toPx()
                     val inset = 6.dp.toPx()
                     val gold = ImperialGold.copy(alpha = 0.35f)
 
-                    // Top-left corner motif
                     drawLine(gold, Offset(inset, inset), Offset(inset + bracketLen, inset), strokeW)
                     drawLine(gold, Offset(inset, inset), Offset(inset, inset + bracketLen), strokeW)
 
-                    // Bottom-right corner motif
                     val r = size.width - inset
                     val b = size.height - inset
                     drawLine(gold, Offset(r - bracketLen, b), Offset(r, b), strokeW)
@@ -157,7 +163,6 @@ fun RajputanaDivider(modifier: Modifier = Modifier) {
                     strokeWidth = 1.dp.toPx()
                 )
 
-                // Center diamond ornament
                 val d = 4.5.dp.toPx()
                 val diamond = Path().apply {
                     moveTo(midX, midY - d)
@@ -219,15 +224,24 @@ fun QuestionStudyCard(
     onToggleCompleted: () -> Unit,
     onSelectMcqOption: (Int) -> Unit,
     modifier: Modifier = Modifier,
-    showSubjectBadge: Boolean = false
+    showSubjectBadge: Boolean = false,
+    onQuestionEngaged: (() -> Unit)? = null
 ) {
     var answerExpanded by rememberSaveable(question.id) { mutableStateOf(false) }
+    var copiedJustNow by remember { mutableStateOf(false) }
+    val clipboardManager = LocalClipboardManager.current
+
+    LaunchedEffect(copiedJustNow) {
+        if (copiedJustNow) {
+            delay(2000L)
+            copiedJustNow = false
+        }
+    }
 
     RajputanaRoyalCard(
         modifier = modifier.testTag("question_card_${question.id}"),
         highlightBorder = question.isCompleted
     ) {
-        // Header row: Number, Type, Marks, Bookmark & Completed actions
         Row(
             modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
@@ -318,7 +332,6 @@ fun QuestionStudyCard(
             color = IvoryParchment
         )
 
-        // Interactive MCQ options
         if (question.type == QuestionType.MCQ && question.options.isNotEmpty()) {
             Spacer(modifier = Modifier.height(12.dp))
             val optionLabels = listOf("A", "B", "C", "D")
@@ -396,9 +409,13 @@ fun QuestionStudyCard(
 
         Spacer(modifier = Modifier.height(12.dp))
 
-        // Reveal / Hide Answer & Solution toggle
         OutlinedButton(
-            onClick = { answerExpanded = !answerExpanded },
+            onClick = {
+                answerExpanded = !answerExpanded
+                if (answerExpanded) {
+                    onQuestionEngaged?.invoke()
+                }
+            },
             modifier = Modifier
                 .fillMaxWidth()
                 .minimumInteractiveComponentSize()
@@ -436,24 +453,61 @@ fun QuestionStudyCard(
                     .border(1.dp, ImperialGold.copy(alpha = 0.4f), RoundedCornerShape(12.dp))
                     .padding(12.dp)
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        imageVector = Icons.Rounded.AutoAwesome,
-                        contentDescription = null,
-                        tint = BrightGold,
-                        modifier = Modifier.size(16.dp)
-                    )
-                    Spacer(modifier = Modifier.width(6.dp))
-                    Text(
-                        text = "Answer",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = BrightGold
-                    )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Rounded.AutoAwesome,
+                            contentDescription = null,
+                            tint = BrightGold,
+                            modifier = Modifier.size(16.dp)
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text(
+                            text = "MP Board Answer (${question.marks}M)",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = BrightGold
+                        )
+                    }
+
+                    TextButton(
+                        onClick = {
+                            val formatted = buildString {
+                                append("Q: ${question.question}\n\n")
+                                append("Answer:\n${question.answer}")
+                                if (!question.solution.isNullOrBlank()) {
+                                    append("\n\nExplanation:\n${question.solution}")
+                                }
+                            }
+                            clipboardManager.setText(AnnotatedString(formatted))
+                            copiedJustNow = true
+                        },
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp),
+                        modifier = Modifier
+                            .minimumInteractiveComponentSize()
+                            .testTag("copy_answer_${question.id}")
+                    ) {
+                        Icon(
+                            imageVector = if (copiedJustNow) Icons.Filled.Check else Icons.Filled.ContentCopy,
+                            contentDescription = "Copy answer",
+                            tint = if (copiedJustNow) RoyalEmerald else BrightGold,
+                            modifier = Modifier.size(15.dp)
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(
+                            text = if (copiedJustNow) "Copied" else "Copy",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = if (copiedJustNow) RoyalEmerald else BrightGold
+                        )
+                    }
                 }
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
                     text = question.answer,
-                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Medium),
                     color = IvoryParchment
                 )
 

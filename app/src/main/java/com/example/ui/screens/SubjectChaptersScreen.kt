@@ -23,12 +23,14 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.LibraryBooks
+import androidx.compose.material.icons.filled.PictureAsPdf
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -49,12 +51,14 @@ import com.example.ui.components.RajputanaDivider
 import com.example.ui.components.RajputanaRoyalCard
 import com.example.ui.components.RoyalProgressBar
 import com.example.ui.theme.BrightGold
+import com.example.ui.theme.GoldBorderStrong
 import com.example.ui.theme.ImperialGold
 import com.example.ui.theme.IvoryParchment
 import com.example.ui.theme.MidnightNavy
 import com.example.ui.theme.ObsidianIndigo
 import com.example.ui.theme.RoyalEmerald
 import com.example.ui.theme.SandstoneMuted
+import com.example.ui.theme.WarmAmber
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -65,6 +69,8 @@ fun SubjectChaptersScreen(
     onBack: () -> Unit,
     onOpenAllQuestions: () -> Unit,
     onOpenChapter: (String) -> Unit,
+    onOpenSocialPdfVault: (() -> Unit)? = null,
+    pdfReadyCount: Int = 0,
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -81,7 +87,7 @@ fun SubjectChaptersScreen(
                         color = BrightGold
                     )
                     Text(
-                        text = "${chapters.size} Chapters • ${overview?.totalQuestions ?: 100} Questions",
+                        text = "${chapters.size} Chapters • ${overview?.totalQuestions ?: 200} Questions",
                         style = MaterialTheme.typography.labelMedium,
                         color = SandstoneMuted
                     )
@@ -118,7 +124,7 @@ fun SubjectChaptersScreen(
                 item {
                     RajputanaRoyalCard(highlightBorder = true) {
                         val completed = overview?.completedQuestions ?: 0
-                        val total = overview?.totalQuestions ?: 100
+                        val total = overview?.totalQuestions ?: 200
                         Text(
                             text = "SUBJECT MASTERY",
                             style = MaterialTheme.typography.labelMedium,
@@ -155,6 +161,50 @@ fun SubjectChaptersScreen(
                                 text = "Browse All $total Questions",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold)
                             )
+                        }
+                    }
+                }
+
+                if (subjectId.hasPdfVault && onOpenSocialPdfVault != null) {
+                    item {
+                        RajputanaRoyalCard {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Filled.PictureAsPdf,
+                                    contentDescription = "Original Social Science PDF Vault",
+                                    tint = WarmAmber,
+                                    modifier = Modifier.size(28.dp)
+                                )
+                                Spacer(modifier = Modifier.width(12.dp))
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = "ORIGINAL SOCIAL SCIENCE PDF VAULT",
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = WarmAmber
+                                    )
+                                    Text(
+                                        text = "$pdfReadyCount / 2 Unchanged Source PDFs Ready Offline",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = IvoryParchment
+                                    )
+                                }
+                            }
+                            Spacer(modifier = Modifier.height(10.dp))
+                            OutlinedButton(
+                                onClick = onOpenSocialPdfVault,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .minimumInteractiveComponentSize()
+                                    .testTag("open_social_pdf_vault_btn"),
+                                shape = RoundedCornerShape(12.dp),
+                                border = BorderStroke(1.dp, GoldBorderStrong),
+                                colors = ButtonDefaults.outlinedButtonColors(contentColor = BrightGold)
+                            ) {
+                                Text("Open Unchanged PDFs")
+                            }
                         }
                     }
                 }

@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -16,6 +15,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -35,6 +35,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -52,7 +53,6 @@ import com.example.model.SubjectId
 import com.example.ui.components.QuestionStudyCard
 import com.example.ui.theme.BrightGold
 import com.example.ui.theme.DeepCardSurface
-import com.example.ui.theme.ElevatedNavy
 import com.example.ui.theme.GoldBorderStrong
 import com.example.ui.theme.GoldBorderSubtle
 import com.example.ui.theme.ImperialGold
@@ -68,14 +68,17 @@ fun QuestionListScreen(
     subjectId: SubjectId,
     chapterInfo: ChapterInfo?,
     questions: List<StudyQuestion>,
+    initialQuestionId: String? = null,
     onBack: () -> Unit,
     onToggleBookmark: (StudyQuestion) -> Unit,
     onToggleCompleted: (StudyQuestion) -> Unit,
     onSelectMcqOption: (StudyQuestion, Int) -> Unit,
+    onQuestionEngaged: (StudyQuestion) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     var selectedTypeName by rememberSaveable { mutableStateOf<String?>(null) }
     var localSearch by rememberSaveable { mutableStateOf("") }
+    var hasRecordedInitial by rememberSaveable(subjectId.id, chapterInfo?.id) { mutableStateOf(false) }
 
     val selectedType = selectedTypeName?.let { QuestionType.fromWire(it) }
 
@@ -87,6 +90,23 @@ fun QuestionListScreen(
             q.answer.lowercase().contains(query) ||
             q.chapterTitle.lowercase().contains(query)
         matchesType && matchesSearch
+    }
+
+    val listState = rememberLazyListState()
+
+    LaunchedEffect(initialQuestionId, questions.size) {
+        if (!initialQuestionId.isNullOrBlank() && filtered.isNotEmpty()) {
+            val targetIdx = filtered.indexOfFirst { it.id == initialQuestionId }
+            if (targetIdx >= 0) {
+                listState.scrollToItem(targetIdx)
+            }
+        }
+        if (!hasRecordedInitial && questions.isNotEmpty()) {
+            val firstTarget = initialQuestionId?.let { id -> questions.firstOrNull { it.id == id } }
+                ?: questions.first()
+            onQuestionEngaged(firstTarget)
+            hasRecordedInitial = true
+        }
     }
 
     Column(
@@ -137,7 +157,6 @@ fun QuestionListScreen(
                     .widthIn(max = 840.dp)
                     .fillMaxSize()
             ) {
-                // Inline Filter Search
                 OutlinedTextField(
                     value = localSearch,
                     onValueChange = { localSearch = it },
@@ -170,7 +189,6 @@ fun QuestionListScreen(
                         .testTag("subject_search_input")
                 )
 
-                // Question Type Filter Chips
                 LazyRow(
                     contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -239,6 +257,7 @@ fun QuestionListScreen(
                     }
                 } else {
                     LazyColumn(
+                        state = listState,
                         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
                         verticalArrangement = Arrangement.spacedBy(12.dp),
                         modifier = Modifier.fillMaxSize()
@@ -249,7 +268,8 @@ fun QuestionListScreen(
                                 onToggleBookmark = { onToggleBookmark(q) },
                                 onToggleCompleted = { onToggleCompleted(q) },
                                 onSelectMcqOption = { idx -> onSelectMcqOption(q, idx) },
-                                showSubjectBadge = chapterInfo == null
+                                showSubjectBadge = chapterInfo == null,
+                                onQuestionEngaged = { onQuestionEngaged(q) }
                             )
                         }
                         item { Spacer(modifier = Modifier.height(16.dp)) }

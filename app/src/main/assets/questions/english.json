@@ -12,7 +12,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "How much money did Lencho ask God to send him in his first letter?",
-          "options": ["70 pesos", "100 pesos", "30 pesos", "50 pesos"],
+          "options": [
+            "70 pesos",
+            "100 pesos",
+            "30 pesos",
+            "50 pesos"
+          ],
           "correctOptionIndex": 1,
           "answer": "100 pesos",
           "solution": "Lencho wrote to God asking for 100 pesos to sow his field again and live until the next crop came."
@@ -22,7 +27,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What did Lencho call the post office employees in his second letter?",
-          "options": ["Generous helpers", "A bunch of crooks", "Faithful messengers", "Kind friends"],
+          "options": [
+            "Generous helpers",
+            "A bunch of crooks",
+            "Faithful messengers",
+            "Kind friends"
+          ],
           "correctOptionIndex": 1,
           "answer": "A bunch of crooks",
           "solution": "Finding only 70 pesos instead of 100, Lencho suspected the post office employees had stolen the rest."
@@ -48,7 +58,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What were Lencho's feelings when the hail stopped?",
-          "answer": "Lencho's soul was filled with sadness because his entire cornfield was completely destroyed by the hailstorm.",
+          "answer": "1. Deep Sorrow and Despair: When the hailstorm stopped after an hour, the field looked white as if covered with salt. Lencho's soul was filled with deep sadness as not a leaf remained on the trees and the corn was totally destroyed.\n2. Worry for Family Survival: Standing in the middle of the ruined field, he told his sons that a plague of locusts would have left more than the hail had left, leaving them with no corn for the entire year.",
           "solution": "Not a leaf remained on the trees and the flowers were gone from the plants."
         },
         {
@@ -56,7 +66,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why did the postmaster send money to Lencho and sign the letter 'God'?",
-          "answer": "The postmaster was deeply moved by Lencho's unshakeable faith in God and did not want to shake that faith.",
+          "answer": "1. Admiration for Unshakeable Faith: The postmaster, an amiable fellow, first laughed at seeing a letter addressed to God, but soon turned serious, deeply amazed by Lencho's complete faith.\n2. Preserving Faith Through Charity: To ensure Lencho's trust in God was not shaken, the postmaster decided to answer the letter by collecting money from his employees, friends, and contributing part of his own salary.\n3. Signing the Letter 'God': Although he could collect only seventy pesos instead of a hundred, he put the money in an envelope addressed to Lencho and signed it simply as 'God' so the farmer believed divine help had arrived.",
           "solution": "He collected money from his employees, friends, and part of his own salary, sending 70 pesos signed 'God'."
         },
         {
@@ -64,7 +74,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How did the 'dust of snow' change the poet's mood in Robert Frost's poem?",
-          "answer": "The sudden fall of fine snow particles lifted the poet's depressive mood and saved the remaining part of his day from being wasted in regret.",
+          "answer": "1. Initial Gloomy State: At the beginning of 'Dust of Snow', the poet Robert Frost was in a sorrowful, depressive mood, full of regret about how his day was unfolding.\n2. Unexpected Natural Moment: As he stood or walked under a poisonous hemlock tree, a crow suddenly shook down fine particles of snow onto him.\n3. Upliftment of Mood: This simple, unexpected touch of nature refreshed his heart instantly and saved the rest of his day from being wasted in sorrow.",
           "solution": "It shows nature's healing power."
         },
         {
@@ -72,8 +82,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Sketch the character of Lencho based on 'A Letter to God'.",
-          "answer": "Lencho was a hardworking, simple farmer with immense, childlike faith in God, though somewhat naive toward human kindness.",
+          "answer": "Character Sketch of Lencho:\n1. Hardworking Farmer: Lencho was a simple, dedicated farmer who worked 'like an ox' in his cornfields on the crest of a low hill to support his family.\n2. Unshakeable Faith in God: Even after a devastating hailstorm wiped out his entire crop, he did not lose hope. He believed wholeheartedly that God sees everything and wrote a direct letter asking for 100 pesos.\n3. Simple Yet Innocent & Unaware: When he received 70 pesos, he was neither surprised nor doubtful that God sent it; instead, he got angry thinking the money was short.\n4. Ironical Distrust of Humans: Ironically, he called the very post office employees who helped him 'a bunch of crooks', showing his naive understanding of human generosity.",
           "solution": "He worked like an ox in his fields, trusted God completely during crisis, wrote directly to God for 100 pesos, and ironically mistrusted the kind postal staff who helped him."
+        },
+        {
+          "id": "eng_101",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Who is the author of the prose lesson 'A Letter to God'?",
+          "answer": "G.L. Fuentes",
+          "solution": "Gregorio Lopez Fuentes wrote 'A Letter to God'."
+        },
+        {
+          "id": "eng_102",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "What did Lencho compare the big raindrops falling from the sky with?",
+          "options": [
+            "Silver coins",
+            "Ten cent pieces",
+            "Pearls",
+            "Diamonds"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Ten cent pieces",
+          "solution": "Big drops were ten cent pieces and little ones were fives."
+        },
+        {
+          "id": "eng_103",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "According to Robert Frost in 'Fire and Ice', what do 'Fire' and 'Ice' stand for?",
+          "answer": "1. Symbolism of 'Fire': 'Fire' represents burning human desire, greed, lust, and uncontrolled passion.\n2. Symbolism of 'Ice': 'Ice' represents coldness of heart, hatred, intolerance, and cruelty — either of which is powerful enough to destroy the world.",
+          "solution": "Frost warns against both unchecked desire and cold hatred."
+        },
+        {
+          "id": "eng_104",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why did Lencho say the raindrops were like 'new coins' at first, and what turned his joy into despair?",
+          "answer": "1. Promise of Good Harvest: Lencho's cornfield needed a downpour for a good harvest, so he joyfully called big drops ten-cent pieces and small drops five-cent coins.\n2. Sudden Hailstorm: Suddenly a strong wind began to blow and very large hailstones fell along with the rain for an hour.\n3. Total Destruction: The hail destroyed every leaf, flower, and ear of corn, turning Lencho's hope into complete sorrow.",
+          "solution": "Contrasts initial hope with sudden ruin."
+        },
+        {
+          "id": "eng_159",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Lencho wrote a second letter asking God to send the remaining _____ pesos directly.",
+          "answer": "thirty",
+          "solution": "He received 70 pesos out of the 100 he requested."
+        },
+        {
+          "id": "eng_160",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What does 'dust of snow' stand for in Robert Frost's poem?",
+          "answer": "1. Literal Meaning: Fine particles of dry snow shaken off a hemlock tree by a crow.\n2. Symbolic Meaning: It symbolises a small, positive moment in nature that heals sorrow and brings fresh hope to a gloomy mind.",
+          "solution": "Even insignificant moments can transform an entire day."
+        },
+        {
+          "id": "eng_161",
+          "type": "LONG",
+          "marks": 5,
+          "question": "What human values are highlighted through the postmaster and his staff in 'A Letter to God'?",
+          "answer": "Introduction: While Lencho displays extraordinary faith in God, the postmaster and postal employees demonstrate silent compassion, generosity, and human solidarity.\n\n1. Respect for Another's Faith: Instead of mocking Lencho permanently, the postmaster respected his sincere trust in God and decided not to let it break.\n2. Collective Charity: He actively asked every employee for contributions, approached friends for donations, and sacrificed part of his own salary for 'an act of charity'.\n3. Humility Without Seeking Credit: By signing the envelope 'God', the postmaster stayed anonymous so Lencho would never feel embarrassed or indebted.\n4. Quiet Tolerance: Even when Lencho falsely suspected them in his second letter, they silently represented real goodness in action.\n\nConclusion: The story teaches that God often answers prayers through the kindness of ordinary human beings.",
+          "solution": "Highlights the post office staff's selfless act."
         }
       ]
     },
@@ -87,7 +160,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Where did the inauguration ceremony of Nelson Mandela take place?",
-          "options": ["Johannesburg Stadium", "Union Buildings amphitheatre in Pretoria", "Cape Town Parliament", "Durban Square"],
+          "options": [
+            "Johannesburg Stadium",
+            "Union Buildings amphitheatre in Pretoria",
+            "Cape Town Parliament",
+            "Durban Square"
+          ],
           "correctOptionIndex": 1,
           "answer": "Union Buildings amphitheatre in Pretoria",
           "solution": "On 10 May 1994, the sandstone amphitheatre of the Union Buildings in Pretoria hosted the historic installation."
@@ -97,7 +175,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "According to Nelson Mandela, what is the greatest wealth of South Africa?",
-          "options": ["Diamonds", "Gold mines", "Its people", "Its forests"],
+          "options": [
+            "Diamonds",
+            "Gold mines",
+            "Its people",
+            "Its forests"
+          ],
           "correctOptionIndex": 2,
           "answer": "Its people",
           "solution": "Mandela says South Africa's people are finer and truer than the purest diamonds."
@@ -123,7 +206,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What are the 'twin obligations' that Nelson Mandela mentions every man has?",
-          "answer": "First, obligations to his family, parents, wife and children; second, obligations to his people, his community and his country.",
+          "answer": "1. Obligation to Family: Every man has his first duty towards his parents, his wife, and his children to love, care for, and support them.\n2. Obligation to Country and Community: Every man has a second, equally important duty towards his people, his community, and his nation — which was almost impossible for a Black citizen under South Africa's apartheid regime.",
           "solution": "Under apartheid, a Black South African could not fulfil both obligations freely."
         },
         {
@@ -131,7 +214,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What does Nelson Mandela mean when he says both the oppressor and the oppressed are robbed of their humanity?",
-          "answer": "The oppressed loses freedom, while the oppressor becomes a prisoner of hatred, prejudice, and narrow-mindedness.",
+          "answer": "1. Plight of the Oppressed: The oppressed person is denied basic human rights, dignity, and liberty, living under constant fear and injustice.\n2. Moral Captivity of the Oppressor: According to Nelson Mandela, a person who takes away another's freedom is equally trapped — locked behind the bars of prejudice, hatred, and narrow-mindedness.\n3. Need for Mutual Liberation: Just as the oppressed needs freedom from chains, the oppressor also needs liberation from hatred so both regain their true humanity.",
           "solution": "Therefore, both need to be liberated."
         },
         {
@@ -139,7 +222,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Contrast the tiger's life in the zoo with its natural habitat in 'A Tiger in the Zoo'.",
-          "answer": "In the jungle, the tiger moves freely near water holes and terrorises villages; in the zoo, its strength is locked in a concrete cell where it ignores visitors.",
+          "answer": "1. Life in the Jungle (Natural Habitat): In his natural jungle home, the tiger stalks freely in long grass near water holes, waits for plump deer, snarls around village edges, and inspires natural awe.\n2. Life in the Zoo (Concrete Cell): Locked inside a narrow concrete cage, his tremendous strength stays helplessly behind bars. He walks only a few quiet steps on velvet pads in quiet rage.\n3. Contrast in Spirit & Behaviour: Instead of roaming as a free predator, the caged tiger ignores visitors by day and stares wistfully at the brilliant stars at night, highlighting the cruelty of captivity.",
           "solution": "The poet highlights the cruelty of caging wild animals."
         },
         {
@@ -147,8 +230,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "How did Mandela's understanding of freedom change with age and experience?",
-          "answer": "As a boy, freedom meant running in fields and swimming; as a student, transitory personal freedoms; as a young man, honourable livelihood and finally freedom for all his people.",
+          "answer": "Evolution of Mandela's Concept of Freedom:\n1. Childhood Freedom: As a young boy in the village, Mandela thought he was completely born free — free to run in his mother's fields, swim in the clear stream, and roast mealies under the stars.\n2. Student & Youthful Freedom: As a student, he wanted temporary personal freedoms like staying out at night, reading what he pleased, and going where he chose.\n3. Early Adulthood Freedom: As a young man in Johannesburg, he yearned for basic honourable freedoms — achieving his potential, earning his keep, marrying, and having a family.\n4. True Realisation & National Freedom: Slowly he realised that not only was he unfree, none of his brothers and sisters were free under apartheid. That hunger for his own freedom transformed into the greater hunger for the freedom of all his people, turning a frightened young man into a bold freedom fighter.",
           "solution": "Realising his brothers and sisters were not free turned a frightened young man into a bold freedom fighter."
+        },
+        {
+          "id": "eng_105",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "On which date was the historic democratic inauguration ceremony held in South Africa as mentioned by Mandela?",
+          "answer": "10 May 1994",
+          "solution": "Nelson Mandela became South Africa's first Black President on 10 May 1994."
+        },
+        {
+          "id": "eng_106",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "According to Nelson Mandela, what is a country's greatest wealth?",
+          "options": [
+            "Its minerals and gems",
+            "Its military strength",
+            "Its people",
+            "Its fertile land"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "Its people",
+          "solution": "Mandela calls South Africa's people finer and truer than the purest diamonds."
+        },
+        {
+          "id": "eng_107",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What does 'courage' mean to Nelson Mandela?",
+          "answer": "1. Triumph Over Fear: For Mandela, courage is not the absence of fear, but the triumph over it.\n2. True Bravery: The brave man is not he who never feels afraid, but he who conquers that fear.",
+          "solution": "Famous quote from 'Long Walk to Freedom'."
+        },
+        {
+          "id": "eng_108",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why were two national anthems sung on the day of South Africa's inauguration?",
+          "answer": "1. Respect for Both Communities: On the inauguration day, 'Nkosi Sikelel – iAfrika' was sung by the Whites and 'Die Stem' (the old anthem) by the Blacks.\n2. Symbol of Equality & Unity: Singing both anthems symbolised ending racial supremacy and uniting all South Africans equally.\n3. Vision of Peace: Though neither group fully knew the words of the other's anthem yet, Mandela trusted they would soon know them by heart.",
+          "solution": "Marks reconciliation after decades of apartheid."
+        },
+        {
+          "id": "eng_162",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "The inauguration took place in the lovely sandstone amphitheatre formed by the _____ in Pretoria.",
+          "answer": "Union Buildings",
+          "solution": "Over 140 international leaders attended the historic ceremony."
+        },
+        {
+          "id": "eng_163",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "What ideals did Nelson Mandela set out for the future of South Africa in his speech?",
+          "answer": "1. Liberation From Poverty & Suffering: He pledged to free all South Africans from continuing bondage of poverty, deprivation, suffering, and gender/racial discrimination.\n2. Lasting Peace & Equality: He vowed South Africa would never again experience oppression of one by another.",
+          "solution": "'Never, never, and never again shall it be...'."
+        },
+        {
+          "id": "eng_164",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Why does Nelson Mandela call himself 'simply the sum of all those African patriots who had gone before me'?",
+          "answer": "1. Unforgettable Sacrifices: Mandela humbly acknowledges that the victory of 10 May 1994 was built upon the blood, courage, and unimaginable sacrifices of thousands of patriots before him.\n2. Remembering Great Heroes: He recalls brave leaders like Oliver Tambo, Walter Sisulu, Chief Luthuli, Yusuf Dadoo, Bram Fischer, and Robert Sobukwe who endured torture and prison.\n3. Policy of Apartheid Produced Greatness: Though apartheid created a deep, lasting wound, the extreme oppression paradoxically produced men of extraordinary courage, wisdom, and generosity.\n4. Carrying Forward Their Legacy: Because those heroes passed away without seeing the fruit of their struggle, Mandela viewed himself merely as their representative carrying their legacy forward.",
+          "solution": "Demonstrates Mandela's deep humility."
         }
       ]
     },
@@ -162,7 +308,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What compelled the young seagull to finally take his first flight?",
-          "options": ["Fear of storm", "Maddening hunger for a piece of fish", "Call from his brothers", "Wind blowing hard"],
+          "options": [
+            "Fear of storm",
+            "Maddening hunger for a piece of fish",
+            "Call from his brothers",
+            "Wind blowing hard"
+          ],
           "correctOptionIndex": 1,
           "answer": "Maddening hunger for a piece of fish",
           "solution": "His mother hovered near the ledge with a piece of fish in her beak, prompting him to dive at it."
@@ -172,7 +323,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which aeroplane was the narrator flying in 'The Black Aeroplane'?",
-          "options": ["Boeing 707", "Old Dakota DS 088", "Cessna 172", "Spitfire"],
+          "options": [
+            "Boeing 707",
+            "Old Dakota DS 088",
+            "Cessna 172",
+            "Spitfire"
+          ],
           "correctOptionIndex": 1,
           "answer": "Old Dakota DS 088",
           "solution": "He was flying his old Dakota DS 088 from France back to England."
@@ -198,7 +354,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Why was the young seagull afraid to fly?",
-          "answer": "He felt certain that his small wings would never support him over the vast sea stretching far below the cliff.",
+          "answer": "1. Fear of the Vast Drop: The young seagull felt terrified whenever he ran to the brink of the cliff and saw the great expanse of sea stretching miles down below.\n2. Lack of Self-Confidence: He was convinced that his small wings would never support him in the air, so he stayed back alone on the ledge even after his younger sister and brothers flew away.",
           "solution": "Lack of self-confidence kept him on the ledge even after his siblings flew."
         },
         {
@@ -206,7 +362,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why did the narrator take the risk of flying his Dakota straight into the storm clouds?",
-          "answer": "He wanted to reach England in time for breakfast with his family and did not have enough fuel to fly around or return to Paris.",
+          "answer": "1. Strong Desire for Home & Breakfast: While flying his old Dakota over France towards England at night, the narrator dreamt of his holiday and looked forward to a hearty English breakfast with his family.\n2. Fuel Constraint Behind Paris: Looking back at Paris 150 km behind him, he checked his fuel tanks and realised he did not have enough petrol to fly around the huge storm clouds (north or south) or return safely to Paris.\n3. Compelling Choice: Driven by his wish to reach home and the risk of running dry, he took the gamble of flying straight into the black storm clouds.",
           "solution": "Overwhelming desire to be home led him into the storm."
         },
         {
@@ -214,7 +370,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why does the poet in 'The Ball Poem' not offer the boy money to buy another ball?",
-          "answer": "Because a new ball cannot replace the memories and childhood attachment tied to the lost ball, and the boy must learn to cope with loss on his own.",
+          "answer": "1. Grief Over First Loss: Watching his bouncing ball fall permanently into the harbour water, the boy stands trembling in deep grief because memories of his young days are attached to that particular ball.\n2. Limitation of Money: The poet realises that 'a dime, another ball, is worthless' because money is external and can only buy a physical replacement, never the lost childhood sentiment.\n3. Learning Life's Lesson: The poet refuses to intrude so the boy learns the epistemology of loss — that possessions will be lost in life and one must stand up and move forward responsibly.",
           "solution": "Money is external and cannot buy back emotional value."
         },
         {
@@ -222,8 +378,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "Describe the narrator's mysterious experience in 'The Black Aeroplane'.",
-          "answer": "Inside dark storm clouds his compass and radio failed, when a mysterious black aeroplane without lights guided him safely to the runway.",
+          "answer": "Mysterious Experience in 'The Black Aeroplane':\n1. Total Instrument Failure: When the pilot flew his Dakota into the dark storm clouds, everything suddenly went pitch black. The plane jumped and twisted, the compass spun dead, and the radio failed completely.\n2. Appearance of the Stranger Plane: Just when fuel was nearly exhausted, another black aeroplane without wing lights appeared beside him. Its pilot waved and signalled him to follow.\n3. Safe Guidance Through Clouds: Like an obedient child, the narrator followed the black plane for half an hour until he suddenly emerged below the clouds and spotted two long lines of runway lights.\n4. Shocking Reveal at Control Tower: After landing safely, he asked the woman in the control room who the other pilot was so he could thank him. She looked puzzled and replied that no other planes were flying on radar that stormy night, leaving the rescuer a thrilling mystery.",
           "solution": "Upon landing, the control tower woman told him no other plane was flying on radar that stormy night, leaving the pilot's identity a mystery."
+        },
+        {
+          "id": "eng_109",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "How can you identify an Asian Lion according to Carolyn Wells in 'How to Tell Wild Animals'?",
+          "answer": "By its loud roar as it leaps at you",
+          "solution": "Large and tawny beast in eastern jungles roaring as you die."
+        },
+        {
+          "id": "eng_110",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "What tempted the young seagull to finally take his first flight?",
+          "options": [
+            "A piece of fish held by his mother",
+            "His father's anger",
+            "A storm approaching",
+            "Other birds mocking him"
+          ],
+          "correctOptionIndex": 0,
+          "answer": "A piece of fish held by his mother",
+          "solution": "Maddened by hunger, he dived at the fish in his mother's beak."
+        },
+        {
+          "id": "eng_111",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did the young seagull's family encourage and later celebrate his first flight?",
+          "answer": "1. Scolding and Hunger Motivation: His parents first scolded him and left him hungry on the ledge for twenty-four hours so fear would yield to hunger.\n2. Mother's Clever Trick: His mother flew close with a piece of fish and halted mid-air; maddened by hunger, he dived, fell outward, spread his wings, and soared.\n3. Proud Celebration: His parents, brothers, and sister flew around him screaming joyfully and later praised him with scraps of dog-fish on the green sea.",
+          "solution": "Illustrates tough love and conquering self-doubt."
+        },
+        {
+          "id": "eng_112",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What humorous clues help identify a Bear, a Hyena, and a Crocodile in 'How to Tell Wild Animals'?",
+          "answer": "1. Bear: If a creature hugs you very, very hard in your yard, you can be sure it is a bear!\n2. Hyena: Hyenas always come with merry smiles that resemble laughter.\n3. Crocodile: Crocodiles always shed false tears while swallowing their prey.",
+          "solution": "Poet uses light-hearted exaggeration and puns."
+        },
+        {
+          "id": "eng_165",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In 'The Ball Poem', the boy learns the _____ of loss — how to stand up knowing what every man must learn.",
+          "answer": "epistemology",
+          "solution": "Epistemology means understanding the nature and meaning of something (here, loss)."
+        },
+        {
+          "id": "eng_166",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "How does the poet advise you to distinguish a Leopard from a Bengal Tiger?",
+          "answer": "1. Bengal Tiger: Has black stripes on a yellow background and eats you the instant you notice it.\n2. Leopard: Has peppered dark spots all over its hide and keeps leaping again and again while roaring in pain.",
+          "solution": "Carolyn Wells uses comical clues to contrast the two big cats."
+        },
+        {
+          "id": "eng_167",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain the central message of 'The Ball Poem' by John Berryman.",
+          "answer": "1. Inevitability of Loss: In this 'world of possessions', everyone must face losing cherished belongings, relationships, or youth.\n2. Limits of Material Money: Money can replace things physically, not emotionally.\n3. Growing Into Maturity: Accepting loss calmly without giving up teaches responsibility, emotional resilience, and maturity.",
+          "solution": "Loss of the toy ball marks the boy's first step from childhood to maturity."
         }
       ]
     },
@@ -237,7 +456,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What name did Anne Frank give to her diary?",
-          "options": ["Margot", "Kitty", "Sanne", "Miep"],
+          "options": [
+            "Margot",
+            "Kitty",
+            "Sanne",
+            "Miep"
+          ],
           "correctOptionIndex": 1,
           "answer": "Kitty",
           "solution": "Anne treated her diary as a close friend and named it 'Kitty'."
@@ -247,7 +471,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which subject teacher gave Anne extra homework as punishment for talking in class?",
-          "options": ["Mr Keesing (Maths)", "Mrs Kuperus (Headmistress)", "Mr Van Daan (Science)", "Mr Otto (History)"],
+          "options": [
+            "Mr Keesing (Maths)",
+            "Mrs Kuperus (Headmistress)",
+            "Mr Van Daan (Science)",
+            "Mr Otto (History)"
+          ],
           "correctOptionIndex": 0,
           "answer": "Mr Keesing (Maths)",
           "solution": "Mr Keesing, her Mathematics teacher, assigned essays like 'A Chatterbox'."
@@ -273,7 +502,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Why did Anne Frank decide to write a diary?",
-          "answer": "Although she had loving family and acquaintances, she felt she had no true friend in whom she could confide her deepest thoughts.",
+          "answer": "1. Loneliness Despite Company: Although Anne Frank had loving parents, a sister, and about thirty people around her, she felt she lacked a 'true friend' with whom she could share her deepest feelings.\n2. Patience of Paper: Remembering the saying 'Paper has more patience than people', she decided to make her diary 'Kitty' a genuine confidante.",
           "solution": "She wanted her diary to be that true friend."
         },
         {
@@ -281,7 +510,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How did Anne justify her habit of talking in her first essay 'A Chatterbox'?",
-          "answer": "She argued that talking is a student's trait, promised to control it, and added that she inherited it from her equally talkative mother.",
+          "answer": "1. Inherited Trait: In her essay 'A Chatterbox', Anne cleverly argued that talking is an essential student trait which she would try her best to keep under control.\n2. Humorous Logic About Her Mother: She playfully pointed out that she could never completely cure herself of the habit because her mother talked just as much, if not more, than she did.\n3. Winning Over Mr Keesing: Since there is not much one can do about inherited traits, her witty reasoning made her strict Maths teacher Mr Keesing laugh heartily.",
           "solution": "Mr Keesing had a good laugh at her clever arguments."
         },
         {
@@ -289,7 +518,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why does Amanda wish to be Rapunzel, yet vows never to let down her bright hair?",
-          "answer": "She longs for the peaceful solitude of Rapunzel's tower, away from nagging, and would never let anyone climb up to disturb her peace.",
+          "answer": "1. Exhaustion from Constant Nagging: Tired of her parents' endless instructions about posture, homework, acne, and manners, Amanda imagines escaping into solitary peace.\n2. Desire for Rapunzel's Tranquil Tower: She wishes to be Rapunzel living peacefully in a high tower with a rare, quiet life.\n3. Refusal to Let Down Her Hair: Unlike the fairytale Rapunzel, Amanda vows she will never let down her bright hair so that nobody — not even a rescuer — can climb up and disturb her cherished freedom and privacy.",
           "solution": "This shows her deep desire for personal freedom."
         },
         {
@@ -297,8 +526,71 @@
           "type": "LONG",
           "marks": 4,
           "question": "How did Anne finally win over Mr Keesing with her third essay?",
-          "answer": "With her friend Sanne's help, Anne wrote 'Quack, Quack, Quack, Said Mistress Chatterbox' in humorous verse about a father swan biting ducklings for quacking too much.",
+          "answer": "How Anne Won Over Mr Keesing:\n1. Repeated Punishments: Irritated by Anne's constant talking in Maths class, Mr Keesing assigned her two essays ('A Chatterbox' and 'An Incorrigible Chatterbox') which she completed humorously.\n2. The Third Absurd Topic: When she talked again, he gave her a ridiculous topic — 'Quack, Quack, Quack, Said Mistress Chatterbox' — hoping to embarrass her.\n3. Turning Punishment Into Poetry: With her friend Sanne's help, Anne wrote the entire essay in clever verse about a mother duck and a father swan who bit his three ducklings to death because they quacked too much.\n4. Transformation of Teacher's Attitude: Fortunately, Mr Keesing understood the gentle joke in the right spirit. He read the poem aloud to her class and other classes, laughed, stopped giving extra homework, and thereafter allowed Anne to talk in class.",
           "solution": "Mr Keesing took the joke positively, read it aloud to classes, and stopped punishing Anne for talking."
+        },
+        {
+          "id": "eng_113",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What name did Anne Frank give to her beloved diary?",
+          "answer": "Kitty",
+          "solution": "She treated her diary like an intimate friend named Kitty."
+        },
+        {
+          "id": "eng_114",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Amanda imagines herself as an orphan roaming freely in the street because she hates her parents.",
+          "answer": "False",
+          "solution": "She does not hate them; she simply craves peaceful freedom from constant nagging."
+        },
+        {
+          "id": "eng_115",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why does Anne Frank say 'Teachers are the most unpredictable creatures on earth'?",
+          "answer": "1. Half Class Worried About Promotion: Before results day, half the class felt nervous, making bets on who would pass to the next form.\n2. Unpredictable Grading: Anne believed teachers have their own odd ways of deciding passes and failures — about a quarter of the class were 'dummies' who ought to be kept back, yet no one could predict teachers' decisions.",
+          "solution": "Reflected light-hearted schoolgirl humour before going into hiding."
+        },
+        {
+          "id": "eng_116",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What are the three distinct fantasy worlds Amanda escapes into when scolded by her mother?",
+          "answer": "1. Mermaid in the Emerald Sea: She imagines drifting blissfully all alone as a mermaid across a calm green sea.\n2. Orphan Roaming Soft Dust: She wishes to be an orphan walking barefoot, drawing silent patterns in soft dust because 'silence is golden, freedom is sweet'.\n3. Rapunzel in a High Tower: She pictures living tranquilly in a tower like Rapunzel, vowing never to let down her bright hair.",
+          "solution": "Each parent stanza alternates with Amanda's italicised daydream."
+        },
+        {
+          "id": "eng_168",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who helped Anne Frank write her third essay in verse?",
+          "options": [
+            "Margot",
+            "Sanne",
+            "Mr Keesing",
+            "Grandmother"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Sanne",
+          "solution": "Her friend Sanne was good at poetry and helped compose the verse."
+        },
+        {
+          "id": "eng_169",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Write two reasons why Anne Frank loved and remembered her grandmother deeply.",
+          "answer": "1. Loving Care During Childhood: When Anne's parents moved to Holland, Anne and Margot stayed with their grandmother in Aachen.\n2. Lighting an Extra Candle: No one knew how often Anne still thought of and loved her grandmother, lighting a special candle for her on her thirteenth birthday.",
+          "solution": "Her grandmother died in January 1942."
+        },
+        {
+          "id": "eng_170",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How does Robin Klein contrast parental expectations with a child's inner world in 'Amanda!'?",
+          "answer": "1. Continuous Nagging: Amanda's parent constantly corrects her posture, biting nails, finishing homework, cleaning shoes, and stopping chocolate.\n2. Silenced Daydreaming: Rather than arguing back, Amanda withdraws into calm imaginative roles (mermaid, orphan, Rapunzel).\n3. Warning Against Excess Control: The poem reminds parents that over-instructing stifles a child's natural joy and leaves them appearing 'moody'.",
+          "solution": "Highlights the gap between adult discipline and child freedom."
         }
       ]
     },
@@ -312,7 +604,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What are the traditional bakers of Goa known as?",
-          "options": ["Kabai", "Pader", "Bol", "Bolinhas"],
+          "options": [
+            "Kabai",
+            "Pader",
+            "Bol",
+            "Bolinhas"
+          ],
           "correctOptionIndex": 1,
           "answer": "Pader",
           "solution": "Portuguese bread-sellers in Goa are traditionally called 'paders'."
@@ -322,7 +619,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Coorg (Kodagu) is the smallest district of which Indian state?",
-          "options": ["Kerala", "Goa", "Karnataka", "Tamil Nadu"],
+          "options": [
+            "Kerala",
+            "Goa",
+            "Karnataka",
+            "Tamil Nadu"
+          ],
           "correctOptionIndex": 2,
           "answer": "Karnataka",
           "solution": "Coorg lies midway between Mysore and Mangalore in Karnataka and is famous for coffee and rainforests."
@@ -348,7 +650,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "How was the baker's attire 'kabai' described in 'A Baker from Goa'?",
-          "answer": "It was a single-piece long frock reaching down to the knees.",
+          "answer": "1. Earlier Traditional 'Kabai': In olden Portuguese days, Goan bakers wore a distinctive single-piece long frock reaching down to the knees known as the 'kabai'.\n2. Later Modified Dress: In the narrator's childhood, bakers wore a shirt and trousers that were shorter than full-length ones and longer than half-pants (still giving rise to the nickname 'padeir'/pader).",
           "solution": "Later, bakers wore a shirt and trousers slightly longer than half-pants."
         },
         {
@@ -356,7 +658,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Mention two legends about the discovery of tea narrated by Rajvir.",
-          "answer": "Chinese legend: a few leaves from burning twigs fell into Emperor's boiling water giving a delicious flavour. Indian legend: Bodhidharma cut off his eyelids so he wouldn't feel sleepy during meditation, and ten tea plants grew from them.",
+          "answer": "Legends About Discovery of Tea Narrated by Rajvir:\n1. The Chinese Emperor Legend: A Chinese emperor always boiled water before drinking it. One day, a few leaves from twigs burning under the pot accidentally fell into the boiling water, giving it a delicious flavour — those were tea leaves (2700 BC).\n2. The Indian Bodhidharma Legend: An ancient Buddhist ascetic named Bodhidharma felt sleepy during meditation and cut off his eyelids in determination.\n3. Growth of Tea Plants: Ten tea plants grew out of those eyelids, and their leaves boiled in hot water and drunk banished sleepiness.",
           "solution": "Tea was first drunk in China around 2700 BC."
         },
         {
@@ -364,7 +666,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What happens to the house when the trees move out into the forest in Adrienne Rich's poem 'The Trees'?",
-          "answer": "The glass breaks as the trees stumble forward into the night, and the smell of leaves and lichen still reaches inside the rooms like a whisper.",
+          "answer": "1. Quiet Departure During Night: In Adrienne Rich's poem, all night the roots work silently to disengage themselves from the cracks in the veranda floor, while leaves strain toward the glass and boughs shuffle like newly discharged clinic patients.\n2. Breaking of Confinement: Inside the house, the glass breaks like a mirror shattering as the trees stumble forward into the night, rushing out to the empty forest.\n3. Symbolic Meaning: Literally, nature breaks free from indoor decoration; symbolically, the trees represent women breaking free from domestic confinement to reclaim independence and self-expression.",
           "solution": "The poem symbolises nature reclaiming freedom and women breaking confinement."
         },
         {
@@ -372,8 +674,78 @@
           "type": "LONG",
           "marks": 4,
           "question": "Describe the people, martial traditions, and natural beauty of Coorg.",
-          "answer": "Coorg is home to evergreen rainforests, spices, coffee plantations, and hospitable, fiercely independent Kodavu people.",
+          "answer": "Portrait of Coorg (Kodagu):\n1. Scenic Natural Beauty: Coorg, the smallest district of Karnataka located midway between Mysore and Mangalore, is a land of rolling hills, evergreen rainforests, mist-covered valleys, and fragrant coffee and spice plantations.\n2. Brave People & Heritage: Its fiercely independent people, the Kodavus, are believed to be of Greek (Alexander's army) or Arabic origin — reflected in their traditional black coat with embroidered waist-belt called 'kuppia'.\n3. Proud Martial Traditions: Coorgi homes cherish tales of valour. The Coorg Regiment is one of the most decorated in the Indian Army, and General Cariappa (first Chief of Indian Army) was a Coorgi.\n4. Unique Privilege & Adventure: Even today, Kodavus are the only people in India permitted to carry firearms without a licence, and the region offers river rafting, rappelling, and mountain biking.",
           "solution": "Kodavus are possibly of Greek or Arabic descent (shown by the traditional black coat 'kuppia'). The Coorg Regiment is one of the most decorated in the Indian Army, and Kodavus are permitted to carry firearms without a licence."
+        },
+        {
+          "id": "eng_117",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What was the monthly bread account in Goa traditionally recorded on?",
+          "answer": "A wall in pencil",
+          "solution": "Bills were settled at the end of every month."
+        },
+        {
+          "id": "eng_118",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Where is Coorg (Kodagu) situated?",
+          "options": [
+            "Between Mysore and coastal town of Mangalore",
+            "In Assam",
+            "Near Goa coast",
+            "Between Pune and Mumbai"
+          ],
+          "correctOptionIndex": 0,
+          "answer": "Between Mysore and coastal town of Mangalore",
+          "solution": "Smallest district of Karnataka."
+        },
+        {
+          "id": "eng_119",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why is the baker still considered essential in every Goan village?",
+          "answer": "1. Essential in Festivals & Weddings: Marriage gifts are meaningless without the sweet bread called 'bol', and cakes and bolinhas are a must for Christmas.\n2. Daily Family Need: The lady of the house must prepare sandwiches on her daughter's engagement, keeping the baker's furnace burning profitably.",
+          "solution": "Bakers in Goa traditionally had plump jackfruit-like physiques showing prosperity."
+        },
+        {
+          "id": "eng_120",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why did Pranjol's father, Mr Barua, praise Rajvir when they reached Dhekiabari Tea Estate?",
+          "answer": "1. Prior Research & Curiosity: Even before arriving in Assam, Rajvir had studied tea legends, harvest seasons, and cultivation thoroughly.\n2. Knowledge of Second Flush: Seeing the tea bushes sprouting new shoots, Rajvir accurately identified it as the second-flush (sprouting) period from May to July, which yields the best tea.\n3. Impressed Reaction: Surprised by his detailed accuracy, Mr Barua praised Rajvir for having done his homework carefully.",
+          "solution": "Contrasts Rajvir's excitement as a tourist with Pranjol's familiarity."
+        },
+        {
+          "id": "eng_171",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which river obtains its water from the evergreen hills and forests of Coorg?",
+          "options": [
+            "Godavari",
+            "Kaveri",
+            "Krishna",
+            "Narmada"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Kaveri",
+          "solution": "Mahaseer fish abound in Kaveri's waters."
+        },
+        {
+          "id": "eng_172",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "How did the baker announce his arrival every morning in Goan villages?",
+          "answer": "1. Jhang-Jhang Bamboo Sound: The baker arrived twice daily making the musical 'jhang, jhang' thud of his specially made bamboo staff.\n2. Carrying the Basket: One hand supported the bread basket on his head while the other banged the bamboo staff on the ground.",
+          "solution": "Children ran eagerly to meet him for bread-bangles."
+        },
+        {
+          "id": "eng_173",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Describe the scenic view of tea gardens seen by Rajvir from the train window in 'Tea from Assam'.",
+          "answer": "1. Sea of Tea Bushes: Against the backdrop of densely wooded hills, Rajvir saw a vast green sea of neatly pruned tea bushes stretching as far as his eyes could see.\n2. Shade Trees & Pluckers: Tall, sturdy shade-trees stood amidst miniature-looking tea plants, while doll-like figures with bamboo baskets plucked newly sprouted leaves.\n3. Smoking Tea Factory: In the distance stood an ugly factory building with tall chimneys billowing smoke.",
+          "solution": "Assam holds the largest concentration of tea plantations in the world."
         }
       ]
     },
@@ -387,7 +759,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Where did Gavin Maxwell get Mijbil the otter from?",
-          "options": ["Basra, Iraq", "Camusfearna, Scotland", "London", "Cairo"],
+          "options": [
+            "Basra, Iraq",
+            "Camusfearna, Scotland",
+            "London",
+            "Cairo"
+          ],
           "correctOptionIndex": 0,
           "answer": "Basra, Iraq",
           "solution": "His friend brought Mijbil from the Tigris marshes to the Consulate-General in Basra."
@@ -397,7 +774,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "How old was Valliammai (Valli) in 'Madam Rides the Bus'?",
-          "options": ["Six years", "Eight years", "Ten years", "Twelve years"],
+          "options": [
+            "Six years",
+            "Eight years",
+            "Ten years",
+            "Twelve years"
+          ],
           "correctOptionIndex": 1,
           "answer": "Eight years",
           "solution": "Valli was an eight-year-old curious girl who planned her maiden bus trip alone."
@@ -423,7 +805,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What game did Mijbil invent with a ping-pong ball in Maxwell's flat?",
-          "answer": "He placed the ping-pong ball at the high end of a sloping damaged suitcase lid and raced to catch it at the lower end.",
+          "answer": "1. Sloping Suitcase Trick: Mijbil discovered that if a ping-pong ball was placed on the higher end of Maxwell's damaged, sloping suitcase, it rolled smoothly down the length.\n2. Playful Chasing: He would dash around to the lower end, ambush the ball, hide it, and trot back happily to repeat the game for hours (besides juggling marbles on his belly).",
           "solution": "He also loved juggling marbles on his belly."
         },
         {
@@ -431,7 +813,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How did Valli save money for her first bus journey?",
-          "answer": "She thriftily resisted every temptation to buy peppermints, toys, balloons, and even riding the merry-go-round at the village fair.",
+          "answer": "1. Sacrificing Small Temptations: Eight-year-old Valli thriftily saved every stray coin that came her way, resisting the urge to buy peppermints, toys, balloons, and merry-go-round rides at the village fair.\n2. Strict Self-Discipline: She stifled every childhood desire just to gather the exact round-trip bus fare of sixty paise.\n3. Secret Planning: Alongside saving money, she carefully listened to regular commuters' conversations and planned her afternoon trip while her mother took a nap.",
           "solution": "Through strict self-control, she collected sixty paise."
         },
         {
@@ -439,7 +821,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why did Valli not look out of the window on her return journey after seeing the dead cow?",
-          "answer": "The sight of the young cow lying dead in blood dampened her excitement and made her reflect quietly on the fragility of life.",
+          "answer": "1. Shocking Sight of the Dead Cow: On her return bus journey, Valli saw the same young cow lying dead by the roadside in a pool of blood, struck by a speeding vehicle.\n2. Sudden Shift from Joy to Grief: Only minutes earlier during the onward ride, that same lively cow running frantically in front of the bus had made Valli laugh until tears rolled down her cheeks.\n3. Thoughtful Maturity: Haunted by how fragile and fleeting life can be, her cheerful enthusiasm vanished, and she stayed glued silently to her seat until reaching home.",
           "solution": "Earlier, the same cow had run joyfully in front of the bus, making Valli laugh."
         },
         {
@@ -447,8 +829,78 @@
           "type": "LONG",
           "marks": 4,
           "question": "How did Mijbil behave in the bathroom and why are otters fond of water?",
-          "answer": "Mijbil went wild with joy in the bathtub, plunging, rolling, and splashing every drop, and soon learned to turn on the tap himself.",
+          "answer": "Mijbil's Fascination With Water:\n1. Ecstasy in the Bathtub: When Maxwell took Mijbil into the bathroom two days after adopting him, the otter plunged straight into the bathtub and went wild with joy — plunging, rolling, and splashing water everywhere.\n2. Cleverness With the Tap: Within two days, Mijbil escaped to the bathroom on his own, jumped onto the tub rim, and turned the chromium tap with his paws until water flowed freely.\n3. Otter Instinct About Water: Maxwell explains that otters hold a firm belief that water must always be kept moving and spread about.\n4. Dislike of Still Water: Seeing still, static water in a bowl irritates an otter until it overturns or splashes every drop out.",
           "solution": "Maxwell notes that otters believe water must be kept on the move; static water irritates them until they splash and scatter it."
+        },
+        {
+          "id": "eng_121",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which poet wrote the six-line poem 'Fog' comparing fog to a little cat?",
+          "answer": "Carl Sandburg",
+          "solution": "Classic free-verse imagist poem."
+        },
+        {
+          "id": "eng_122",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "How long did Valli's complete one-way bus ride from her village to the town take?",
+          "options": [
+            "15 minutes",
+            "30 minutes",
+            "45 minutes",
+            "1 hour"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "45 minutes",
+          "solution": "It was 6 miles away, taking 45 minutes each way at 30 paise per trip."
+        },
+        {
+          "id": "eng_123",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "How does Carl Sandburg bring out similarities between the fog and a cat?",
+          "answer": "1. Silent Arrival & Departure: Just like a cat on little padded feet, fog enters noiselessly over harbour and city and moves away quietly.\n2. Watchful Sitting: It sits silently on its haunches looking over the harbour and city before vanishing mysteriously.",
+          "solution": "Extended metaphor compares natural fog to a silent cat."
+        },
+        {
+          "id": "eng_124",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Describe how Valli behaved with the bus conductor and fellow passengers during her first trip.",
+          "answer": "1. Independent Pride: When the jolly conductor tried calling her 'madam' and offering a hand, Valli firmly insisted she could board herself and was not a mere child.\n2. Refusing Free Treats: She politely declined the cold drink offered free by the conductor at the town terminus because she knew her limits.\n3. Curious & Self-Respecting: She stood on her seat to admire fields, palm trees, and the canal while firmly ignoring the elderly woman's intrusive questions.",
+          "solution": "Shows Valli's sharp dignity and self-reliance."
+        },
+        {
+          "id": "eng_174",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "To which zoological race did Maxwell's otter Mijbil belong (previously unknown to science)?",
+          "options": [
+            "Lutrogale perspicillata maxwelli",
+            "Lutra lutra",
+            "Panthera tigris",
+            "Canis lupus"
+          ],
+          "correctOptionIndex": 0,
+          "answer": "Lutrogale perspicillata maxwelli",
+          "solution": "Commonly called Maxwell's otter."
+        },
+        {
+          "id": "eng_175",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why did Gavin Maxwell decide to keep an otter instead of a dog?",
+          "answer": "1. Loss of Former Dog: Following the death of his pet dog Jonnie, Maxwell felt too heartbroken to keep another dog.\n2. Ideal Home Location: Camusfearna in Scotland was ringed by water a stone's throw from his door — ideal for raising an otter.",
+          "solution": "His friend suggested getting an otter from the Tigris marshes in Iraq."
+        },
+        {
+          "id": "eng_176",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Describe the chaos Mijbil caused on the flight from Basra to London.",
+          "answer": "1. Escape Into the Aisle: Kept in a box on Maxwell's knees, Mijbil suddenly vanished in a flash down the aircraft aisle.\n2. Panic Among Passengers: Squawks and shrieks erupted as a woman stood on her seat shouting 'A rat! A rat!', and Maxwell crawled on the floor getting smeared with curry.\n3. Air Hostess's Kind Help: An understanding air hostess guided Maxwell back to his seat, and Mijbil soon bounded onto his knees, nuzzling his face and neck.",
+          "solution": "Shows both Mijbil's mischief and his affectionate bond with Maxwell."
         }
       ]
     },
@@ -462,7 +914,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What did Buddha ask Kisa Gotami to bring to revive her dead child?",
-          "options": ["Holy river water", "A handful of mustard seeds from a house where no one had died", "Lotus petals", "Incense sticks"],
+          "options": [
+            "Holy river water",
+            "A handful of mustard seeds from a house where no one had died",
+            "Lotus petals",
+            "Incense sticks"
+          ],
           "correctOptionIndex": 1,
           "answer": "A handful of mustard seeds from a house where no one had died",
           "solution": "Buddha wanted Kisa Gotami to discover herself that death visits every family."
@@ -472,7 +929,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "In the play 'The Proposal', what are the names of the two dogs over which Lomov and Natalya argue?",
-          "options": ["Guess and Squeezer", "Bruno and Tricki", "Max and Mijbil", "Tiger and Caesar"],
+          "options": [
+            "Guess and Squeezer",
+            "Bruno and Tricki",
+            "Max and Mijbil",
+            "Tiger and Caesar"
+          ],
           "correctOptionIndex": 0,
           "answer": "Guess and Squeezer",
           "solution": "Lomov claims Guess is better, while Natalya insists her Squeezer is superior."
@@ -498,7 +960,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "What was the disputed land between Lomov and Chubukov called?",
-          "answer": "Oxen Meadows",
+          "answer": "1. Name of Disputed Land: The disputed piece of land between Ivan Lomov and the Chubukov family was called 'Oxen Meadows'.\n2. Cause of Quarrel: Although Lomov visited solely to propose marriage to Natalya, mentioning his ownership of Oxen Meadows sparked a bitter argument over whether the land belonged to Lomov's aunt's grandmother or Chubukov's peasants.",
           "solution": "Both families argued fiercely over the ownership of Oxen Meadows before Lomov could propose."
         },
         {
@@ -506,7 +968,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why does Buddha compare the life of mortals to ripe fruits and earthen vessels?",
-          "answer": "Just as ripe fruits are always in danger of falling and earthen vessels made by a potter end in being broken, every mortal life eventually ends in death.",
+          "answer": "1. Uncertainty of Human Life: Gautam Buddha compares human beings to ripe fruits that are constantly in danger of falling, and to earthen vessels made by a potter that must all break eventually.\n2. Universality of Death: Both young and old, foolish and wise, fall under the power of death without exception.\n3. Futility of Lamentation: Just as no weeping or grieving can save a broken vessel or bring back a dead person, wise individuals accept mortality calmly and attain peace.",
           "solution": "Neither weeping nor grieving can bring back the dead."
         },
         {
@@ -514,7 +976,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why did Lomov want to marry Natalya Stepanovna despite their frequent quarrels?",
-          "answer": "Lomov was 35 (a critical age), suffered from palpitations, wanted a quiet, regular married life, and considered Natalya an excellent, well-educated housekeeper.",
+          "answer": "1. Advancing Age & Health Anxiety: Lomov is thirty-five years old — which he calls a 'critical age' — and suffers from palpitations, trembling, and sleeplessness, longing for a quiet, regular domestic life.\n2. Practical Assessment of Natalya: He finds Natalya Stepanovna to be an excellent housekeeper, well-educated, and not bad-looking.\n3. Property & Convenience: Since their estates border each other and his late father admired the Chubukovs, he views the match as sensible and advantageous despite their quarrelsome nature.",
           "solution": "Their marriage was practical and neighbourly rather than romantic."
         },
         {
@@ -522,8 +984,78 @@
           "type": "LONG",
           "marks": 4,
           "question": "What lesson did Kisa Gotami learn at the end of 'The Sermon at Benares'?",
-          "answer": "She realised that she had been selfish in her grief and that death is common to all living beings.",
+          "answer": "Wisdom Learned by Kisa Gotami:\n1. Desperate Search for Cure: Overwhelmed with grief at her only son's death, Kisa Gotami went door to door begging for medicine until Buddha asked her for a handful of mustard seeds from a house where nobody had ever died.\n2. Awakening Through Shared Grief: Every household eagerly offered mustard seeds, yet every single house had lost a father, mother, child, or loved one.\n3. Realisation From Flickering City Lights: Sitting exhausted by the roadside at night, she watched city lights flicker up and then go dark — realising human lives similarly shine brightly and extinguish.\n4. Acceptance & True Peace: She understood that death is common to all and she had been selfish in her grief; peace comes only when one accepts the law of mortality and draws out the arrow of sorrow.",
           "solution": "Watching city lights flicker and extinguish made her understand that human lives similarly shine and fade. Peace of mind comes only when one surrenders selfishness and draws out the arrow of lamentation."
+        },
+        {
+          "id": "eng_125",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What was the real name of the dogs over whom Natalya and Lomov had their second huge quarrel?",
+          "answer": "Guess and Squeezer",
+          "solution": "Lomov praised Guess; Natalya praised Squeezer."
+        },
+        {
+          "id": "eng_126",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "What does 'yellow hair' symbolise in W.B. Yeats's poem 'For Anne Gregory'?",
+          "options": [
+            "Inner spiritual beauty",
+            "External physical attraction",
+            "Old age",
+            "Royal crown"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "External physical attraction",
+          "solution": "Only God loves a person for themselves alone, not merely external yellow hair."
+        },
+        {
+          "id": "eng_127",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why was Kisa Gotami disappointed even though every house gave her mustard seeds?",
+          "answer": "1. Buddha's Condition: Gautam Buddha had asked for a handful of mustard seeds from a house where no beloved one — child, husband, parent, or friend — had ever died.\n2. Universal Bereavement: Every household eagerly offered seeds, yet none could claim death had never visited them, proving death is universal.",
+          "solution": "Helped Kisa Gotami overcome selfish personal grief."
+        },
+        {
+          "id": "eng_128",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write a character sketch of Natalya Stepanovna based on Chekhov's one-act play 'The Proposal'.",
+          "answer": "Character Sketch of Natalya Stepanovna:\n1. Efficient Housekeeper & Young Woman: Natalya is twenty-five years old, well-educated, and an able housekeeper who manages her father's estate.\n2. Quick-Tempered & Argumentative: She gets excited easily over trivial matters — quarrelling furiously with Lomov first over Oxen Meadows and then over whose dog (Squeezer or Guess) is superior.\n3. Desperate for Marriage: Despite her tough pride, the moment she learns Lomov had come to propose, she screams in panic, bursts into tears, and orders her father to bring him back immediately.\n4. Practical Yet Petty: She marries Lomov largely out of societal and domestic convenience, yet resumes bickering over their dogs moments after getting engaged, creating Chekhov's gentle satire.",
+          "solution": "Highlight both her domestic competence and comic quarrelsomeness."
+        },
+        {
+          "id": "eng_177",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "At what age did Prince Siddhartha Gautama leave his royal palace in search of enlightenment?",
+          "options": [
+            "16 years",
+            "25 years",
+            "32 years",
+            "40 years"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "25 years",
+          "solution": "He wandered for seven years before gaining enlightenment under the Bodhi tree."
+        },
+        {
+          "id": "eng_178",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why did Anne Gregory want to dye her hair brown, black, or carrot in Yeats's poem?",
+          "answer": "1. Testing True Love: Anne Gregory wants to change her gorgeous yellow hair so young men will not fall in love merely with her outward hair colour.\n2. Desire to Be Loved for Herself: She wishes to be loved genuinely for her inner soul and true character alone.",
+          "solution": "Youthful beauty often attracts superficial admiration."
+        },
+        {
+          "id": "eng_179",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why did Prince Siddhartha renounce his royal palace, and what four sights moved him?",
+          "answer": "1. Four Awakening Sights: Shielded from sorrow until age twenty-five, Prince Siddhartha went hunting one day and saw a sick man, an aged man, a funeral procession, and a monk begging for alms.\n2. Deep Realisation: Witnessing sickness, old age, and death made him realise worldly luxury is temporary.\n3. Quest for Truth: Deeply moved, he left his royal wealth, wife, and child that night to seek enlightenment about ending human suffering.",
+          "solution": "After seven years of meditation he became 'The Buddha' (Awakened One)."
         }
       ]
     },
@@ -537,7 +1069,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "In 'A Triumph of Surgery', why did Tricki fall seriously ill?",
-          "options": ["Lack of food", "Overfeeding and lack of exercise", "Cold weather", "Snake bite"],
+          "options": [
+            "Lack of food",
+            "Overfeeding and lack of exercise",
+            "Cold weather",
+            "Snake bite"
+          ],
           "correctOptionIndex": 1,
           "answer": "Overfeeding and lack of exercise",
           "solution": "Mrs Pumphrey pampered Tricki with cream cakes, chocolates, and cod-liver oil without exercise."
@@ -547,7 +1084,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Who is the narrator of 'The Thief's Story'?",
-          "options": ["Anil", "Hari Singh", "Ausable", "Horace Danby"],
+          "options": [
+            "Anil",
+            "Hari Singh",
+            "Ausable",
+            "Horace Danby"
+          ],
           "correctOptionIndex": 1,
           "answer": "Hari Singh",
           "solution": "Hari Singh, a 15-year-old thief, narrates how Anil's kindness reformed him."
@@ -557,7 +1099,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "How did Ausable outwit Max in 'The Midnight Visitor'?",
-          "options": ["By fighting him", "By inventing a story about a non-existent balcony", "By calling the police beforehand", "By hiding under the bed"],
+          "options": [
+            "By fighting him",
+            "By inventing a story about a non-existent balcony",
+            "By calling the police beforehand",
+            "By hiding under the bed"
+          ],
           "correctOptionIndex": 1,
           "answer": "By inventing a story about a non-existent balcony",
           "solution": "When the waiter knocked, Max panicked thinking it was the police and jumped out of the window onto the imaginary balcony."
@@ -567,7 +1114,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What was Horace Danby's hobby in 'A Question of Trust'?",
-          "options": ["Collecting rare stamps", "Buying rare and expensive books", "Painting", "Gardening"],
+          "options": [
+            "Collecting rare stamps",
+            "Buying rare and expensive books",
+            "Painting",
+            "Gardening"
+          ],
           "correctOptionIndex": 1,
           "answer": "Buying rare and expensive books",
           "solution": "Horace robbed one safe every year solely to buy rare books through an agent."
@@ -577,7 +1129,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "What did Griffin discover in 'Footprints Without Feet'?",
-          "options": ["A time machine", "A drug that makes the human body transparent (invisible)", "A cure for fever", "Flying shoes"],
+          "options": [
+            "A time machine",
+            "A drug that makes the human body transparent (invisible)",
+            "A cure for fever",
+            "Flying shoes"
+          ],
           "correctOptionIndex": 1,
           "answer": "A drug that makes the human body transparent (invisible)",
           "solution": "Griffin was a brilliant yet lawless scientist who misused his invisibility formula."
@@ -587,7 +1144,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Which book opened the world of science to Richard Ebright?",
-          "options": ["The Travels of Monarch X", "Origin of Species", "Mother Goose", "Principia"],
+          "options": [
+            "The Travels of Monarch X",
+            "Origin of Species",
+            "Mother Goose",
+            "Principia"
+          ],
           "correctOptionIndex": 0,
           "answer": "The Travels of Monarch X",
           "solution": "His mother gifted him 'The Travels of Monarch X', inspiring him to tag monarch butterflies."
@@ -629,7 +1191,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "How did Dr Herriot treat Tricki at his surgery?",
-          "answer": "He gave Tricki no medicine or special food—only plenty of water for two days, followed by normal meals and energetic play with other dogs.",
+          "answer": "1. No Medicines or Surgery: Knowing Tricki's illness was due only to overfeeding and lack of exercise, Dr Herriot gave him no medicinal treatment at all.\n2. Regulated Diet & Exercise: For the first two days he kept Tricki strictly on plenty of water with zero food, and gradually let him run, play, and compete for food with the other lively dogs — transforming him into a hard-muscled dog in two weeks.",
           "solution": "Within two weeks Tricki became muscular and energetic."
         },
         {
@@ -637,7 +1199,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Why did Hari Singh return to Anil with the stolen 600 rupees?",
-          "answer": "He realised that learning to read and write with Anil could earn him lifelong respect and far more than a few hundred stolen rupees.",
+          "answer": "1. Realisation of True Value of Education: Walking to the station with the stolen 600 rupees, Hari Singh realised that Anil was genuinely teaching him to read, write whole sentences, and earn respect — far greater than stealing a few hundred rupees.\n2. Touch of Trust & Kindness: Remembering Anil's completely trusting face and warmth, Hari felt deep guilt and quietly slipped back to return the damp notes under the mattress.",
           "solution": "Anil's trust also touched Hari's conscience."
         },
         {
@@ -645,7 +1207,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why was Griffin wandering the streets of London without clothes?",
-          "answer": "To take revenge on his landlord who tried to eject him, Griffin set fire to the house and swallowed his drug to escape invisibly without clothes.",
+          "answer": "1. Escape After Burning Landlord's House: To take revenge on his landlord who tried to evict him, Griffin swallowed his rare invisibility drugs and set fire to the house, escaping unseen.\n2. Invisibility Condition: Because solid clothes remained visible while his body turned transparent like glass, Griffin had to throw off all clothes and wander London's bitter January streets naked, shivering, and penniless.",
           "solution": "He remained invisible only when completely naked."
         },
         {
@@ -653,7 +1215,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "What qualities are essential for becoming a scientist, according to 'The Making of a Scientist'?",
-          "answer": "A first-rate mind, keen curiosity, and the will to win for the right reasons.",
+          "answer": "Three Essential Qualities of a Scientist (from Richard Ebright's Life):\n1. First-Rate Mind & Curiosity: According to the author, a true scientist needs sharp intellect coupled with an unending curiosity to ask 'why' and 'how' (like Ebright collecting all 25 butterfly species by Grade 2).\n2. Spirit of Hard Work & Experimentation: Real science goes beyond neat displays — after losing once at the County Science Fair, Ebright worked tirelessly on real experiments (insect hormones and cell DNA).\n3. Will to Win for the Right Reasons: Rather than chasing prizes or vanity, he sought excellence out of genuine passion to discover truth.",
           "solution": "Richard Ebright demonstrated all three from childhood."
         },
         {
@@ -661,7 +1223,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Why did Bholi refuse to marry Bishamber Nath at the wedding mandap?",
-          "answer": "Bishamber demanded 5,000 rupees as dowry after seeing pockmarks on Bholi's face, humiliating her father Ramlal.",
+          "answer": "1. Humiliation & Greed of Bishamber: When the veil slipped back and Bishamber saw Bholi's pock-marks, the elderly lame grocer shamelessly demanded five thousand rupees dowry from her helpless father.\n2. Courage From Education: Watching her father place his turban in humility at Bishamber's feet, educated Bholi threw the garland into the sacred fire and refused to marry a heartless, greedy coward.\n3. Declaration of Self-Respect: She boldly declared she would stay single, serve her parents in their old age, and teach in the very school where she learnt courage.",
           "solution": "Education had given Bholi confidence and self-respect to reject a greedy, mean husband."
         },
         {
@@ -669,7 +1231,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "How did Matilda and her husband replace the lost necklace, and what was the irony at the end?",
-          "answer": "They bought a real diamond necklace for 36,000 francs using savings and heavy loans, working ten miserable years to repay it.",
+          "answer": "1. Huge Debt & Ten Years of Hardship: Unable to find Madame Forestier's lost diamond necklace, Matilda and Mr Loisel bought a real diamond replacement for 36,000 francs by spending his 18,000-franc inheritance and borrowing the rest at crushing interest. They shifted to a tiny attic, dismissed the maid, and worked gruelling jobs for ten long years to repay the debt.\n2. Cruel Irony at the End: Years later, worn out and aged prematurely, Matilda confessed the truth to Forestier — only to learn that the original necklace was false (imitation paste) worth scarcely 500 francs!",
           "solution": "The irony was that Madame Forestier's original necklace was paste (artificial) worth at most 500 francs."
         },
         {
@@ -677,7 +1239,7 @@
           "type": "LONG",
           "marks": 4,
           "question": "Describe the role of Bholi's teacher in transforming her life.",
-          "answer": "Her school teacher spoke softly and lovingly, removed Bholi's fear of stammering, and encouraged her to study and speak boldly.",
+          "answer": "Role of Bholi's Teacher in Transforming Her Life:\n1. Gentle Empathy Over Mockery: Unlike everyone else who mocked Sulekha ('Bholi' — the simpleton) for her stammering and pock-marks, her school teacher spoke to her in a soft, soothing voice on her very first day.\n2. Removing Deep Fear: Seeing friendly pictures on the classroom wall and receiving warm encouragement ('Put the fear out of your heart'), Bholi felt hope blossom inside her.\n3. Patience & Confidence Building: Patiently helping her pronounce her own name clearly and gifting her books, the teacher nurtured Bholi into an educated, articulate young woman.\n4. Ultimate Empowerment: Years later, the teacher watched silently with proud satisfaction as Bholi boldly rejected a greedy groom at the mandap — like an artist admiring the masterpiece she had shaped.",
           "solution": "From a neglected, frightened girl, Sulekha grew into a courageous, educated young woman who stood up against dowry and vowed to serve her parents and teach in her village school."
         },
         {
@@ -685,8 +1247,158 @@
           "type": "LONG",
           "marks": 4,
           "question": "Compare Anil's treatment of Hari Singh with ordinary people's reaction to thieves, and explain how trust reforms a person.",
-          "answer": "Anil knew Hari had stolen the money because the notes were damp from the rain, yet he neither scolded him nor handed him to the police.",
+          "answer": "Power of Trust in Reforming Hari Singh:\n1. Ordinary Reaction vs Anil's Calmness: Most people like a greedy man show fear, a rich man shows anger, or a poor man shows acceptance when robbed. Anil, though aware of the theft (the notes were still damp from night rain), showed neither anger nor handed Hari to the police.\n2. Silent Forgiveness: Instead of scolding Hari the next morning, Anil cheerfully offered him tea and handed him a fifty-rupee note, announcing he would now be paid regularly.\n3. Hope Through Education: Anil promised to start teaching him to write whole sentences that very day — offering Hari a dignified future rather than a life of crime.\n4. Complete Moral Transformation: Overwhelmed by Anil's unconditional trust and kindness, Hari Singh smiled effortlessly, permanently reformed from a young thief into an honest learner.",
           "solution": "By silently forgiving Hari and paying him fifty rupees while promising to teach him sentences, Anil awakened Hari's self-respect and permanently reformed him."
+        },
+        {
+          "id": "eng_129",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Who outwitted Max using an imaginary balcony story in 'The Midnight Visitor'?",
+          "answer": "Ausable",
+          "solution": "Ausable's quick presence of mind defeated the armed spy Max."
+        },
+        {
+          "id": "eng_130",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Which innocent nursery rhyme book accidentally scared Think-Tank off from invading Earth?",
+          "answer": "Mother Goose",
+          "solution": "Think-Tank misinterpreted humorous rhymes like Humpty Dumpty as deadly threats."
+        },
+        {
+          "id": "eng_131",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Who outsmarted Horace Danby at Shotover Grange by pretending to be the lady of the house?",
+          "options": [
+            "Madame Forestier",
+            "A young lady thief in red",
+            "Mrs Hall",
+            "Fowler"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "A young lady thief in red",
+          "solution": "She got him to break open the safe without gloves, leaving his fingerprints behind."
+        },
+        {
+          "id": "eng_132",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "In 'A Triumph of Surgery', Mrs Pumphrey thought Tricki was suffering from _____ and gave him extra malt and cod-liver oil.",
+          "answer": "malnutrition",
+          "solution": "In reality, Tricki suffered from severe overfeeding and lack of exercise."
+        },
+        {
+          "id": "eng_133",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why did Fowler initially feel let down on meeting the secret agent Ausable?",
+          "answer": "1. Unromantic Appearance: Expecting a thrilling, mysterious spy, Fowler found Ausable very fat and sloppy with a strong American accent despite twenty years in Paris.\n2. Boring Setting: Ausable lived in a small, gloomy room on the sixth floor of a musty French hotel rather than in glamorous danger.",
+          "solution": "Ausable proved appearances are deceptive through sharp wit."
+        },
+        {
+          "id": "eng_134",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why did Mrs Pumphrey wring her hands saying 'This is a triumph of surgery!'?",
+          "answer": "1. Remarkable Physical Recovery: Two weeks earlier, Tricki had been brought like a bloated sausage unable to move; now he leaped straight into Mrs Pumphrey's lap as a lithe, energetic dog.\n2. Ignorance of Simple Care: Unaware that Tricki needed only balanced food and exercise, she attributed the cure to Dr Herriot's 'surgical skill'.",
+          "solution": "Provides gentle irony in the story's title."
+        },
+        {
+          "id": "eng_135",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did Ausable convince Max that there was a balcony outside his hotel room window, and what happened next?",
+          "answer": "1. Calm Fabrication: Without flinching at Max's pistol, Ausable complained calmly that someone had entered through the balcony beneath his window for the second time that month.\n2. Convincing Details: He falsely claimed the balcony belonged to the adjacent apartment and that hotel management ignored his complaints.\n3. Trap Sprung by the Knock: When waiter Henry knocked at the door, Ausable bluffed that it was the police checking on the secret paper; terrified Max jumped over the sill thinking a balcony was below and fell six floors down.",
+          "solution": "Demonstrates intelligence conquering armed force."
+        },
+        {
+          "id": "eng_136",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why was Horace Danby arrested despite being an otherwise honest locksmith?",
+          "answer": "1. Annual Robbery Habit: Horace robbed one rich safe every year specifically to buy rare, expensive books through an agent.\n2. Deceived at Shotover Grange: Mistaking a clever young woman thief for the house owner, he trusted her story that she had forgotten the safe number.\n3. No Gloves Mistake: To please her, he took off his gloves, opened the safe, and handed her the jewels — leaving his fingerprints everywhere for police to arrest him two days later.",
+          "solution": "Illustrates 'there is no honour among thieves'."
+        },
+        {
+          "id": "eng_137",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "What curious incidents occurred in Griffin's study room at Mrs Hall's inn in Iping?",
+          "answer": "1. Empty Room With Locked Door: Entering Griffin's open room, Mr and Mrs Hall found nobody inside, though the bedclothes were cold and his bandages lay scattered.\n2. Flying Hat & Charging Chair: Suddenly Mrs Hall's hat leapt off the bedpost and struck her face, while the bedroom chair sprang alive and charged straight at her legs.\n3. Terrified Panic: The chair pushed both of them out of the room and slammed the door shut, convincing villagers the furniture was bewitched.",
+          "solution": "Griffin was invisible inside the room."
+        },
+        {
+          "id": "eng_138",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Explain how 'The Book That Saved the Earth' uses comedy to show that half-baked knowledge is dangerous.",
+          "answer": "Role of Humour & Lesson in 'The Book That Saved the Earth':\n1. Arrogant Ruler Think-Tank: Think-Tank boasts of having the mightiest brain in the universe, yet panics over simple Earth objects.\n2. Absurd Misinterpretations: When Martian crew members land in a library, Think-Tank first guesses books are 'sandwiches' and orders Omega to eat one, then guesses they are communication devices for listening.\n3. Panic Over Mother Goose Rhymes: Taking vitamin pills, Noodle/Omega read nursery rhymes like 'Mistress Mary' and 'Humpty Dumpty'. Seeing Humpty Dumpty's egg-shaped picture resembling his own balloon head, Think-Tank fears Earthlings plan to capture Mars Central Control!\n4. Satirical Victory: Without firing a single shot, an ordinary nursery rhyme book drives the mighty Martian fleet away to Alpha Centauri — proving half-baked arrogance makes a fool of even powerful leaders.",
+          "solution": "Play set in the 25th century looking back at the 20th century."
+        },
+        {
+          "id": "eng_139",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Describe the role of Richard Ebright's mother in shaping him into a world-class scientist.",
+          "answer": "Introduction: Behind Richard Ebright's famous breakthroughs on monarch butterflies and cell DNA stood the tireless encouragement of his devoted mother.\n\n1. Constant Companion After Father's Death: When Richard lost his father in third grade, he became his mother's whole life; she filled his evenings with meaningful learning activities.\n2. Providing Scientific Tools: She bought him telescopes, microscopes, cameras, mounting materials, and other equipment to nurture his curiosity.\n3. Fueling His Interest With Travel & Books: Noticing his passion for collecting butterflies, she took him on trips and gifted him the pivotal book 'The Travels of Monarch X', opening the world of science to him.\n4. Encouraging Critical Inquiry: Instead of forcing him, she patiently found work for his restless mind — physical challenges and learning tasks he genuinely loved.\n\nConclusion: Through love, books, instruments, and guidance, Ebright's mother laid the foundation for a top-class research scientist.",
+          "solution": "Covers all NCERT 'Making of a Scientist' points cleanly."
+        },
+        {
+          "id": "eng_180",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "Mrs Pumphrey sent fresh eggs, wine, and brandy to Dr Herriot's clinic for Tricki, which Dr Herriot and his partners happily enjoyed themselves.",
+          "answer": "True",
+          "solution": "Giving rich wine/brandy to an overfed dog would ruin his recovery, so Dr Herriot enjoyed the treats sensibly."
+        },
+        {
+          "id": "eng_181",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which quality best describes Anil in 'The Thief's Story'?",
+          "options": [
+            "Suspicious and harsh",
+            "Easy-going, kind and trusting",
+            "Boastful and greedy",
+            "Strict and impatient"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Easy-going, kind and trusting",
+          "solution": "Anil's kindness reformed Hari Singh permanently."
+        },
+        {
+          "id": "eng_182",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Why was Sulekha called 'Bholi' by everyone in her village and family?",
+          "answer": "1. Childhood Brain Injury: At ten months old, Sulekha fell off a cot onto her head, perhaps damaging part of her brain.\n2. Slow Speech & Simple Nature: She stayed a slow learner who began speaking only at age five and stammered badly, earning the nickname 'Bholi' (the simpleton).",
+          "solution": "At age two, smallpox also left deep black pock-marks across her face."
+        },
+        {
+          "id": "eng_183",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Why was Bholi reluctant to go to school at first, and what changed her mind?",
+          "answer": "1. Fear of Abandonment: Remembering how their old cow Lakshmi was turned out and sold, frightened Bholi feared she too was being sold away when her father gripped her hand.\n2. Special Care Before Leaving: For the first time she received a clean dress, a bath, and oil rubbed into her dry matted hair.\n3. Warm Welcome at School: Seeing bright colourful pictures of animals on the wall and hearing the teacher's loving voice convinced Bholi that school was far better than home.",
+          "solution": "Marks the turning point of Sulekha's life."
+        },
+        {
+          "id": "eng_184",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "How did Matilda's pride and dissatisfaction cause her ten years of misery in 'The Necklace'?",
+          "answer": "1. Craving Beyond Means: Always dreaming of wealth, jewels, and luxury, Matilda refused to attend the Ministry ball in simple natural flowers.\n2. Borrowing a Diamond Necklace: To look grand, she borrowed a sparkling necklace from Madame Forestier and carelessly lost it after the ball.\n3. Unspoken Truth: Out of pride, she did not confess the loss to Forestier, ruining her youth and husband's savings in buying a costly replacement.",
+          "solution": "One honest confession would have revealed it was artificial paste!"
+        },
+        {
+          "id": "eng_185",
+          "type": "LONG",
+          "marks": 4,
+          "question": "'Griffin was rather a lawless person.' Discuss this statement with examples from 'Footprints Without Feet'.",
+          "answer": "Griffin's Lawless & Misused Genius:\n1. Arson Against Landlord: Disliked by his landlord who tried to eject him, Griffin spitefully set the landlord's house on fire before turning invisible.\n2. Theft in London Store & Theatrical Shop: Breaking into a closed London store for warmth and food, and later hitting the Drury Lane shopkeeper from behind to rob his cash, showed utter disregard for law.\n3. Burglary at Clergyman's House: Strapped for money in Iping, invisible Griffin broke into the clergyman's study desk and stole housekeeping money.\n4. Violence Against Constable Jaffers: Instead of surrendering peacefully when exposed, he knocked out Mrs Hall's husband/Jaffers and assaulted village bystanders.\nConclusion: Thus Griffin turned a brilliant scientific discovery into an instrument of crime rather than human welfare.",
+          "solution": "Classic contrast: Ebright (constructive scientist) vs Griffin (lawless scientist)."
         }
       ]
     },
@@ -700,7 +1412,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Choose the correct form of the verb: She _____ to school every day.",
-          "options": ["go", "goes", "going", "gone"],
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
           "correctOptionIndex": 1,
           "answer": "goes",
           "solution": "Habitual action with third-person singular subject ('She') takes simple present 'goes'."
@@ -710,7 +1427,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Fill in with the right determiner: How _____ sugar do you take in tea?",
-          "options": ["many", "much", "few", "several"],
+          "options": [
+            "many",
+            "much",
+            "few",
+            "several"
+          ],
           "correctOptionIndex": 1,
           "answer": "much",
           "solution": "'Sugar' is an uncountable noun, so 'much' is used."
@@ -720,7 +1442,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Choose the correct modal: _____ I come in, sir? (polite permission)",
-          "options": ["Must", "May", "Should", "Will"],
+          "options": [
+            "Must",
+            "May",
+            "Should",
+            "Will"
+          ],
           "correctOptionIndex": 1,
           "answer": "May",
           "solution": "'May' is the standard formal modal for seeking permission."
@@ -730,7 +1457,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "Choose the correct preposition: He is fond _____ classical music.",
-          "options": ["in", "at", "of", "from"],
+          "options": [
+            "in",
+            "at",
+            "of",
+            "from"
+          ],
           "correctOptionIndex": 2,
           "answer": "of",
           "solution": "The adjective 'fond' always collocates with the preposition 'of'."
@@ -788,7 +1520,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Change into Passive Voice: 'The teacher is teaching English.'",
-          "answer": "English is being taught by the teacher.",
+          "answer": "Passive Voice:\n1. Transformed Sentence: English is being taught by the teacher.\n2. Grammar Rule Applied: Active Present Continuous (Subject + is/am/are + V1-ing + Object) converts to Passive (Object + is/am/are + being + V3 + by + Subject).",
           "solution": "Present continuous passive structure: Object + is/am/are + being + V3 + by + Subject."
         },
         {
@@ -796,7 +1528,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Change into Indirect Speech: He said to me, \"I am reading a book.\"",
-          "answer": "He told me that he was reading a book.",
+          "answer": "Indirect Speech:\n1. Transformed Sentence: He told me that he was reading a book.\n2. Grammar Rules Applied: Reporting verb 'said to' becomes 'told'; inverted commas replaced by 'that'; first-person pronoun 'I' changes to 'he'; Present Continuous changes to Past Continuous ('was reading').",
           "solution": "'Said to' -> 'told'; 'I' -> 'he'; present continuous -> past continuous."
         },
         {
@@ -804,7 +1536,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "Combine using 'unless': 'If you do not run fast, you will miss the bus.'",
-          "answer": "Unless you run fast, you will miss the bus.",
+          "answer": "Combined Sentence Using 'Unless':\n1. Answer: Unless you run fast, you will miss the bus.\n2. Grammar Note: 'Unless' carries a negative meaning ('if ... not'), so 'If you do not' is replaced directly with 'Unless you'.",
           "solution": "'Unless' means 'if ... not', so 'do not' is removed."
         },
         {
@@ -812,7 +1544,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Do as directed: (a) Rewrite in negative: 'He did his work.' (b) Combine with 'so...that': 'The tea is very hot. I cannot drink it.'",
-          "answer": "(a) He did not do his work. (b) The tea is so hot that I cannot drink it.",
+          "answer": "Do as Directed:\n(a) Negative Sentence: He did not do his work.\n    (Rule: In Simple Past, main verb 'did' uses auxiliary 'did not' + base verb 'do'.)\n(b) Combined with 'so ... that': The tea is so hot that I cannot drink it.\n    (Rule: 'very' is replaced by 'so' before the adjective, and 'that' joins the result clause.)",
           "solution": "In simple past negative, 'did' (main verb) takes 'did not do'. 'Very' changes to 'so ... that'."
         },
         {
@@ -820,7 +1552,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Rearrange the jumbled words to form meaningful sentences: (a) is / health / wealth / good / real (b) never / goes / hard / waste / work.",
-          "answer": "(a) Good health is real wealth. (b) Hard work never goes waste.",
+          "answer": "Rearranged Meaningful Sentences:\n(a) Good health is real wealth.\n    (Order: Adjective 'Good' + Noun 'health' + Verb 'is' + Complement 'real wealth'.)\n(b) Hard work never goes waste.\n    (Order: Subject 'Hard work' + Adverb 'never' + Verb 'goes' + Complement 'waste'.)",
           "solution": "Follow standard Subject + Verb + Object/Complement order."
         },
         {
@@ -828,8 +1560,181 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Fill in the correct tense of the verbs in brackets: (a) When I reached the station, the train _____ (leave). (b) If it rains, we _____ (stay) at home.",
-          "answer": "(a) had left, (b) shall/will stay",
+          "answer": "Correct Verb Tense Fill-ins:\n(a) When I reached the station, the train had left.\n    (Rule: Earlier of two past actions takes Past Perfect: had + V3.)\n(b) If it rains, we will stay at home.\n    (Rule: First conditional: If + Simple Present, Simple Future 'will + V1'.)\n(c) Tip: Check time clauses carefully to match verb sequence.",
           "solution": "(a) Earlier past action uses Past Perfect ('had left'). (b) First conditional uses Simple Future ('will stay')."
+        },
+        {
+          "id": "eng_140",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Fill in the correct modal: _____ I come in, Sir? (formal permission)",
+          "answer": "May",
+          "solution": "'May' expresses formal permission."
+        },
+        {
+          "id": "eng_141",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Identify the correct sentence: Neither the teacher nor the students _____ present yesterday.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "has"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "were",
+          "solution": "With 'neither...nor', verb agrees with the nearer subject ('students' -> plural 'were')."
+        },
+        {
+          "id": "eng_142",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Fill in the correct preposition: He has been living in Bhopal _____ 2015.",
+          "options": [
+            "for",
+            "from",
+            "since",
+            "in"
+          ],
+          "correctOptionIndex": 2,
+          "answer": "since",
+          "solution": "'Since' is used with a fixed point of time (2015); 'for' with duration."
+        },
+        {
+          "id": "eng_143",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "He is _____ honest man who always speaks the truth. (a / an / the)",
+          "answer": "an",
+          "solution": "'Honest' begins with a silent 'h' and a vowel sound ('o')."
+        },
+        {
+          "id": "eng_144",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "Work hard _____ you will fail in the examination. (or / and / but)",
+          "answer": "or",
+          "solution": "'Or' introduces the negative alternative consequence."
+        },
+        {
+          "id": "eng_145",
+          "type": "TRUE_FALSE",
+          "marks": 1,
+          "question": "In the sentence 'He is junior than me', the word 'than' is grammatically correct.",
+          "answer": "False",
+          "solution": "Latin adjectives like junior, senior, superior, prefer take 'to' ('junior to me')."
+        },
+        {
+          "id": "eng_146",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Combine using a relative clause ('who'): 'A man is standing at the gate. He is my uncle.'",
+          "answer": "1. Combined Sentence: The man who is standing at the gate is my uncle.\n2. Grammar Rule: 'A' becomes specific 'The', and 'He' is replaced by relative pronoun 'who' directly after 'The man'.",
+          "solution": "Relative pronoun 'who' refers to people."
+        },
+        {
+          "id": "eng_147",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Change into Passive Voice: (a) Who wrote this letter? (b) Open the window.",
+          "answer": "(a) By whom was this letter written?\n    (Rule: 'Who' changes to 'By whom' in passive voice.)\n(b) Let the window be opened.\n    (Rule: Imperative sentences convert via 'Let + Object + be + V3'.)",
+          "solution": "Key passive voice transformations tested in MP Board."
+        },
+        {
+          "id": "eng_148",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Do as directed: (a) Rewrite using 'too...to': 'He is so weak that he cannot walk.' (b) Change to Present Perfect: 'She writes a letter.' (c) Make interrogative: 'They played cricket.'",
+          "answer": "(a) He is too weak to walk.\n    (Rule: Replace 'so ... that he cannot' with 'too ... to + V1'.)\n(b) She has written a letter.\n    (Rule: Singular subject takes 'has + V3'.)\n(c) Did they play cricket?\n    (Rule: Simple past interrogative places 'Did' before subject and uses base verb 'play'.)",
+          "solution": "Master MP Board Section C Do-as-Directed patterns."
+        },
+        {
+          "id": "eng_149",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Change into Indirect Speech: (a) Sita said to Ram, \"I will help you tomorrow.\" (b) The teacher said, \"Honesty is the best policy.\"",
+          "answer": "(a) Sita told Ram that she would help him the next day.\n    (Rules: 'will' -> 'would', 'I' -> 'she', 'you' -> 'him', 'tomorrow' -> 'the next day'.)\n(b) The teacher said that honesty is the best policy.\n    (Rule: Universal truths do not change tense in indirect speech.)",
+          "solution": "Universal truth stays in simple present tense."
+        },
+        {
+          "id": "eng_150",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Correct the errors in these sentences: (a) She do not likes coffee. (b) I have much friends. (c) He has been sleeping since three hours.",
+          "answer": "(a) She does not like coffee.\n    (Singular subject 'She' takes 'does not' + base verb 'like'.)\n(b) I have many friends.\n    ('Friends' is countable plural, so use 'many' instead of 'much'.)\n(c) He has been sleeping for three hours.\n    (Duration of 3 hours takes 'for', not 'since'.)",
+          "solution": "Common board-exam error-spotting items."
+        },
+        {
+          "id": "eng_186",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "Complete the proverb with the correct determiner: A little knowledge is _____ dangerous thing.",
+          "answer": "a",
+          "solution": "Fixed expression: 'A little knowledge is a dangerous thing'."
+        },
+        {
+          "id": "eng_187",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Fill in the correct verb: Bread and butter _____ my favourite breakfast.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "is",
+          "solution": "When two nouns represent one single dish/idea, use singular verb 'is'."
+        },
+        {
+          "id": "eng_188",
+          "type": "FILL_BLANK",
+          "marks": 1,
+          "question": "We _____ obey the traffic rules strictly. (must / may / might)",
+          "answer": "must",
+          "solution": "'Must' expresses strong duty or obligation."
+        },
+        {
+          "id": "eng_189",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Combine using 'No sooner ... than': 'As soon as the thief saw the police, he ran away.'",
+          "answer": "1. Transformed Sentence: No sooner did the thief see the police than he ran away.\n2. Rule: 'As soon as' becomes 'No sooner did + subject + V1', and the comma becomes 'than'.",
+          "solution": "Remember inverted auxiliary 'did' before subject and base verb 'see'."
+        },
+        {
+          "id": "eng_190",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Rewrite the sentence using 'used to' correctly: 'Earlier he walked five kilometres daily.'",
+          "answer": "1. Transformed Sentence: Earlier he used to walk five kilometres daily.\n2. Rule: 'used to + V1' expresses a regular past habit that no longer continues.",
+          "solution": "Always follow 'used to' with the base verb form (walk)."
+        },
+        {
+          "id": "eng_191",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Fill in the blanks using correct determiners (some / any / much / many): (a) There isn't _____ milk left in the jug. (b) I have bought _____ fresh apples. (c) How _____ students attended the seminar?",
+          "answer": "(a) There isn't any milk left in the jug.\n    ('any' is used in negative sentences with uncountable nouns.)\n(b) I have bought some fresh apples.\n    ('some' is used in affirmative sentences.)\n(c) How many students attended the seminar?\n    ('many' is used with plural countable nouns like students.)",
+          "solution": "Check sentence polarity (positive vs negative) and countability."
+        },
+        {
+          "id": "eng_192",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Convert these active voice sentences to Passive Voice: (a) Someone stole my bicycle. (b) Did you finish the homework? (c) Children like sweets.",
+          "answer": "(a) My bicycle was stolen.\n    (Vague agent 'by someone' is omitted in good passive style.)\n(b) Was the homework finished by you?\n    (Simple past interrogative starts with Was/Were + Object + V3.)\n(c) Sweets are liked by children.\n    (Simple present plural object takes 'are + V3'.)",
+          "solution": "Preserve the original tense and sentence type (question/statement)."
+        },
+        {
+          "id": "eng_193",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Translate the following Hindi sentences into correct English (MP Board Translation Pattern): (a) मैं कल भोपाल जाऊँगा। (b) सुबह से वर्षा हो रही है। (c) ईमानदारी सबसे अच्छी नीति है।",
+          "answer": "(a) I will go to Bhopal tomorrow. (Simple Future)\n(b) It has been raining since morning. (Present Perfect Continuous with point of time 'since')\n(c) Honesty is the best policy. (Simple Present proverb)",
+          "solution": "Check verb tense, 'since/for', and subject-verb agreement."
         }
       ]
     },
@@ -843,7 +1748,12 @@
           "type": "MCQ",
           "marks": 1,
           "question": "In a formal application to the Principal, the most appropriate salutation is:",
-          "options": ["Dear Friend", "Respected Sir/Madam", "Hey Principal", "Yours lovingly"],
+          "options": [
+            "Dear Friend",
+            "Respected Sir/Madam",
+            "Hey Principal",
+            "Yours lovingly"
+          ],
           "correctOptionIndex": 1,
           "answer": "Respected Sir/Madam",
           "solution": "Formal school applications use 'Respected Sir/Madam' or 'Sir/Madam'."
@@ -869,7 +1779,7 @@
           "type": "VERY_SHORT",
           "marks": 2,
           "question": "List the essential parts of a formal letter / application.",
-          "answer": "Sender's address, Date, Receiver's designation and address, Subject, Salutation, Body, Subscription, and Signature/Name.",
+          "answer": "Essential Parts of a Formal Letter / Application (MP Board Format):\n1. Receiver's Designation & Address (e.g., To, The Principal, Govt. H.S.S. ...), Date, and clear Subject Line stating purpose briefly.\n2. Polite Salutation (Respected Sir/Madam), concise Main Body (stating issue & request), Courteous Closing ('Thanking you' + 'Yours obediently/faithfully') and Student's Name & Class.",
           "solution": "A clear Subject line states the exact purpose in one sentence."
         },
         {
@@ -877,7 +1787,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Write a short paragraph on 'Importance of Trees' (about 60 words).",
-          "answer": "Trees are nature's greatest gift to humanity. They absorb carbon dioxide and release life-giving oxygen, prevent soil erosion, bring rainfall, and give us shade, fruits, timber, and medicines. Without trees, ecological balance collapses. Planting and protecting trees ensures a greener, healthier future for all living beings.",
+          "answer": "Importance of Trees:\nTrees are nature's greatest gift and the true lifeline of Earth. They absorb harmful carbon dioxide and release life-giving oxygen for all living beings. Trees prevent soil erosion, bring timely rainfall, lower summer heat, and provide fruits, medicines, shade, and timber. Without green forests, ecological balance collapses. Therefore, we must stop deforestation and plant more trees to safeguard our future.",
           "solution": "Focus on oxygen, ecology, resources, and conservation."
         },
         {
@@ -885,7 +1795,7 @@
           "type": "SHORT",
           "marks": 3,
           "question": "Read the lines and answer: 'Time is precious. Lost wealth can be regained by hard work, lost health by medicine, but lost time can never be called back.' Q: Why is time more valuable than wealth?",
-          "answer": "Because lost wealth can be earned again through hard work, whereas lost time is gone forever and can never be recovered.",
+          "answer": "Comprehension Answer (3 Marks Format):\n1. Wealth Can Be Regained: If a person loses money or wealth, they can earn it back through hard work, business, or effort.\n2. Health Can Be Recovered: Even lost health can often be restored through proper medicine, rest, and medical treatment.\n3. Time Is Irreversible: Once a moment passes, no power, wealth, or effort can ever bring back lost time — making time far more precious than wealth.",
           "solution": "Punctuality and planning help make the best use of time."
         },
         {
@@ -893,7 +1803,7 @@
           "type": "LONG",
           "marks": 4,
           "question": "Write an application to the Principal of your school requesting him/her to issue your Transfer Certificate (T.C.) as your father has been transferred to another city.",
-          "answer": "Formal application with To, The Principal, Subject: Application for Transfer Certificate, body explaining father's transfer, and Yours obediently.",
+          "answer": "To,\nThe Principal,\nGovt. Higher Secondary School,\nBhopal (M.P.)\n\nDate: 15 November 2026\nSubject: Application for issue of Transfer Certificate (T.C.).\n\nRespected Sir/Madam,\nMost humbly I beg to state that I am a regular student of Class X in your esteemed school. My father is a government employee and has recently been transferred to Indore. Our whole family is shifting there next week, so I need to take admission in a school in Indore.\n\nKindly issue my Transfer Certificate (T.C.) and Character Certificate at your earliest convenience. I have cleared all school library books and dues.\n\nThanking you.\n\nYours obediently,\nAarav Sharma\nClass X (Section A)",
           "solution": "Format:\nTo,\nThe Principal,\nGovt. Higher Secondary School, Bhopal (M.P.)\nDate: ...\nSubject: Application for Transfer Certificate.\nRespected Sir/Madam,\nRespectfully, I beg to state that I am a student of Class X in your school. My father has been transferred to Indore, and our family is shifting next week. Therefore, I kindly request you to issue my Transfer Certificate at the earliest.\nThanking you.\nYours obediently,\n[Name], Class X"
         },
         {
@@ -901,7 +1811,7 @@
           "type": "LONG",
           "marks": 4,
           "question": "Write an informal letter to your friend congratulating him/her on brilliant success in the Class 10 board examination.",
-          "answer": "Friendly letter with sender's address, date, Dear [Friend], warm congratulatory body, and Yours sincerely.",
+          "answer": "42, Arera Colony,\nBhopal (M.P.)\n\nDate: 20 May 2026\n\nDear Rohan,\nI was overjoyed when I saw your Class X Board Examination result this morning and learnt that you have secured 95% with distinction in all subjects! Heartiest congratulations to you on this brilliant achievement.\n\nYour success is the well-deserved fruit of your sincere discipline, daily study routine, and unwavering focus throughout the year. You have made your parents, teachers, and all of us proud. I pray you continue shining just as brightly in Class XI and achieve all your future goals.\n\nPlease convey my respectful regards to Uncle and Aunty.\n\nYour affectionate friend,\nAnanya",
           "solution": "Include joy upon hearing the result, praise for consistent hard work and discipline, best wishes for future studies, and warm regards to parents."
         },
         {
@@ -909,7 +1819,7 @@
           "type": "LONG",
           "marks": 4,
           "question": "Write a short essay (about 150 words) on 'Wonders of Science'.",
-          "answer": "Structured essay covering Introduction, Means of Transport & Communication, Medicine & Surgery, Electricity & Computers, and Conclusion.",
+          "answer": "Wonders of Science\n\n1. Introduction: Today's age is truly the age of science. Science has changed human life completely, turning yesterday's dreams into everyday reality and providing immense comfort.\n2. Electricity & Daily Comforts: Electricity is science's finest gift — lighting homes, running fans, refrigerators, computers, and massive factories.\n3. Transport & Communication: Fast trains, aeroplanes, smartphones, and the internet have shrunk the vast world into a global village where messages travel in seconds.\n4. Medical Advancements: Modern vaccines, antibiotics, X-rays, MRI scans, and robotic surgeries have conquered deadly diseases and extended human life.\n5. Conclusion: Science is a wonderful servant when used for education, peace, and human welfare, though we must avoid misusing technology for weapons or environmental harm.",
           "solution": "Highlight how science has transformed human comfort (electricity, internet, medical diagnostics, railways/aviation) while reminding that science should be used wisely for peace and welfare."
         },
         {
@@ -917,8 +1827,142 @@
           "type": "LONG",
           "marks": 4,
           "question": "Write a paragraph on 'Save Water, Save Life' based on visual/verbal input: rainwater harvesting, turning off taps, preventing pollution.",
-          "answer": "Structured paragraph explaining water scarcity, simple conservation steps at home, rainwater harvesting, keeping rivers clean, and collective responsibility.",
+          "answer": "Save Water, Save Life\n\n1. Vital Importance of Water: Water is the most precious natural resource on Earth, essential for human survival, agriculture, forests, and industries. Yet usable freshwater makes up a tiny fraction of Earth's water.\n2. Growing Water Crisis: Over-extraction of groundwater, deforestation, and careless domestic wastage have pushed many regions toward severe water scarcity.\n3. Practical Ways to Conserve: We must turn off leaking taps promptly, adopt drip irrigation in farming, install rooftop rainwater harvesting systems in every building, and keep rivers free from industrial and plastic pollution.\n4. Conclusion: Conserving every single drop today ensures life and prosperity for tomorrow — truly, saving water means saving life.",
           "solution": "Emphasise that freshwater resources are limited and every drop conserved safeguards future generations."
+        },
+        {
+          "id": "eng_151",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "In Note-Making, what should always appear on top after numbering points and abbreviations?",
+          "answer": "A suitable short Title",
+          "solution": "MP Board Note-Making marks are split across Title, Notes with Indentations, Abbreviations Key, and Summary."
+        },
+        {
+          "id": "eng_152",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "Which closing salutation is most appropriate in a formal application to your school Principal?",
+          "options": [
+            "Yours lovingly",
+            "Yours obediently",
+            "With lots of love",
+            "See you soon"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Yours obediently",
+          "solution": "Students use 'Yours obediently' or 'Yours faithfully' in school applications."
+        },
+        {
+          "id": "eng_153",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Write a short paragraph on 'Value of Games and Sports' (about 70–80 words).",
+          "answer": "Value of Games and Sports:\n1. Physical Fitness: Regular participation in outdoor games strengthens muscles, sharpens reflexes, boosts immunity, and keeps obesity and lethargy away — proving 'A sound mind lives in a sound body'.\n2. Character & Teamwork: Team sports like cricket, hockey, and football teach unity, discipline, leadership, fair play, and sportsmanship.\n3. Mental Refreshment: Games refresh students after long hours of academic study and prepare them to handle both victory and defeat with dignity.",
+          "solution": "Keep 3 clear themes: physical health, character building, mental balance."
+        },
+        {
+          "id": "eng_154",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Explain the correct structure for Note-Making and Summarising (MP Board Section B).",
+          "answer": "1. Suitable Title: Give a crisp 2–5 word title capturing the central theme.\n2. Numbered Notes with Sub-Points & Abbreviations: Group main ideas under headings (1, 2, 3) with indented sub-points (1.1, 1.2) using 4–5 standard abbreviations (e.g., imp. = important, govt. = government) listed in a small Key box.\n3. Concise Summary: Write a connected single paragraph (approx. 1/3rd length of the passage) covering the main points without copying full sentences blindly.",
+          "solution": "Follow this exact format to score full marks in MP Board Note-Making."
+        },
+        {
+          "id": "eng_155",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write an application to the Principal of your school requesting three days' sick leave as you are suffering from fever.",
+          "answer": "To,\nThe Principal,\nGovt. Excellence Higher Secondary School,\nJabalpur (M.P.)\n\nDate: 18 January 2027\nSubject: Application for three days' sick leave.\n\nRespected Sir/Madam,\nWith due respect, I beg to inform you that I am a student of Class X (Section B) in your school. Since last evening I have been suffering from high fever and body ache. Our family doctor has advised me complete bed rest for three days.\n\nTherefore, I kindly request you to grant me leave from 18th January to 20th January 2027. I assure you I shall complete all missed classwork promptly once I recover.\n\nThanking you.\n\nYours obediently,\nRiya Verma\nClass X-B",
+          "solution": "Always mention exact leave dates and class details."
+        },
+        {
+          "id": "eng_156",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write an application to the Principal requesting concession in school fees (Full Fee Concession) due to weak financial condition.",
+          "answer": "To,\nThe Principal,\nGovt. Model Higher Secondary School,\nIndore (M.P.)\n\nDate: 12 July 2026\nSubject: Application for full fee concession.\n\nRespected Sir/Madam,\nMost humbly I state that I am a sincere student of Class X in your school. My father is a small daily-wage worker with a large family to support, and his limited income makes it very difficult to afford my school fees and books.\n\nI scored 88% in Class IX and maintain full attendance and good conduct. Kindly grant me full fee concession so that I can continue my board examination studies without interruption.\n\nThanking you.\n\nYours obediently,\nKabir Patel\nClass X-A",
+          "solution": "Include academic sincerity + financial reason clearly."
+        },
+        {
+          "id": "eng_157",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write a formal letter to the Municipal Commissioner / Collector complaining about irregular water supply and poor sanitation in your locality.",
+          "answer": "14, Malviya Nagar,\nUjjain (M.P.)\n\nDate: 10 August 2026\n\nTo,\nThe Municipal Commissioner,\nUjjain Municipal Corporation,\nUjjain (M.P.)\n\nSubject: Complaint regarding irregular water supply and unhygienic drains in Malviya Nagar.\n\nRespected Sir/Madam,\nI wish to draw your urgent attention towards the deteriorating civic conditions in Malviya Nagar Ward No. 12. For the past two weeks, municipal tap water is supplied for barely twenty minutes at irregular hours with low pressure, causing severe hardship to residents.\n\nAdditionally, open drains have not been cleaned for days, resulting in garbage accumulation, foul odour, and breeding mosquitoes. I request you to instruct the concerned sanitation and water-works departments to restore regular water timings and immediate drain cleaning.\n\nThanking you.\n\nYours faithfully,\nVikas Tiwari",
+          "solution": "MP Board often tests formal complaint letters to municipal/district authorities."
+        },
+        {
+          "id": "eng_158",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Write an essay (150–180 words) on 'An Indian Festival (Diwali / Holi)' or 'Importance of Discipline in Student Life'.",
+          "answer": "Importance of Discipline in Student Life\n\n1. Introduction: Discipline is the golden key that unlocks success, character, and inner strength. For a student, discipline means training the mind and habits to follow right rules, punctuality, and sincere effort consistently.\n2. Discipline in Studies & Time Management: A disciplined student follows a balanced daily timetable, revises lessons regularly instead of cramming at the last minute, and finishes assignments on time.\n3. Role in School & Sports: Obedience to teachers, neat uniform, courteous behaviour with classmates, and following rules on the playground prepare students for future civic responsibilities.\n4. Self-Control Over Distractions: In today's digital era, self-discipline helps students limit mobile distractions and channel energy toward constructive goals, health, and reading.\n5. Conclusion: Great leaders, scientists, and sportspersons rose through strict self-discipline. Embracing discipline during Class 10 builds a bright and respectable future.",
+          "solution": "Organise 5-mark essays with clear subheadings."
+        },
+        {
+          "id": "eng_194",
+          "type": "ONE_WORD",
+          "marks": 1,
+          "question": "What phrase do we write at the end of a formal letter right above our name when writing to a newspaper editor?",
+          "answer": "Yours truly / Yours faithfully",
+          "solution": "Use 'Yours truly' or 'Yours faithfully' in letters to the editor."
+        },
+        {
+          "id": "eng_195",
+          "type": "MCQ",
+          "marks": 1,
+          "question": "In picture-guided composition (writing a short paragraph from an image), what should you focus on first?",
+          "options": [
+            "Random stories",
+            "Key visual clues and central theme shown in the picture",
+            "Irrelevant dates",
+            "Poem lines only"
+          ],
+          "correctOptionIndex": 1,
+          "answer": "Key visual clues and central theme shown in the picture",
+          "solution": "MP Board includes a 3-mark picture-guided composition in Section B."
+        },
+        {
+          "id": "eng_196",
+          "type": "VERY_SHORT",
+          "marks": 2,
+          "question": "Write two precautions while writing an unseen comprehension answer in the board exam.",
+          "answer": "1. Answer Strictly From the Passage: Base all facts, reasons, and vocabulary strictly on information stated in the given passage without inventing outside ideas.\n2. Match Tense & Brevity: Answer in concise, grammatically accurate sentences matching the question's tense and exact word limit.",
+          "solution": "Check synonyms/antonyms questions carefully against passage words."
+        },
+        {
+          "id": "eng_197",
+          "type": "SHORT",
+          "marks": 3,
+          "question": "Write a short paragraph on 'Healthy Lifestyle and Morning Walk' (about 75 words).",
+          "answer": "Healthy Lifestyle and Morning Walk:\n1. Fresh Morning Air: Waking up early for a brisk morning walk exposes our body to pure oxygen, gentle morning sunlight (Vitamin D), and peaceful greenery before city traffic begins.\n2. Physical & Mental Health: Walking improves blood circulation, strengthens heart muscles, controls stress, and sharpens concentration for studies.\n3. Balanced Routine: Combined with fresh nutritious food and adequate sleep, a daily morning walk keeps lifestyle diseases away and builds lifelong vitality.",
+          "solution": "Useful for Section B paragraph/picture-guided writing."
+        },
+        {
+          "id": "eng_198",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write a letter to your father requesting Rs 2,500 to buy board-exam reference books and pay your school tour fee.",
+          "answer": "Room No. 12, Boys Hostel,\nGovt. Higher Secondary School,\nGwalior (M.P.)\n\nDate: 05 October 2026\n\nRespected Father,\nI received your affectionate letter yesterday and am glad to know everyone at home is hail and hearty. I am doing well here and preparing sincerely for my upcoming Class X Board examinations.\n\nOur teachers have recommended a set of new MP Board sample question banks and Science practical guides, and our school is also organising an educational tour to Sanchi next week. Kindly send me Rs 2,500 by bank transfer so I can purchase the books and submit the tour fee before Saturday.\n\nConvey my warm pronam to Mother and love to younger sister.\n\nYour loving son,\nArjun Mishra",
+          "solution": "Standard 4-mark informal family letter."
+        },
+        {
+          "id": "eng_199",
+          "type": "LONG",
+          "marks": 4,
+          "question": "Write an application to your Principal requesting him/her to issue a Book Bank (free textbooks) set for Class 10.",
+          "answer": "To,\nThe Principal,\nGovt. Subhash Higher Secondary School,\nBhopal (M.P.)\n\nDate: 08 July 2026\nSubject: Application for issuing textbooks from the school Book Bank.\n\nRespected Sir/Madam,\nMost respectfully I submit that I am a regular student of Class X (Section C) in your school. My father is a poor farmer whose income is barely enough for our family's daily livelihood, so he cannot afford to buy a new set of Class X textbooks.\n\nI have always been punctual and scored above 82% in Class IX. Kindly allow me to borrow a complete set of Class X textbooks from the school Book Bank for this academic session. I promise to keep the books neat and return them safely after my board exams.\n\nThanking you.\n\nYours obediently,\nMohit Chouhan\nClass X-C",
+          "solution": "Very popular MP Board English application question."
+        },
+        {
+          "id": "eng_200",
+          "type": "LONG",
+          "marks": 5,
+          "question": "Write an essay (150–180 words) on 'Cleanliness and Swachh Bharat Abhiyan' or 'Environmental Pollution: Causes and Remedies'.",
+          "answer": "Environmental Pollution: Causes and Remedies\n\n1. Introduction: Environmental pollution means contamination of natural air, water, and soil by harmful wastes, posing a grave threat to human health, wildlife, and climate stability.\n2. Major Causes: Rapid urbanisation, factory smoke, vehicle exhaust, burning of fossil fuels and crop stubble pollute the air; untreated sewage, chemical effluents, and plastics choke rivers and lakes; excessive pesticides degrade fertile soil.\n3. Harmful Effects: Polluted air causes asthma and respiratory illnesses, dirty water spreads water-borne diseases, and greenhouse gases drive dangerous global warming.\n4. Practical Remedies: Planting trees on a massive scale, using public transport or electric vehicles, banning single-use plastics, treating industrial waste before discharge, and switching to solar and wind energy can restore nature.\n5. Conclusion: Earth is our only home. Collective responsibility from governments, industries, and students alike is essential to pass on a clean, green planet to future generations.",
+          "solution": "5-mark board-ready essay with 5 structured paragraphs."
         }
       ]
     }

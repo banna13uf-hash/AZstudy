@@ -58,6 +58,7 @@ fun SearchScreen(
     onToggleBookmark: (StudyQuestion) -> Unit,
     onToggleCompleted: (StudyQuestion) -> Unit,
     onSelectMcqOption: (StudyQuestion, Int) -> Unit,
+    onQuestionEngaged: (StudyQuestion) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     Box(
@@ -79,7 +80,7 @@ fun SearchScreen(
                     color = BrightGold
                 )
                 Text(
-                    text = "Search instantly offline across all 500 questions & answers",
+                    text = "Search instantly offline across all 1,200 questions & board answers",
                     style = MaterialTheme.typography.bodySmall,
                     color = SandstoneMuted
                 )
@@ -89,7 +90,7 @@ fun SearchScreen(
                     value = query,
                     onValueChange = onQueryChange,
                     placeholder = {
-                        Text("Type keyword, theorem, poet, formula...", color = SandstoneMuted)
+                        Text("Type keyword, theorem, poet, formula, date...", color = SandstoneMuted)
                     },
                     leadingIcon = {
                         Icon(Icons.Filled.Search, contentDescription = null, tint = ImperialGold)
@@ -125,7 +126,7 @@ fun SearchScreen(
                     FilterChip(
                         selected = selectedSubject == null,
                         onClick = { onSubjectFilterChange(null) },
-                        label = { Text("All 5 Subjects") },
+                        label = { Text("All 6 Subjects") },
                         colors = FilterChipDefaults.filterChipColors(
                             selectedContainerColor = ImperialGold,
                             selectedLabelColor = MidnightNavy,
@@ -169,13 +170,13 @@ fun SearchScreen(
                         )
                         Spacer(modifier = Modifier.height(12.dp))
                         Text(
-                            text = "Search 500 Offline Questions",
+                            text = "Search 1,200 Offline Questions",
                             style = MaterialTheme.typography.titleMedium,
                             color = IvoryParchment
                         )
                         Spacer(modifier = Modifier.height(6.dp))
                         Text(
-                            text = "Try searching \"Ohm\", \"Trigonometry\", \"Lencho\", \"सूरदास\", or \"सन्धि\".",
+                            text = "Try \"Ohm\", \"Trigonometry\", \"Federalism\", \"Lencho\", \"सूरदास\", or \"सन्धि\".",
                             style = MaterialTheme.typography.bodySmall,
                             color = SandstoneMuted
                         )
@@ -212,7 +213,8 @@ fun SearchScreen(
                             onToggleBookmark = { onToggleBookmark(q) },
                             onToggleCompleted = { onToggleCompleted(q) },
                             onSelectMcqOption = { idx -> onSelectMcqOption(q, idx) },
-                            showSubjectBadge = true
+                            showSubjectBadge = true,
+                            onQuestionEngaged = { onQuestionEngaged(q) }
                         )
                     }
                     item { Spacer(modifier = Modifier.height(16.dp)) }

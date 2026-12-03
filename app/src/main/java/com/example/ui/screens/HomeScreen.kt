@@ -28,14 +28,20 @@ import androidx.compose.material.icons.filled.Calculate
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.PictureAsPdf
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material.icons.outlined.OfflinePin
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -50,6 +56,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.model.StudyResumeState
 import com.example.model.SubjectId
 import com.example.model.SubjectOverview
 import com.example.ui.StudyLoadState
@@ -73,7 +80,11 @@ import com.example.ui.theme.WarmAmber
 @Composable
 fun HomeScreen(
     state: StudyLoadState.Ready,
+    resumeState: StudyResumeState?,
     onSubjectClick: (SubjectId) -> Unit,
+    onOpenSocialPdfVault: () -> Unit,
+    onOpenDoubtSolver: () -> Unit,
+    onResumeStudy: (StudyResumeState) -> Unit,
     onOpenBookmarks: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -110,12 +121,12 @@ fun HomeScreen(
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(190.dp)
+                            .height(186.dp)
                     )
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(190.dp)
+                            .height(186.dp)
                             .background(
                                 Brush.verticalGradient(
                                     listOf(
@@ -182,14 +193,143 @@ fun HomeScreen(
                                         )
                                         Spacer(modifier = Modifier.width(5.dp))
                                         Text(
-                                            text = "100% Offline",
+                                            text = "Offline Bank",
                                             style = MaterialTheme.typography.labelMedium,
                                             color = RoyalEmerald
                                         )
                                     }
                                 }
-                                GoldTagChip(text = "English Medium • Maths Std")
+                                GoldTagChip(text = "1,200 IMP Qs • Maths Std")
                             }
+                        }
+                    }
+                }
+            }
+
+            // Prominent AI DOUBT SOLVER CTA
+            item {
+                RajputanaRoyalCard(highlightBorder = true) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(46.dp)
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(ImperialGold.copy(alpha = 0.2f))
+                                .border(1.dp, BrightGold, RoundedCornerShape(12.dp)),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.AutoAwesome,
+                                contentDescription = "AI Doubt Solver",
+                                tint = BrightGold,
+                                modifier = Modifier.size(24.dp)
+                            )
+                        }
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "INSTANT BOARD MENTOR",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = BrightGold
+                            )
+                            Text(
+                                text = "Ask by Text, Camera or Gallery Photo",
+                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold),
+                                color = IvoryParchment
+                            )
+                            Text(
+                                text = "Step-by-step solutions • Marks-wise & Simple Hinglish",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = SandstoneMuted
+                            )
+                        }
+                    }
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Button(
+                        onClick = onOpenDoubtSolver,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .minimumInteractiveComponentSize()
+                            .testTag("ai_doubt_solver_button"),
+                        shape = RoundedCornerShape(14.dp),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = BrightGold,
+                            contentColor = MidnightNavy
+                        )
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.AutoAwesome,
+                            contentDescription = null,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = "AI DOUBT SOLVER",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold)
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
+                }
+            }
+
+            // Resume Studying Card (if student has studied any question)
+            if (resumeState != null) {
+                item {
+                    RajputanaRoyalCard(
+                        onClick = { onResumeStudy(resumeState) },
+                        modifier = Modifier.testTag("resume_study_card")
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Surface(
+                                shape = CircleShape,
+                                color = RoyalEmerald.copy(alpha = 0.16f),
+                                border = BorderStroke(1.dp, RoyalEmerald),
+                                modifier = Modifier.size(40.dp)
+                            ) {
+                                Box(contentAlignment = Alignment.Center) {
+                                    Icon(
+                                        imageVector = Icons.Filled.PlayArrow,
+                                        contentDescription = "Resume studying",
+                                        tint = RoyalEmerald,
+                                        modifier = Modifier.size(22.dp)
+                                    )
+                                }
+                            }
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "RESUME STUDYING • ${resumeState.subjectId.shortTitle.uppercase()}",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = RoyalEmerald
+                                )
+                                Text(
+                                    text = resumeState.chapterTitle,
+                                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold),
+                                    color = IvoryParchment,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                                Text(
+                                    text = resumeState.questionPrompt,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = SandstoneMuted,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                            Spacer(modifier = Modifier.width(8.dp))
+                            GoldTagChip(text = "Continue", accentColor = BrightGold)
                         }
                     }
                 }
@@ -197,7 +337,7 @@ fun HomeScreen(
 
             // Overall Progress & Quick Bookmark Summary Card
             item {
-                RajputanaRoyalCard(highlightBorder = true) {
+                RajputanaRoyalCard {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween,
@@ -222,7 +362,9 @@ fun HomeScreen(
                             shape = RoundedCornerShape(12.dp),
                             color = ElevatedNavy,
                             border = BorderStroke(1.dp, ImperialGold.copy(alpha = 0.6f)),
-                            modifier = Modifier.testTag("home_bookmarks_pill")
+                            modifier = Modifier
+                                .minimumInteractiveComponentSize()
+                                .testTag("home_bookmarks_pill")
                         ) {
                             Row(
                                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
@@ -248,7 +390,7 @@ fun HomeScreen(
                     RoyalProgressBar(completed = state.totalCompleted, total = state.totalQuestions)
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "500 curated syllabus questions across 5 subjects + strict Social Science PDF vault",
+                        text = "${state.totalQuestions} MP Board 2026–27 IMP questions across all 6 subjects + $pdfReadyCount/2 unchanged Social Science PDFs",
                         style = MaterialTheme.typography.bodySmall,
                         color = SandstoneMuted
                     )
@@ -258,7 +400,7 @@ fun HomeScreen(
             item {
                 Column {
                     Text(
-                        text = "ALL 6 SUBJECTS",
+                        text = "ALL 6 SUBJECTS (200 IMP Qs EACH)",
                         style = MaterialTheme.typography.headlineSmall,
                         color = BrightGold
                     )
@@ -266,19 +408,13 @@ fun HomeScreen(
                 }
             }
 
-            // 5 Question Bank Subjects
+            // All 6 Subjects (200 Questions Each)
             items(state.subjectOverviews, key = { it.subjectId.id }) { overview ->
                 SubjectDashboardCard(
                     overview = overview,
-                    onClick = { onSubjectClick(overview.subjectId) }
-                )
-            }
-
-            // 6th Subject: Social Science (Strict PDF Mode)
-            item {
-                SocialScienceOverviewCard(
-                    pdfReadyCount = pdfReadyCount,
-                    onClick = { onSubjectClick(SubjectId.SOCIAL_SCIENCE) }
+                    pdfReadyCount = if (overview.subjectId.hasPdfVault) pdfReadyCount else null,
+                    onClick = { onSubjectClick(overview.subjectId) },
+                    onOpenPdfVault = if (overview.subjectId.hasPdfVault) onOpenSocialPdfVault else null
                 )
             }
 
@@ -292,7 +428,9 @@ fun HomeScreen(
 @Composable
 private fun SubjectDashboardCard(
     overview: SubjectOverview,
-    onClick: () -> Unit
+    pdfReadyCount: Int?,
+    onClick: () -> Unit,
+    onOpenPdfVault: (() -> Unit)?
 ) {
     val (icon, accent) = subjectVisuals(overview.subjectId)
 
@@ -347,6 +485,12 @@ private fun SubjectDashboardCard(
                         text = "${overview.totalQuestions} Qs",
                         accentColor = BrightGold
                     )
+                    if (pdfReadyCount != null) {
+                        GoldTagChip(
+                            text = "$pdfReadyCount/2 PDFs",
+                            accentColor = if (pdfReadyCount == 2) RoyalEmerald else WarmAmber
+                        )
+                    }
                     if (overview.completedQuestions > 0) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Icon(
@@ -377,75 +521,29 @@ private fun SubjectDashboardCard(
             completed = overview.completedQuestions,
             total = overview.totalQuestions
         )
-    }
-}
-
-@Composable
-private fun SocialScienceOverviewCard(
-    pdfReadyCount: Int,
-    onClick: () -> Unit
-) {
-    RajputanaRoyalCard(
-        onClick = onClick,
-        modifier = Modifier.testTag("subject_card_social_science")
-    ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Box(
+        if (onOpenPdfVault != null) {
+            Spacer(modifier = Modifier.height(10.dp))
+            OutlinedButton(
+                onClick = onOpenPdfVault,
                 modifier = Modifier
-                    .size(50.dp)
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(SaffronAccent.copy(alpha = 0.16f))
-                    .border(1.dp, SaffronAccent.copy(alpha = 0.65f), RoundedCornerShape(14.dp)),
-                contentAlignment = Alignment.Center
+                    .fillMaxWidth()
+                    .minimumInteractiveComponentSize()
+                    .testTag("home_open_social_pdf_vault"),
+                shape = RoundedCornerShape(10.dp),
+                border = BorderStroke(1.dp, GoldBorderStrong),
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = WarmAmber)
             ) {
                 Icon(
-                    imageVector = Icons.Filled.Public,
-                    contentDescription = "Social Science",
-                    tint = SaffronAccent,
-                    modifier = Modifier.size(26.dp)
+                    imageVector = Icons.Filled.PictureAsPdf,
+                    contentDescription = null,
+                    modifier = Modifier.size(16.dp)
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                Text(
+                    text = "Open Unchanged Original Social Science PDFs",
+                    style = MaterialTheme.typography.labelMedium
                 )
             }
-
-            Spacer(modifier = Modifier.width(14.dp))
-
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = SubjectId.SOCIAL_SCIENCE.displayName,
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                    color = IvoryParchment
-                )
-                Spacer(modifier = Modifier.height(2.dp))
-                Text(
-                    text = "Strict PDF Vault • Preserves exact uploaded PDFs",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = SandstoneMuted
-                )
-                Spacer(modifier = Modifier.height(8.dp))
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    GoldTagChip(
-                        text = if (pdfReadyCount == 2) "2 / 2 PDFs Ready" else "$pdfReadyCount / 2 PDFs Loaded",
-                        accentColor = if (pdfReadyCount == 2) RoyalEmerald else WarmAmber
-                    )
-                    Icon(
-                        imageVector = Icons.Filled.PictureAsPdf,
-                        contentDescription = null,
-                        tint = WarmAmber,
-                        modifier = Modifier.size(16.dp)
-                    )
-                }
-            }
-
-            Icon(
-                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
-                contentDescription = "Open Social Science PDF Vault",
-                tint = ImperialGold
-            )
         }
     }
 }
@@ -453,8 +551,8 @@ private fun SocialScienceOverviewCard(
 private fun subjectVisuals(subjectId: SubjectId): Pair<ImageVector, Color> = when (subjectId) {
     SubjectId.MATHS_STANDARD -> Icons.Filled.Calculate to BrightGold
     SubjectId.SCIENCE -> Icons.Filled.Science to RoyalEmerald
+    SubjectId.SOCIAL_SCIENCE -> Icons.Filled.Public to SaffronAccent
     SubjectId.HINDI -> Icons.Filled.Translate to SaffronAccent
     SubjectId.ENGLISH -> Icons.Filled.MenuBook to RoyalSapphire
     SubjectId.SANSKRIT -> Icons.Filled.Translate to WarmAmber
-    SubjectId.SOCIAL_SCIENCE -> Icons.Filled.Public to SaffronAccent
 }
